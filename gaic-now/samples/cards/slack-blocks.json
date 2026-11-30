@@ -1,0 +1,107 @@
+[
+  {
+    "type": "header",
+    "text": {
+      "type": "plain_text",
+      "text": "📊 Compliance level: 🔴 44%",
+      "emoji": true
+    }
+  },
+  {
+    "type": "section",
+    "text": {
+      "type": "mrkdwn",
+      "text": "*Acme Global Bank* · At risk"
+    },
+    "fields": [
+      {
+        "type": "mrkdwn",
+        "text": "🤖 *Systems*\n4"
+      },
+      {
+        "type": "mrkdwn",
+        "text": "🔴 *High-risk*\n2"
+      },
+      {
+        "type": "mrkdwn",
+        "text": "📚 *Regulations*\n17"
+      },
+      {
+        "type": "mrkdwn",
+        "text": "🧩 *Open gaps*\n73"
+      }
+    ]
+  },
+  {
+    "type": "divider"
+  },
+  {
+    "type": "section",
+    "text": {
+      "type": "mrkdwn",
+      "text": "*By regulation*\n🔴 California AI laws – 0%\n🔴 China AI rules – 13%\n🔴 Korea AI Basic Act – 17%\n🔴 NYC LL 144 – 33%\n🔴 SDAIA RAI Policy – 39%\n🔴 Colorado AI Act – 40%\n🔴 ISO/IEC 42001 – 40%\n🔴 EU AI Act – 46%\n🔴 UK AI framework – 47%\n🟠 Japan AI Act – 50%"
+    }
+  },
+  {
+    "type": "section",
+    "text": {
+      "type": "mrkdwn",
+      "text": "*Weakest domains*\n🔴 Regulatory – 0%\n🔴 Management system – 0%\n🔴 Supply chain – 15%\n🔴 Data & Privacy – 17%"
+    }
+  },
+  {
+    "type": "section",
+    "text": {
+      "type": "mrkdwn",
+      "text": "*Top actions*\n1. 📢 Transparency notice to users (Credit Decisioning Model)\n2. ⚖️ Algorithmic / fundamental-rights impact assessment (Credit Decisioning Model)\n3. 🙋 Contest, appeal & opt-out rights (CV Screening Assistant)"
+    }
+  },
+  {
+    "type": "section",
+    "text": {
+      "type": "mrkdwn",
+      "text": "🏅 *ISO/IEC 42001 readiness* 35% · Getting started"
+    }
+  },
+  {
+    "type": "section",
+    "text": {
+      "type": "mrkdwn",
+      "text": "🌍 *By region*\n🔴 🇪🇺 European Union – 44%\n🔴 🇬🇧 United Kingdom – 47%\n🔴 🇺🇸 United States – 39%\n🔴 🇸🇦 Saudi Arabia – 40%"
+    }
+  },
+  {
+    "type": "actions",
+    "elements": [
+      {
+        "type": "button",
+        "action_id": "gaic_cmd_0",
+        "text": {
+          "type": "plain_text",
+          "text": "🏅 ISO 42001",
+          "emoji": true
+        },
+        "value": "iso"
+      },
+      {
+        "type": "button",
+        "action_id": "gaic_cmd_1",
+        "text": {
+          "type": "plain_text",
+          "text": "🌍 Region reports",
+          "emoji": true
+        },
+        "value": "regions"
+      }
+    ]
+  },
+  {
+    "type": "context",
+    "elements": [
+      {
+        "type": "mrkdwn",
+        "text": "Not legal advice. Draft/proposed regimes are flagged in the full report."
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "type": "image",
+    "image_url": "https://gaic.example.com/v/EXAMPLE_IMAGE_ID.png",
+    "alt_text": "📊 Compliance level: 🔴 44%. Acme Global Bank · At risk. 🤖 Systems 4 · 🔴 High-risk 2 · 📚 Regulations 17 · 🧩 Open gaps 73. By regulation 🔴 California AI laws – 0% 🔴 China AI rules – 13% 🔴 Korea AI Basic Act – 17% 🔴 NYC LL 144 – 33% 🔴 SDAIA RAI Policy – 39% 🔴 Colorado AI Act – 40% 🔴 ISO/IEC 42001 – 40% 🔴 EU AI Act – 46% 🔴 UK AI framework – 47% 🟠 Japan AI Act – 50%. Weakest domains 🔴 Regulatory – 0% 🔴 Management system – 0% 🔴 Supply chain – 15% 🔴 Data & Privacy – 17%. Top actions 1. 📢 Transparency notice to users (Credit Decisioning Model) 2. ⚖️ Algorithmic / fundamental-rights impact assessment (Credit Decisioning Model) 3. 🙋 Contest, appeal & opt-out rights (CV Screening Assistant). 🏅 ISO/IEC 42001 readiness 35% · Getting started. 🌍 By region 🔴 🇪🇺 European Union – 44% 🔴 🇬🇧 United Kingdom – 47% 🔴 🇺🇸 United States – 39% 🔴 🇸🇦 Saudi Arabia – 40%. Not legal…"
+  },
+  {
+    "type": "actions",
+    "elements": [
+      {
+        "type": "button",
+        "action_id": "gaic_cmd_0",
+        "text": {
+          "type": "plain_text",
+          "text": "🏅 ISO 42001",
+          "emoji": true
+        },
+        "value": "iso"
+      },
+      {
+        "type": "button",
+        "action_id": "gaic_cmd_1",
+        "text": {
+          "type": "plain_text",
+          "text": "🌍 Region reports",
+          "emoji": true
+        },
+        "value": "regions"
+      }
+    ]
+  }
+]

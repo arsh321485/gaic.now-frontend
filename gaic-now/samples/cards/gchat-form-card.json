@@ -1,0 +1,299 @@
+{
+  "text": "gaic.now setup · 1 of 4",
+  "cardsV2": [
+    {
+      "cardId": "form-setup-org",
+      "card": {
+        "header": {
+          "title": "gaic.now setup · 1 of 4",
+          "subtitle": "gaic.now"
+        },
+        "sections": [
+          {
+            "widgets": [
+              {
+                "textParagraph": {
+                  "text": "🏢 Tell gaic.now about your organisation. Everything is pre-filled; change what is wrong."
+                }
+              },
+              {
+                "textInput": {
+                  "name": "orgName",
+                  "label": "🏢 Organisation name",
+                  "type": "SINGLE_LINE",
+                  "value": "Acme Global Bank"
+                }
+              },
+              {
+                "selectionInput": {
+                  "name": "sector",
+                  "label": "🏭 Sector",
+                  "type": "DROPDOWN",
+                  "items": [
+                    {
+                      "text": "💳 Financial services",
+                      "value": "financial",
+                      "selected": false
+                    },
+                    {
+                      "text": "🩺 Healthcare and life sciences",
+                      "value": "healthcare",
+                      "selected": false
+                    },
+                    {
+                      "text": "🏛️ Public sector",
+                      "value": "public",
+                      "selected": false
+                    },
+                    {
+                      "text": "🏭 Manufacturing and industrials",
+                      "value": "manufacturing",
+                      "selected": false
+                    },
+                    {
+                      "text": "💻 Technology",
+                      "value": "technology",
+                      "selected": true
+                    },
+                    {
+                      "text": "🛍️ Retail and consumer",
+                      "value": "retail",
+                      "selected": false
+                    },
+                    {
+                      "text": "⚡ Energy and utilities",
+                      "value": "energy",
+                      "selected": false
+                    },
+                    {
+                      "text": "📡 Telecoms and media",
+                      "value": "telecoms",
+                      "selected": false
+                    },
+                    {
+                      "text": "🎓 Education",
+                      "value": "education",
+                      "selected": false
+                    },
+                    {
+                      "text": "🏢 Other",
+                      "value": "other",
+                      "selected": false
+                    }
+                  ]
+                }
+              },
+              {
+                "selectionInput": {
+                  "name": "size",
+                  "label": "👥 Size",
+                  "type": "DROPDOWN",
+                  "items": [
+                    {
+                      "text": "Under 50 people",
+                      "value": "xs",
+                      "selected": false
+                    },
+                    {
+                      "text": "50 to 249",
+                      "value": "sm",
+                      "selected": true
+                    },
+                    {
+                      "text": "250 to 999",
+                      "value": "md",
+                      "selected": false
+                    },
+                    {
+                      "text": "1,000 or more",
+                      "value": "lg",
+                      "selected": false
+                    }
+                  ]
+                }
+              },
+              {
+                "selectionInput": {
+                  "name": "hq",
+                  "label": "📍 Headquarters",
+                  "type": "DROPDOWN",
+                  "items": [
+                    {
+                      "text": "🇸🇦 Saudi Arabia",
+                      "value": "sa",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇦🇪 United Arab Emirates",
+                      "value": "ae",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇪🇺 European Union",
+                      "value": "eu",
+                      "selected": true
+                    },
+                    {
+                      "text": "🇬🇧 United Kingdom",
+                      "value": "uk",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇺🇸 United States",
+                      "value": "us",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇨🇦 Canada",
+                      "value": "ca",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇧🇷 Brazil",
+                      "value": "br",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇨🇳 China",
+                      "value": "cn",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇸🇬 Singapore",
+                      "value": "sg",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇮🇳 India",
+                      "value": "in",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇯🇵 Japan",
+                      "value": "jp",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇰🇷 South Korea",
+                      "value": "kr",
+                      "selected": false
+                    },
+                    {
+                      "text": "🌐 Global",
+                      "value": "global",
+                      "selected": false
+                    }
+                  ]
+                }
+              },
+              {
+                "selectionInput": {
+                  "name": "regions",
+                  "label": "🌍 Where do you build, sell or use AI?",
+                  "type": "MULTI_SELECT",
+                  "items": [
+                    {
+                      "text": "🇸🇦 Saudi Arabia",
+                      "value": "sa",
+                      "selected": true
+                    },
+                    {
+                      "text": "🇦🇪 United Arab Emirates",
+                      "value": "ae",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇪🇺 European Union",
+                      "value": "eu",
+                      "selected": true
+                    },
+                    {
+                      "text": "🇬🇧 United Kingdom",
+                      "value": "uk",
+                      "selected": true
+                    },
+                    {
+                      "text": "🇺🇸 United States",
+                      "value": "us",
+                      "selected": true
+                    },
+                    {
+                      "text": "🇨🇦 Canada",
+                      "value": "ca",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇧🇷 Brazil",
+                      "value": "br",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇨🇳 China",
+                      "value": "cn",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇸🇬 Singapore",
+                      "value": "sg",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇮🇳 India",
+                      "value": "in",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇯🇵 Japan",
+                      "value": "jp",
+                      "selected": false
+                    },
+                    {
+                      "text": "🇰🇷 South Korea",
+                      "value": "kr",
+                      "selected": false
+                    },
+                    {
+                      "text": "🌐 Global",
+                      "value": "global",
+                      "selected": false
+                    }
+                  ]
+                }
+              },
+              {
+                "buttonList": {
+                  "buttons": [
+                    {
+                      "text": "Next ➡️",
+                      "color": {
+                        "red": 0.043,
+                        "green": 0.341,
+                        "blue": 0.816,
+                        "alpha": 1
+                      },
+                      "onClick": {
+                        "action": {
+                          "function": "gaic_form",
+                          "parameters": [
+                            {
+                              "key": "formId",
+                              "value": "setup-org"
+                            },
+                            {
+                              "key": "meta",
+                              "value": "{}"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

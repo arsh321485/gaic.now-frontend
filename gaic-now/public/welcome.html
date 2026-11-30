@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22gaic.now%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%232140ff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2224%22%20width%3D%2278%22%20height%3D%2280%22%20rx%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M30%2088L43%2042H53L66%2088H57L54.2%2078H41.8L39%2088ZM44%2070H52L48%2055Z%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2258%22%20width%3D%229.5%22%20height%3D%2230%22%20rx%3D%221.5%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%2276.75%22%20cy%3D%2247%22%20r%3D%225.8%22%20fill%3D%22%233dffc0%22%2F%3E%3Cpath%20d%3D%22M93%208C94.71%2020.16%2099.84%2025.29%20112%2027C99.84%2028.71%2094.71%2033.84%2093%2046C91.29%2033.84%2086.16%2028.71%2074%2027C86.16%2025.29%2091.29%2020.16%2093%208Z%22%20fill%3D%22%233dffc0%22%20stroke%3D%22%232140ff%22%20stroke-width%3D%227%22%20paint-order%3D%22stroke%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gaic.now · Sign-up</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cob:#2140ff;--sun:#ffc531;--cor:#ff4f6e;--mint:#12b886;--ink:#0d1433;--mute:#4b557a;--line:#dfe3f5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--cob);color:#fff;font:17px/1.55 Inter,system-ui,sans-serif;display:flex;flex-direction:column}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:10px;padding:14px max(5vw,16px);font:800 22px Outfit,sans-serif;text-decoration:none}
+.seal{width:36px;height:36px;border-radius:50%;background:var(--sun);color:var(--cob);display:grid;place-items:center}
+.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+main{flex:1;display:grid;place-items:center;padding:16px max(5vw,16px) 48px}
+.card{background:#fff;color:var(--ink);border-radius:22px;max-width:640px;width:100%;padding:clamp(22px,4vw,40px);box-shadow:0 30px 80px #0005}
+.badge{display:inline-flex;align-items:center;gap:8px;font:700 14px Outfit,sans-serif;padding:6px 12px;border-radius:99px;background:#eef1ff;color:var(--cob)}
+.badge.warn{background:#fff4d6;color:#7a5600}.badge.bad{background:#ffe3e8;color:#a3122f}.badge.ok{background:#dcf7ec;color:#0b7a56}
+h1{font:800 clamp(30px,4.6vw,42px)/1.08 Outfit,sans-serif;letter-spacing:-.02em;margin:14px 0 10px;text-wrap:balance}
+p{margin:0 0 14px;color:var(--mute)}
+.steps{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:14px}
+.steps .dot{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#eef1ff;color:var(--cob);font:700 15px Outfit,sans-serif}
+.steps li.done .dot{background:var(--mint);color:#fff}
+.steps li.now{border-color:var(--cob);box-shadow:0 0 0 2px var(--cob) inset}
+.steps li.now .dot{background:var(--sun);color:#1b1500}
+.steps b{display:block;font-weight:600}
+.steps small{color:var(--mute);font-size:14px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:12px;font:600 16px Outfit,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;background:var(--cob);color:#fff}
+.btn.alt{background:#fff;color:var(--cob);border-color:var(--line)}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+textarea{width:100%;min-height:150px;border:1px solid var(--line);border-radius:12px;padding:12px;font:15px/1.5 Inter,sans-serif;color:var(--ink);background:#f7f8ff;resize:vertical}
+.note{font-size:14px;color:var(--mute);margin-top:16px;display:flex;gap:8px}
+.note .i{width:18px;height:18px;color:var(--cob);margin-top:2px}
+ol.how{padding-left:20px;color:var(--mute);margin:0 0 14px}
+ol.how li{margin:4px 0}
+[hidden]{display:none!important}
+.wm{display:inline-flex;flex-direction:column;line-height:1}.wm em{font-style:normal;color:#ffc531}.wm small{font:600 11px Inter,sans-serif;letter-spacing:.02em;opacity:.85;margin-top:3px}@media(max-width:600px){.wm small{display:none}}
+
+.mark{width:40px;height:40px;flex:none;display:block;border-radius:10px;box-shadow:0 0 0 2px #ffffff33}
+.wm .wmt{font:800 29px/1 Outfit,sans-serif;letter-spacing:-.01em;display:inline-flex;align-items:center}
+.wm small b{font-weight:800}
+
+.gn{display:inline-block!important;gap:0!important;font-weight:800;color:#fff;background:#04261b;border-radius:.34em;padding:0 .28em;line-height:1.3;white-space:nowrap;letter-spacing:-.005em}
+svg.aig{display:inline-block;height:1.16em!important;width:1.16em!important;min-width:0!important;border:0!important;border-radius:0!important;cursor:inherit!important;vertical-align:-.24em;color:#3dffc0;margin:0 -.1em 0 .02em;overflow:visible}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gbx{position:relative;display:inline-block;padding:.06em .2em .12em;margin-right:.1em;line-height:1}.gbx::before{content:"";position:absolute;inset:0;border:.085em solid var(--gf,#3dffc0);border-radius:.32em;-webkit-mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);pointer-events:none}.gai{color:var(--gf,#3dffc0)}svg.gsp{position:absolute;right:-.28em;top:-.3em;width:.56em!important;height:.56em!important;min-width:0!important;border:0!important;border-radius:0!important;color:var(--gf,#3dffc0);overflow:visible}.gn .gbx{padding:0;margin:0}.gn .gbx::before,.gn svg.gsp{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+</svg>
+<a class="top" href="/"><span class="wm"><span class="wmt"><span class="gbx">g<span class="gai">ai</span>c<svg class="gsp" viewBox="-1.05 -1.05 2.1 2.1" aria-hidden="true" focusable="false"><path d="M0 -1C0.09 -0.36 0.36 -0.09 1 0C0.36 0.09 0.09 0.36 0 1C-0.09 0.36 -0.36 0.09 -1 0C-0.36 -0.09 -0.09 -0.36 0 -1Z" fill="currentColor"/></svg></span>.now</span><small>Get <b>AI</b> Compliant Now</small></span></a>
+<main><div class="card" id="card">
+
+  <!-- Installed: the next step is in chat -->
+  <section data-state="installed">
+    <span class="badge ok">✓ <span data-plat></span> connected</span>
+    <h1>Your AI compliance hub is almost open</h1>
+    <p>gaic.now has sent you a message in <span data-plat></span>. Press <b>Start setup</b> there: four short forms, every answer pre-filled, about two minutes.</p>
+    <ol class="steps">
+      <li class="done"><span class="dot">✓</span><span><b>Signed up</b><small>Regions: <span data-regions>picked on the website</span></small></span></li>
+      <li class="done"><span class="dot">✓</span><span><b>gaic.now installed</b><small>Approved in <span data-plat></span></small></span></li>
+      <li class="now"><span class="dot">3</span><span><b>Finish setup in chat</b><small>Organisation, people and roles, alerts</small></span></li>
+      <li><span class="dot">4</span><span><b>Channels created and team invited</b><small>gaic.now does this when you press Finish setup</small></span></li>
+    </ol>
+    <div class="btns"><a class="btn" data-open href="#"><svg class="i"><use href="#i-chat"/></svg>Open <span data-plat></span></a></div>
+    <p class="note"><svg class="i"><use href="#i-info"/></svg><span>Nothing else to install and no new login. Everything from here happens in <span data-plat></span>.</span></p>
+  </section>
+
+  <!-- Teams: the app opens in Teams; install happens there -->
+  <section data-state="teams" hidden>
+    <span class="badge">Microsoft Teams</span>
+    <h1>Finish adding gaic.now in Teams</h1>
+    <p>Teams should have opened with gaic.now's install screen. If it didn't, use the button below.</p>
+    <ol class="steps">
+      <li class="done"><span class="dot">✓</span><span><b>Signed up</b><small>Regions: <span data-regions>picked on the website</span></small></span></li>
+      <li class="now"><span class="dot">2</span><span><b>Press Add in Teams</b><small>Choose <b>Add to a team</b> so gaic.now can create its channels there</small></span></li>
+      <li><span class="dot">3</span><span><b>Finish setup in chat</b><small>gaic.now sends you a setup card in a personal chat</small></span></li>
+      <li><span class="dot">4</span><span><b>Channels created and team invited</b></span></li>
+    </ol>
+    <div class="btns"><a class="btn" data-open href="#"><svg class="i"><use href="#i-chat"/></svg>Open Teams</a><a class="btn alt" href="?state=pending&amp;platform=teams">Teams says I can't add apps</a></div>
+  </section>
+
+  <!-- Google Workspace: install from the Marketplace listing -->
+  <section data-state="gchat" hidden>
+    <span class="badge">Google Workspace</span>
+    <h1>Finish adding gaic.now to Google Chat</h1>
+    <p>The Google Workspace Marketplace should have opened on gaic.now. If it didn't, use the button below.</p>
+    <ol class="steps">
+      <li class="done"><span class="dot">✓</span><span><b>Signed up</b><small>Regions: <span data-regions>picked on the website</span></small></span></li>
+      <li class="now"><span class="dot">2</span><span><b>Press Install</b><small>Install for yourself, or your Workspace admin installs it for everyone</small></span></li>
+      <li><span class="dot">3</span><span><b>Finish setup in chat</b><small>gaic.now sends you a setup card in a Google Chat message</small></span></li>
+      <li><span class="dot">4</span><span><b>Spaces created and team added</b><small>Your admin approves gaic.now creating spaces once</small></span></li>
+    </ol>
+    <div class="btns"><a class="btn" data-open href="#"><svg class="i"><use href="#i-chat"/></svg>Open the Marketplace</a><a class="btn alt" href="?state=pending&amp;platform=gchat">Google says I can't install apps</a></div>
+  </section>
+
+  <!-- Re-install -->
+  <section data-state="back" hidden>
+    <span class="badge ok">✓ Welcome back</span>
+    <h1>gaic.now is reconnected</h1>
+    <p>Your AI systems, evidence, people and settings are exactly as you left them. Your home card is waiting in <span data-plat></span>.</p>
+    <div class="btns"><a class="btn" data-open href="#"><svg class="i"><use href="#i-chat"/></svg>Open <span data-plat></span></a></div>
+  </section>
+
+  <!-- Admin approval needed -->
+  <section data-state="pending" hidden>
+    <span class="badge warn">Waiting for approval</span>
+    <h1 data-pending-title>Your IT team needs to allow gaic.now</h1>
+    <p data-pending-lead>Your organisation only lets admins add apps. Send them this message. When they approve, you will get gaic.now's setup card in chat and nothing is lost.</p>
+    <ol class="how" data-pending-how></ol>
+    <textarea id="req" aria-label="Message to send to your admin"></textarea>
+    <div class="btns"><button class="btn" id="copy" type="button"><svg class="i"><use href="#i-copy"/></svg><span>Copy message</span></button><a class="btn alt" id="mail" href="#">Email it</a></div>
+    <p class="note"><svg class="i"><use href="#i-info"/></svg><span>gaic.now asks only for what it uses: create 3 channels, post cards, and see who is in them so you can assign roles. It never reads your other messages.</span></p>
+  </section>
+
+  <!-- Cancelled on the consent screen -->
+  <section data-state="cancelled" hidden>
+    <span class="badge">No problem</span>
+    <h1>Nothing was installed</h1>
+    <p>You left the <span data-plat></span> approval screen, so gaic.now has no access to anything. If something there worried you, here is what each permission is for:</p>
+    <ol class="how">
+      <li><b>Create channels</b>: the three gaic.now channels for governance, alerts and reports</li>
+      <li><b>Post messages</b>: cards, reminders and the compliance report</li>
+      <li><b>See people</b>: so you can pick your compliance team and AI system owners</li>
+    </ol>
+    <div class="btns"><a class="btn" data-retry href="/#start">Try again</a><a class="btn alt" href="?state=pending" data-pending-link>I need my admin's approval</a></div>
+  </section>
+
+  <!-- Something went wrong -->
+  <section data-state="error" hidden>
+    <span class="badge bad">Something went wrong</span>
+    <h1>We couldn't finish connecting gaic.now</h1>
+    <p>This is usually a short-lived problem with the approval screen. Try once more. If it happens again, your workspace may need an admin to approve gaic.now.</p>
+    <div class="btns"><a class="btn" data-retry href="/#start">Try again</a><a class="btn alt" href="?state=pending" data-pending-link>Ask my admin</a></div>
+  </section>
+
+</div></main>
+<script>
+{
+  const q = new URLSearchParams(location.search);
+  const platform = ['teams', 'gchat'].includes(q.get('platform')) ? q.get('platform') : 'slack';
+  const P = { teams: 'Microsoft Teams', gchat: 'Google Chat', slack: 'Slack' }[platform];
+  const states = ['installed', 'teams', 'gchat', 'back', 'pending', 'cancelled', 'error'];
+  let state = q.get('state');
+  if (!states.includes(state)) state = platform === 'slack' ? 'installed' : platform;
+  document.querySelectorAll('section[data-state]').forEach((s) => { s.hidden = s.dataset.state !== state; });
+  document.querySelectorAll('[data-plat]').forEach((e) => { e.textContent = P; });
+  document.title = `gaic.now · ${{ installed: 'Almost there', teams: 'Add in Teams', gchat: 'Add in Google Chat', back: 'Welcome back', pending: 'Waiting for approval', cancelled: 'Nothing installed', error: 'Try again' }[state]}`;
+
+  // Deep link back into chat (only Slack/Teams hosts are allowed)
+  const open = q.get('open');
+  const home = { teams: 'https://teams.microsoft.com/', gchat: 'https://chat.google.com/', slack: 'https://slack.com/' }[platform];
+  const safe = open && /^https:\/\/(slack\.com|app\.slack\.com|teams\.microsoft\.com|workspace\.google\.com|chat\.google\.com)\//.test(open) ? open : home;
+  document.querySelectorAll('[data-open]').forEach((a) => { a.href = safe; });
+
+  // Regions picked in the sign-up sheet
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem('gaic-signup') || '{}'); } catch {}
+  if (saved.regionNames?.length) document.querySelectorAll('[data-regions]').forEach((e) => { e.textContent = saved.regionNames.join(', '); });
+  const retry = `/?signup=${platform}${saved.region ? `#${saved.region}` : ''}`;
+  document.querySelectorAll('[data-retry]').forEach((a) => { a.href = retry; });
+  document.querySelectorAll('[data-pending-link]').forEach((a) => { a.href = `?state=pending&platform=${platform}`; });
+
+  // Admin-approval request message
+  const how = document.querySelector('[data-pending-how]');
+  const steps = {
+    teams: ['Open the Teams admin center, then Teams apps, then Manage apps', 'Find gaic.now and set it to Allowed', 'Optional: grant permissions so gaic.now can create its three channels'],
+    gchat: ['Open the Google Admin console, then Apps, then Google Workspace Marketplace apps', 'Find gaic.now and install it for the organisation (or allow users to install it)', 'Approve gaic.now creating spaces, so it can make its three spaces'],
+    slack: ['Open Slack, then Tools and settings, then Manage apps', 'Find the request for gaic.now and press Approve', 'Slack lets the requester finish the install'],
+  }[platform];
+  how.innerHTML = steps.map((s) => `<li>${s}</li>`).join('');
+  if (platform === 'slack') {
+    document.querySelector('[data-pending-title]').textContent = 'Your Slack admin needs to approve gaic.now';
+    document.querySelector('[data-pending-lead]').textContent = 'Slack has sent them your request. Send this message too, so they know what gaic.now is and why you need it.';
+  }
+  const where = saved.regionNames?.length ? ` for ${saved.regionNames.join(', ')}` : '';
+  const msg = `Hi,\n\nCould you approve gaic.now (Get AI Compliant Now) in ${P}? We want to use it to track our AI systems against AI laws${where} and produce compliance reports, all inside ${P}.\n\nWhat it needs:\n- Create 3 ${platform === 'gchat' ? 'spaces' : 'channels'}: gaic-governance, gaic-alerts, gaic-reports\n- Post messages and cards in those channels and in direct messages\n- See who is in those ${platform === 'gchat' ? 'spaces' : 'channels'} so we can assign roles\n\nIt does not read our other messages. Steps:\n${steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\nThanks!`;
+  const ta = document.getElementById('req');
+  ta.value = msg;
+  document.getElementById('mail').href = `mailto:?subject=${encodeURIComponent(`Please approve gaic.now in ${P}`)}&body=${encodeURIComponent(msg)}`;
+  document.getElementById('copy').addEventListener('click', async (e) => {
+    try { await navigator.clipboard.writeText(ta.value); } catch { ta.select(); document.execCommand('copy'); }
+    e.currentTarget.querySelector('span').textContent = 'Copied ✓';
+  });
+}
+</script>
+<script>
+/* gaic.now brand highlight: wraps every "gaic.now" in visible text, including text added later */
+(()=>{const RX=/gaic\.now(?![\w\/-])/gi;
+const walk=(root)=>{if(!root||!root.ownerDocument&&root!==document)return;const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:(n)=>{if(!/gaic\.now/i.test(n.data))return 2;const p=n.parentElement;return !p||p.closest('.gn,script,style,textarea,option,select,svg,title,code')?2:1}});const list=[];while(tw.nextNode())list.push(tw.currentNode);
+for(const n of list){const f=document.createDocumentFragment();let last=0;n.data.replace(RX,(m,i)=>{f.append(n.data.slice(last,i));const s=document.createElement('span');s.className='gn';s.innerHTML='<span class="gbx">g<span class="gai">ai</span>c<svg class="gsp" viewBox="-1.05 -1.05 2.1 2.1" aria-hidden="true" focusable="false"><path d="M0 -1C0.09 -0.36 0.36 -0.09 1 0C0.36 0.09 0.09 0.36 0 1C-0.09 0.36 -0.36 0.09 -1 0C-0.36 -0.09 -0.09 -0.36 0 -1Z" fill="currentColor"/></svg></span>.now';f.append(s);last=i+m.length;return m});f.append(n.data.slice(last));n.replaceWith(f)}};
+walk(document.body);new MutationObserver((ms)=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)walk(n);else if(n.nodeType===3&&n.parentElement)walk(n.parentElement)}}).observe(document.body,{childList:true,subtree:true});})();
+</script>
+</body>
+</html>

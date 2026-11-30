@@ -1,0 +1,247 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.5",
+  "msteams": {
+    "width": "Full"
+  },
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "gaic.now setup · 1 of 4",
+      "size": "Large",
+      "weight": "Bolder",
+      "color": "Accent",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "🏢 Tell gaic.now about your organisation. Everything is pre-filled; change what is wrong.",
+      "wrap": true
+    },
+    {
+      "type": "Input.Text",
+      "id": "orgName",
+      "label": "🏢 Organisation name",
+      "isRequired": true,
+      "errorMessage": "Required",
+      "value": "Acme Global Bank"
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "sector",
+      "label": "🏭 Sector",
+      "choices": [
+        {
+          "title": "💳 Financial services",
+          "value": "financial"
+        },
+        {
+          "title": "🩺 Healthcare and life sciences",
+          "value": "healthcare"
+        },
+        {
+          "title": "🏛️ Public sector",
+          "value": "public"
+        },
+        {
+          "title": "🏭 Manufacturing and industrials",
+          "value": "manufacturing"
+        },
+        {
+          "title": "💻 Technology",
+          "value": "technology"
+        },
+        {
+          "title": "🛍️ Retail and consumer",
+          "value": "retail"
+        },
+        {
+          "title": "⚡ Energy and utilities",
+          "value": "energy"
+        },
+        {
+          "title": "📡 Telecoms and media",
+          "value": "telecoms"
+        },
+        {
+          "title": "🎓 Education",
+          "value": "education"
+        },
+        {
+          "title": "🏢 Other",
+          "value": "other"
+        }
+      ],
+      "style": "compact",
+      "isRequired": true,
+      "errorMessage": "Required",
+      "value": "technology"
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "size",
+      "label": "👥 Size",
+      "choices": [
+        {
+          "title": "Under 50 people",
+          "value": "xs"
+        },
+        {
+          "title": "50 to 249",
+          "value": "sm"
+        },
+        {
+          "title": "250 to 999",
+          "value": "md"
+        },
+        {
+          "title": "1,000 or more",
+          "value": "lg"
+        }
+      ],
+      "style": "compact",
+      "isRequired": true,
+      "errorMessage": "Required",
+      "value": "sm"
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "hq",
+      "label": "📍 Headquarters",
+      "choices": [
+        {
+          "title": "🇸🇦 Saudi Arabia",
+          "value": "sa"
+        },
+        {
+          "title": "🇦🇪 United Arab Emirates",
+          "value": "ae"
+        },
+        {
+          "title": "🇪🇺 European Union",
+          "value": "eu"
+        },
+        {
+          "title": "🇬🇧 United Kingdom",
+          "value": "uk"
+        },
+        {
+          "title": "🇺🇸 United States",
+          "value": "us"
+        },
+        {
+          "title": "🇨🇦 Canada",
+          "value": "ca"
+        },
+        {
+          "title": "🇧🇷 Brazil",
+          "value": "br"
+        },
+        {
+          "title": "🇨🇳 China",
+          "value": "cn"
+        },
+        {
+          "title": "🇸🇬 Singapore",
+          "value": "sg"
+        },
+        {
+          "title": "🇮🇳 India",
+          "value": "in"
+        },
+        {
+          "title": "🇯🇵 Japan",
+          "value": "jp"
+        },
+        {
+          "title": "🇰🇷 South Korea",
+          "value": "kr"
+        },
+        {
+          "title": "🌐 Global",
+          "value": "global"
+        }
+      ],
+      "style": "compact",
+      "isRequired": true,
+      "errorMessage": "Required",
+      "value": "eu"
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "regions",
+      "label": "🌍 Where do you build, sell or use AI?",
+      "choices": [
+        {
+          "title": "🇸🇦 Saudi Arabia",
+          "value": "sa"
+        },
+        {
+          "title": "🇦🇪 United Arab Emirates",
+          "value": "ae"
+        },
+        {
+          "title": "🇪🇺 European Union",
+          "value": "eu"
+        },
+        {
+          "title": "🇬🇧 United Kingdom",
+          "value": "uk"
+        },
+        {
+          "title": "🇺🇸 United States",
+          "value": "us"
+        },
+        {
+          "title": "🇨🇦 Canada",
+          "value": "ca"
+        },
+        {
+          "title": "🇧🇷 Brazil",
+          "value": "br"
+        },
+        {
+          "title": "🇨🇳 China",
+          "value": "cn"
+        },
+        {
+          "title": "🇸🇬 Singapore",
+          "value": "sg"
+        },
+        {
+          "title": "🇮🇳 India",
+          "value": "in"
+        },
+        {
+          "title": "🇯🇵 Japan",
+          "value": "jp"
+        },
+        {
+          "title": "🇰🇷 South Korea",
+          "value": "kr"
+        },
+        {
+          "title": "🌐 Global",
+          "value": "global"
+        }
+      ],
+      "isMultiSelect": true,
+      "style": "compact",
+      "isRequired": true,
+      "errorMessage": "Pick at least one",
+      "value": "eu,uk,us,sa"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Next ➡️",
+      "style": "positive",
+      "data": {
+        "gaicForm": "setup-org",
+        "meta": null
+      }
+    }
+  ]
+}

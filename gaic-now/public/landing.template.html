@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22gaic.now%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%232140ff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2224%22%20width%3D%2278%22%20height%3D%2280%22%20rx%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M30%2088L43%2042H53L66%2088H57L54.2%2078H41.8L39%2088ZM44%2070H52L48%2055Z%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2258%22%20width%3D%229.5%22%20height%3D%2230%22%20rx%3D%221.5%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%2276.75%22%20cy%3D%2247%22%20r%3D%225.8%22%20fill%3D%22%233dffc0%22%2F%3E%3Cpath%20d%3D%22M93%208C94.71%2020.16%2099.84%2025.29%20112%2027C99.84%2028.71%2094.71%2033.84%2093%2046C91.29%2033.84%2086.16%2028.71%2074%2027C86.16%2025.29%2091.29%2020.16%2093%208Z%22%20fill%3D%22%233dffc0%22%20stroke%3D%22%232140ff%22%20stroke-width%3D%227%22%20paint-order%3D%22stroke%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gaic.now · Get AI Compliant Now</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident, colourful product website for compliance teams, localised per country
+   IDEA an official passport of stamps: pick your country, see the rules stamped for it
+   PICTURE a clickable world map of covered jurisdictions, plus the chat window answering a Compliance report button press
+   COLOUR white ground, cobalt #2140ff field, sunflower #ffc531, coral #ff4f6e accent, mint #12b886 for passing
+   TYPE Outfit 700 display + Inter text
+   LAYOUT laptop: title band over picture row, then full-width map band; phone: title, picture, buttons, map, stacked sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1230);--ink:light-dark(#0d1433,#eef1ff);--mute:light-dark(#4b557a,#aab3d9);--cob:#2140ff;--cobd:light-dark(#1a33cc,#7b8fff);--sun:#ffc531;--cor:#ff4f6e;--mint:#12b886;--sky:light-dark(#eef1ff,#141c45);--card:light-dark(#ffffff,#111a40);--line:light-dark(#dfe3f5,#26305e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,56px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,44px);font-weight:700}
+h3{font-size:19px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.i{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:12px;font:600 16px Outfit,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.b-slack{background:#fff;color:#1d1c1d;border-color:#fff}
+.b-teams{background:var(--sun);color:#1b1500}
+.b-gchat{background:#fff;color:#1f1f1f;border-color:#fff}
+.btn .pl{width:22px;height:22px;flex:none}
+.b-teams .pl{background:#fff;border-radius:6px;padding:2px;width:26px;height:26px}
+.plstrip{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:18px 0 0;padding:10px 16px;background:#fff;border-radius:14px;width:fit-content;max-width:100%;color:#3c4043;box-shadow:0 8px 24px #0d143333}
+.plstrip>small{font:600 13px Inter,sans-serif;color:#5f6368;letter-spacing:.04em;text-transform:uppercase}
+.plstrip .plw{height:22px;width:auto}
+.plstrip .pt{display:inline-flex;align-items:center;gap:6px;font:600 15px "Segoe UI",Inter,sans-serif;color:#242424}
+.plstrip .pt .pl{width:22px;height:22px}
+.plstrip .gw .plw{height:18px}
+.chats{background:var(--sky)}
+.chats .sec-h{margin-bottom:28px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.pcard .lg{height:56px;display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:0 16px;width:fit-content}
+.pcard .lg .plw{height:28px;width:auto}.pcard .lg .pl{width:32px;height:32px}
+.pcard .lg b{font:600 19px "Segoe UI",Inter,sans-serif;color:#242424}
+.pcard h3{margin:4px 0 0;font:700 20px Outfit,sans-serif}
+.pcard p{margin:0;color:var(--mute)}
+.pcard ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.pcard .btn{margin-top:auto;align-self:flex-start;border-color:var(--line)}
+.pnote{font-size:13px;color:var(--mute);margin:18px 0 0}
+@media(max-width:980px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+nav{position:sticky;top:0;z-index:20;background:var(--cob);color:#fff;border-bottom:1px solid #ffffff22}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px Outfit,sans-serif;text-decoration:none}
+.seal{width:36px;height:36px;border-radius:50%;background:var(--sun);color:var(--cob);display:grid;place-items:center}
+.seal .i{width:20px;height:20px;stroke-width:2.4}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.links a{text-decoration:none;opacity:.9;font-weight:500}
+.links a:hover{opacity:1;text-decoration:underline}
+.where{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;background:#ffffff1f;border:1px solid #ffffff44;color:#fff;font:600 15px Inter,sans-serif;text-decoration:none}
+.where .i{width:18px;height:18px;color:var(--sun)}
+.where b{font:800 13px Outfit,sans-serif;background:var(--sun);color:#1b1500;border-radius:6px;padding:2px 6px}
+header{background:var(--cob);color:#fff;padding-bottom:0}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:18px;margin:18px 0 26px;max-width:36em;color:#dfe5ff}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+.stat{background:#ffffff14;border:1px solid #ffffff2e;border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.stat b{font:800 24px Outfit,sans-serif;display:block;line-height:1;white-space:nowrap}
+.stat span{font-size:13px;color:#d6ddff}
+.stat .i{color:var(--sun)}
+.stage{position:relative;padding:28px 0 0}
+.chat{background:#fff;color:#0d1433;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px #0004;overflow:hidden;position:relative;z-index:2}
+.chat-top{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #e6e9f6;font:600 15px Outfit,sans-serif}
+.chat-top .dot{width:10px;height:10px;border-radius:50%}
+.chat-top .ch{display:flex;align-items:center;gap:6px;margin-left:8px}
+.chat-top .ch .i{width:18px;height:18px;color:var(--cob)}
+.msg{display:flex;gap:12px;padding:14px 16px 0}
+.av{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none;color:#fff;font-weight:600}
+.av .i{width:20px;height:20px}
+.msg small{color:#6b7394;font-size:13px}
+.cmd{font:500 14px ui-monospace,Menlo,monospace;background:#eef1ff;color:#2140ff;padding:3px 8px;border-radius:6px}
+.rep{border:1px solid #e6e9f6;border-left:4px solid var(--cob);border-radius:12px;padding:14px;margin:8px 0 16px}
+.rep-h{display:flex;align-items:center;gap:14px}
+.gauge{width:86px;height:86px;border-radius:50%;background:conic-gradient(var(--sun) 0 calc(var(--p)*1%),#e8ebf7 0);display:grid;place-items:center;flex:none}
+.gauge b{width:64px;height:64px;border-radius:50%;background:#fff;display:grid;place-items:center;font:800 22px Outfit,sans-serif}
+.rows{display:grid;gap:7px;margin-top:12px}
+.row{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px}
+.row .bar{height:9px;border-radius:5px;background:#eef0f8;overflow:hidden}
+.row .bar i{display:block;height:100%;border-radius:5px}
+.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:4px 10px;border-radius:99px;background:#f2f4fb;font-weight:500}
+.chip .i{width:15px;height:15px}
+.stamp{position:absolute;z-index:3;width:84px;height:84px;border-radius:50%;border:3px dashed currentColor;display:grid;place-items:center;text-align:center;font:800 15px/1 Outfit,sans-serif;transform:rotate(var(--r));background:var(--cob);padding:6px}
+.isob{position:absolute;z-index:4;right:-10px;bottom:-22px;display:flex;align-items:center;gap:10px;background:var(--sun);color:#1b1500;text-decoration:none;border-radius:16px;padding:8px 14px 8px 8px;box-shadow:0 12px 30px #0d143340;transform:rotate(-2deg);max-width:calc(100% - 20px)}
+.isob:hover{transform:rotate(0) scale(1.03)}
+.isob .isom{flex:none;width:46px;height:46px;border-radius:50%;background:#0d1433;color:var(--sun);display:grid;place-items:center;text-align:center;font:800 11px/1.05 Outfit,sans-serif;border:2px dashed var(--sun);outline:3px solid #0d1433}
+.isob b{display:block;font:800 16px/1.15 Outfit,sans-serif}
+.isob small{display:block;font:700 13px Inter,sans-serif;opacity:.85;margin-top:2px}
+@media (prefers-reduced-motion:no-preference){.isob{animation:thump .7s cubic-bezier(.2,1.6,.4,1) both;animation-delay:.8s;--r:-2deg}}
+@media(max-width:600px){.isob{right:0;bottom:-18px}.isob b{font-size:14px}.isob small{font-size:12px}}
+.stamp small{display:block;font:600 10px Inter,sans-serif;margin-top:3px}
+@media (prefers-reduced-motion:no-preference){.stamp{animation:thump .7s cubic-bezier(.2,1.6,.4,1) both;animation-delay:var(--d)}@keyframes thump{from{transform:rotate(var(--r)) scale(1.8);opacity:0}}}
+.mapband{background:#14227a;color:#fff}
+.mapbar{background:var(--sun);color:#1b1500;padding:10px max(5vw,16px)}
+.mapbar .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-weight:600}
+.mapbar .i{color:var(--cor)}
+.barcode{font:800 13px Outfit,sans-serif;background:#1b1500;color:var(--sun);border-radius:6px;padding:3px 7px}
+.mapbar button{margin-left:auto;min-height:44px;padding:0 16px;border-radius:99px;border:2px solid #1b1500;background:#1b1500;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.mapbar button .i{color:var(--sun);width:20px;height:20px}
+.mappanel{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s ease}
+.mapband.collapsed .mappanel{grid-template-rows:0fr}
+.mapinner{overflow:hidden}
+.mapinner>.wrap{padding:clamp(20px,3vw,40px) max(5vw,16px) clamp(24px,3vw,44px)}
+.mapband.collapsed .mapinner{visibility:hidden;transition:visibility 0s .45s}
+@media (prefers-reduced-motion:reduce){.mappanel{transition:none}}
+.maphead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:16px}
+.maphead p{color:#cfd7ff;max-width:34em}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:#cfd7ff}
+.legend>span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.mapbox{position:relative;background:#1b2c99;border-radius:22px;padding:clamp(8px,1.5vw,16px);max-width:1000px;margin:0 auto}
+#map{display:block;width:100%;height:auto}
+#map path{fill:#ffffff26;stroke:#1b2c99;stroke-width:.5;cursor:pointer;transition:fill .15s}
+#map .cov{fill:#8ea2ff}
+#map .mk{stroke:#fff;stroke-width:2}
+#map .hot{fill:var(--sun)}
+#map .sel{fill:var(--cor)}
+#map .mk.sel{fill:var(--cor)}
+.tip{position:absolute;pointer-events:none;background:#fff;color:#0d1433;border-radius:10px;padding:8px 12px;font-size:14px;box-shadow:0 6px 20px #0005;display:none;white-space:nowrap;z-index:4}
+.tip b{font-family:Outfit,sans-serif}
+.picks{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:center}
+.picks button{min-height:44px;padding:0 14px;border-radius:99px;border:2px solid #ffffff44;background:transparent;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.picks button b{font:800 12px Outfit,sans-serif;background:#ffffff26;border-radius:5px;padding:2px 5px}
+.picks button[aria-pressed=true]{background:#fff;color:#14227a;border-color:#fff}
+.picks button[aria-pressed=true] b{background:var(--cor);color:#fff}
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:30px}
+.sec-h p{color:var(--mute);font-size:17px}
+.rules{background:var(--sky)}
+.law{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,2.5vw,28px);margin-bottom:16px}
+.law-top{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.law-top .code{width:auto}
+.law-top h3{font-size:clamp(20px,2.2vw,26px)}
+.law-top .sub{color:var(--mute);font-size:15px;margin-top:4px}
+.law-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:18px}
+.law-grid>div>p{color:var(--mute)}
+.facts{display:grid;gap:10px;margin-top:16px}
+.fact{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.fact .i{width:20px;height:20px;color:var(--cobd);margin-top:2px}
+.fact b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.tiers{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.tchip{font-size:13px;font-weight:600;padding:5px 10px;border-radius:99px;color:#fff}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:0;position:relative}
+.tl li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.tl time{font:700 14px Outfit,sans-serif;white-space:nowrap;padding:3px 8px;border-radius:7px;background:var(--sky);color:var(--cobd);height:max-content}
+.tl li.future time{background:var(--sun);color:#1b1500}
+.tl small{display:block;color:var(--mute);font-size:13px;margin-top:6px}
+.obs{margin-top:18px}
+.obs summary{cursor:pointer;font:600 16px Outfit,sans-serif;display:flex;gap:10px;align-items:center;list-style:none;min-height:44px}
+.obs summary::-webkit-details-marker{display:none}
+.obs summary .i{color:var(--cor)}
+.oblist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.ob{display:flex;gap:10px;align-items:flex-start;font-size:14px;background:var(--sky);border-radius:10px;padding:10px 12px}
+.ob .i{width:18px;height:18px;flex:none;margin-top:1px}
+.ob code{font-size:12px;color:var(--mute);display:block}
+.open{margin-top:14px;font-size:14px;color:var(--mute);display:flex;gap:8px}
+.open .i{width:18px;height:18px;color:var(--cor);flex:none;margin-top:2px}
+.also{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.also a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.also a .i{width:18px;height:18px;color:var(--cobd)}
+.ksa{margin-top:22px;display:none}
+.ksa.on{display:block}
+.ladder{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:12px;align-items:end;max-width:560px}
+.rung{border-radius:10px 10px 4px 4px;color:#fff;font:600 13px Outfit,sans-serif;padding:8px 4px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;justify-content:flex-end}
+.rung .i{width:18px;height:18px}
+.duties{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.duty{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.duty .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;flex:none}
+.duty p{font-size:14px;color:var(--mute)}
+.demo{background:var(--bg)}
+.np{display:flex;gap:10px;flex-wrap:wrap;margin:-8px 0 24px}
+.np span{display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border-radius:99px;background:var(--sky);font-weight:600;font-size:15px}
+.np .i{width:20px;height:20px;color:var(--cor)}
+.dgrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:start}
+.ptog{display:flex;flex-wrap:wrap;gap:6px;background:var(--sky);padding:5px;border-radius:14px}
+.ptog button{flex:1 1 auto;padding:0 10px;min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;display:inline-flex;gap:6px;align-items:center;justify-content:center}
+.ptog button .i{width:18px;height:18px}
+.ptog button[aria-pressed=true]{background:var(--card);box-shadow:0 2px 8px #0d143322;color:var(--cobd)}
+.dsteps{list-style:none;padding:0;margin:14px 0;display:grid;gap:6px}
+.dsteps button{width:100%;text-align:left;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:inherit;position:relative;overflow:hidden}
+.dsteps .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center}
+.dsteps .ic .i{width:20px;height:20px}
+.dsteps b{font:600 16px Outfit,sans-serif;display:block}
+.dsteps small{color:var(--mute);font-size:13px;line-height:1.35;display:block}
+.dsteps button[aria-current=step]{border-color:var(--cob);box-shadow:0 0 0 2px var(--cob) inset}
+.dsteps button.done .ic{opacity:.6}
+.dsteps .prog{position:absolute;left:0;bottom:0;height:3px;background:var(--cob);width:0}
+.dplay{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.dplay .i{width:18px;height:18px}
+.win{border-radius:16px;overflow:hidden;box-shadow:0 18px 50px #0d143333;border:1px solid #0d143322;background:#fff;color:#1d1c1d;font-size:15px}
+.wtop{display:flex;align-items:center;gap:7px;padding:9px 14px;background:#2b0b2c;color:#e8d9e9}
+.win[data-p=teams] .wtop{background:#ebebf3;color:#242424}
+.wtop .dot{width:11px;height:11px;border-radius:50%}
+.wname{margin-left:10px;font:600 14px Inter,sans-serif}
+.wbody{display:flex;height:560px}
+.rail{display:none;width:60px;background:#ebebf3;flex-direction:column;align-items:center;gap:6px;padding-top:10px}
+.win[data-p=teams] .rail{display:flex}
+.ri{width:40px;height:40px;border-radius:9px;display:grid;place-items:center;color:#616161}
+.ri .i{width:20px;height:20px}
+.ri.on{background:#fff;color:#5b5fc7}
+.side{width:210px;flex:none;background:#3f0e40;color:#cfc3cf;padding:12px 8px;overflow:hidden}
+.win[data-p=teams] .side{background:#f5f5f5;color:#424242;border-right:1px solid #e0e0e0}
+.side .ws{font:700 16px Inter,sans-serif;color:#fff;padding:2px 10px 12px}
+.win[data-p=teams] .side .ws{color:#242424}
+.side .lbl{font-size:13px;padding:6px 10px;opacity:.8}
+.ch{display:flex;align-items:center;gap:6px;padding:5px 10px;border-radius:6px;font-size:15px;white-space:nowrap}
+.ch.on{background:#1164a3;color:#fff}
+.win[data-p=teams] .ch.on{background:#fff;color:#242424;font-weight:600;box-shadow:0 1px 3px #0002}
+.ch .bdg{margin-left:auto;background:#e01e5a;color:#fff;font-size:12px;font-weight:700;border-radius:9px;padding:0 6px}
+.win[data-p=teams] .ch .bdg{background:#c4314b}
+.ch.new{animation:pop .5s ease both}
+@keyframes pop{from{transform:translateX(-12px);opacity:0}}
+.pane{flex:1;display:flex;flex-direction:column;min-width:0;background:#fff}
+.win[data-p=teams] .pane{background:#f5f5f5}
+.phead{display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:1px solid #e3e3e3;background:#fff}
+.phead b{font:700 16px Inter,sans-serif}
+.tabs{display:none;gap:14px;font-size:14px;color:#616161}
+.tabs .on{color:#242424;border-bottom:2px solid #5b5fc7;font-weight:600}
+.win[data-p=teams] .tabs{display:flex}
+.feed{flex:1;overflow-y:auto;padding:8px 0 10px;scroll-behavior:smooth}
+.m{display:flex;gap:10px;padding:8px 16px}
+.m.anim,.sys.anim{animation:rise .35s ease both}
+@keyframes rise{from{transform:translateY(8px);opacity:0}}
+.win[data-p=teams] .m{margin:8px 14px;padding:12px 14px;background:#fff;border-radius:6px;box-shadow:0 1px 2px #0002}
+.m .av{width:36px;height:36px;border-radius:8px;flex:none;display:grid;place-items:center;color:#fff;font:700 14px Inter,sans-serif}
+.win[data-p=teams] .m .av{border-radius:50%;width:32px;height:32px}
+.m .av .i{width:20px;height:20px}
+.m .who{font-weight:700}
+.m .who small{font-weight:400;color:#616061;font-size:13px;margin-left:6px}
+.m .app{font-size:11px;font-weight:700;background:#e8e8e8;color:#616061;border-radius:3px;padding:1px 4px;margin-left:5px}
+.m .body{min-width:0;flex:1}
+.m code{font:13px ui-monospace,Menlo,monospace;background:#f3f3f3;border:1px solid #e3e3e3;color:#c01343;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.m .cmdtxt code{color:#1264a3}
+.sys{padding:6px 16px;color:#616061;font-size:14px}
+.win[data-p=teams] .sys{text-align:center}
+.blk{margin-top:4px;line-height:1.45}
+.blk .h{font:800 17px Inter,sans-serif;margin:6px 0 4px}
+.blk .sec{margin:6px 0;overflow-wrap:anywhere}
+.blk .flds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px;margin:6px 0}
+.blk hr{border:0;border-top:1px solid #e3e3e3;margin:8px 0}
+.blk .ctx{font-size:13px;color:#616061;margin:6px 0}
+.blk .acts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 2px}
+.blk .bt{border:1px solid #c7c7c7;border-radius:6px;padding:5px 12px;font-weight:700;font-size:14px;background:#fff;color:#1d1c1d}
+.blk .bt.pri{background:#007a5a;border-color:#007a5a;color:#fff}
+.slk-card{border-left:4px solid #dddddd;padding-left:12px}
+.ac{border:1px solid #e0e0e0;border-radius:6px;padding:12px 14px;margin-top:6px;background:#fff}
+.ac .h{color:#5b5fc7}
+.ac .acts{border-top:1px solid #edebe9;padding-top:10px;margin-top:10px}
+.ac .bt{border-color:#d1d1d1;font-weight:600;color:#242424}
+.ac .bt.pri{background:#5b5fc7;border-color:#5b5fc7;color:#fff}
+.form{border:1px solid #dcdcdc;border-radius:10px;overflow:hidden;margin-top:6px;max-width:520px;background:#fff}
+.form .fh{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid #eee;font-weight:800}
+.win[data-p=teams] .form .fh{color:#5b5fc7}
+.form .fb{padding:10px 14px;display:grid;gap:9px}
+.form label{font-size:13px;font-weight:700;display:block;margin-bottom:3px}
+.form .inp{border:1px solid #c7c7c7;border-radius:6px;min-height:34px;padding:6px 10px;display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.form .inp.active{border-color:#1264a3;box-shadow:0 0 0 2px #1264a333}
+.win[data-p=teams] .form .inp.active{border-color:#5b5fc7;box-shadow:0 0 0 2px #5b5fc733}
+.form .tg{background:#eef1f6;border-radius:4px;padding:1px 7px;font-size:13px;animation:pop .3s ease both}
+.form .ff{display:flex;justify-content:flex-end;gap:8px;padding:10px 14px;border-top:1px solid #eee}
+.form .ff .bt{border:1px solid #c7c7c7;border-radius:6px;padding:6px 14px;font-weight:700;font-size:14px;background:#fff}
+.form .ff .go{background:#007a5a;border-color:#007a5a;color:#fff;transition:transform .15s}
+.win[data-p=teams] .form .ff .go{background:#5b5fc7;border-color:#5b5fc7}
+.form .ff .go.press{transform:scale(.92);filter:brightness(.85)}
+.blk .bt{transition:transform .15s,box-shadow .15s}
+.blk .bt.press{transform:scale(.92);box-shadow:0 0 0 3px #ffc53199;filter:brightness(.9)}
+.composer{margin:0 14px 14px;border:1px solid #c7c7c7;border-radius:8px;padding:10px 12px;display:flex;align-items:center;min-height:46px;font-size:15px;background:#fff}
+.win[data-p=teams] .composer{border:0;border-bottom:2px solid #5b5fc7;border-radius:4px}
+/* Google Chat look: light shell, rounded nav pills, card messages, blue pill buttons */
+.win[data-p=gchat]{font-family:"Google Sans",Roboto,Inter,sans-serif}
+.win[data-p=gchat] .wtop{background:#f6f8fc;color:#1f1f1f;border-bottom:1px solid #e1e3e1}
+.win[data-p=gchat] .side{background:#f6f8fc;color:#444746}
+.win[data-p=gchat] .side .ws{color:#1f1f1f;display:flex;align-items:center;gap:8px}
+.win[data-p=gchat] .side .ws .pl{width:22px;height:22px}
+.win[data-p=gchat] .ch{border-radius:99px;padding:6px 12px}
+.win[data-p=gchat] .ch.on{background:#d3e3fd;color:#041e49;font-weight:600}
+.win[data-p=gchat] .ch .bdg{background:#0b57d0}
+.win[data-p=gchat] .pane{background:#fff;border-radius:16px 0 0 0}
+.win[data-p=gchat] .m .av{border-radius:50%;width:32px;height:32px}
+.win[data-p=gchat] .m .app{background:#e8f0fe;color:#0b57d0;border-radius:4px}
+.win[data-p=gchat] .sys{text-align:center;font-size:13px}
+.gc{border:1px solid #dadce0;border-radius:12px;padding:14px 16px;margin-top:6px;background:#fff;max-width:540px}
+.gc .h{color:#1f1f1f;font-size:16px}
+.gc .bt{border-radius:99px;border-color:#747775;color:#0b57d0;font-weight:500}
+.gc .bt.pri{background:#0b57d0;border-color:#0b57d0;color:#fff}
+.win[data-p=gchat] .form{border-radius:12px;border-color:#dadce0}
+.win[data-p=gchat] .form .fh{color:#1f1f1f;font-weight:600}
+.win[data-p=gchat] .form .inp{border-radius:4px;border-color:#747775}
+.win[data-p=gchat] .form .inp.active{border-color:#0b57d0;box-shadow:0 0 0 1px #0b57d0}
+.win[data-p=gchat] .form .ff .bt{border-radius:99px}
+.win[data-p=gchat] .form .ff .go{background:#0b57d0;border-color:#0b57d0}
+.win[data-p=gchat] .composer{border:0;background:#f0f4f9;border-radius:99px}
+.composer .ph{color:#8b8b8b}
+.composer .ph.t{color:#1d1c1d}
+.caret{width:2px;height:18px;background:#1d1c1d;margin-left:1px;opacity:0}
+.caret.on{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:1}}
+.send{margin-left:auto;color:#8b8b8b}
+.send .i{width:20px;height:20px}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.vs>div{border-radius:18px;padding:20px 22px;background:var(--sky)}
+.vs .good{background:#12b8861f}
+.vs ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.vs li{display:flex;gap:10px;align-items:flex-start}
+.vs li .i{width:20px;height:20px;margin-top:2px;color:var(--cor)}
+.vs .good li .i{color:var(--mint)}
+@media(max-width:980px){.dgrid{grid-template-columns:minmax(0,1fr)}.win{order:-1}.dsteps{grid-template-columns:repeat(3,minmax(0,1fr))}.dsteps small{display:none}}
+@media(max-width:600px){.side,.rail{display:none!important}.wbody{height:520px}.dsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.vs{grid-template-columns:minmax(0,1fr)}.blk .flds{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.m.anim,.sys.anim,.ch.new,.form .tg{animation:none}.caret.on{animation:none;opacity:1}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.step .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;color:#fff;margin-bottom:14px}
+.step .ic .i{width:28px;height:28px}
+.step p{color:var(--mute);font-size:15px;margin-top:6px}
+.step code{font-size:13px;background:var(--sky);padding:2px 6px;border-radius:5px;color:var(--cobd)}
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.feat{border-radius:16px;padding:20px;background:var(--card);border:1px solid var(--line)}
+.feat .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:12px}
+.feat p{color:var(--mute);font-size:15px;margin-top:6px}
+.libbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;background:#fff;color:var(--cob);border:0;font:600 15px Inter,sans-serif;cursor:pointer}
+.libbtn .i{width:18px;height:18px}
+.su{position:relative}
+.subtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:var(--sun);color:#1b1500;border:0;font:700 15px Inter,sans-serif;cursor:pointer}
+.subtn .i{width:16px;height:16px;transition:transform .15s}
+.su[data-open] .subtn .i{transform:rotate(180deg)}
+.sumenu{display:none;position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:270px;background:#fff;color:#1f1f1f;border-radius:16px;padding:8px;box-shadow:0 18px 50px #0d143355}
+.sumenu::before{content:"";position:absolute;top:-8px;left:0;right:0;height:8px}
+.su[data-open] .sumenu{display:grid;gap:4px}
+@media(hover:hover){.su:hover .sumenu{display:grid;gap:4px}}
+.sumenu small{font:600 12px Inter,sans-serif;color:#5f6368;text-transform:uppercase;letter-spacing:.04em;padding:6px 10px 4px}
+.sumenu a{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 12px;border-radius:10px;text-decoration:none;color:#1f1f1f;font:600 15px Inter,sans-serif}
+.sumenu a:hover,.sumenu a:focus-visible{background:#eef1ff}
+.sumenu .pl{width:22px;height:22px;flex:none}
+nav .wrap{gap:12px}
+.links{gap:16px}
+@media(max-width:1480px){#whereName{display:none}}
+@media(max-width:1180px){.links{display:none}.libbtn{margin-left:auto}}
+@media(max-width:600px){.subtn{padding:0 12px}.where{padding:0 10px}nav .wrap{flex-wrap:nowrap;gap:8px}nav .logo{flex:none}nav .where{display:none}}
+@media(max-width:380px){.libbtn{display:none}}
+.libpanel{position:fixed;inset:0;z-index:40;background:var(--cob);color:#fff;overflow-y:auto;overscroll-behavior:contain}
+.libpanel[hidden]{display:none}
+.libtop{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.libtop button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid #fff;background:transparent;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.libp{color:#dfe5ff;font-size:17px;margin:10px 0 22px;max-width:44em}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid #ffffff55;background:transparent;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.filters button .i{width:18px;height:18px}
+.filters button[aria-pressed=true]{background:#fff;color:var(--cob);border-color:#fff}
+.regs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.reg{background:#fff;color:#0d1433;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px;text-decoration:none;border:3px solid transparent}
+.reg:hover{border-color:var(--sun)}
+.reg-top{display:flex;align-items:center;gap:10px}
+.code{font:800 14px Outfit,sans-serif;min-width:44px;height:44px;padding:0 8px;border-radius:12px;display:grid;place-items:center;color:#fff;flex:none}
+.reg h3{font-size:17px}
+.reg .meta{font-size:13px;color:#5a6488}
+.st{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;width:max-content}
+.st .i{width:14px;height:14px}
+.reg .dt{font-size:13px;display:flex;gap:6px;align-items:center;color:#3d4670;margin-top:auto}
+.reg .dt .i{width:16px;height:16px;color:var(--cor)}
+.report{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.big{display:flex;align-items:center;gap:18px}
+.big .gauge{width:120px;height:120px}
+.big .gauge b{width:90px;height:90px;font-size:30px;background:var(--card);color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--sky);border-radius:12px;padding:12px;display:flex;gap:10px;align-items:center}
+.kpi b{font:800 22px Outfit,sans-serif;display:block;line-height:1}
+.kpi span{font-size:13px;color:var(--mute)}
+.panel .row{font-size:15px;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em}
+.panel .row .bar{background:var(--sky)}
+.acts{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.acts li{display:flex;gap:12px;align-items:flex-start}
+.acts .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none}
+.acts .ic .i{width:20px;height:20px}
+.acts small{color:var(--mute);display:block;font-size:13px}
+.sample{font-size:13px;color:var(--mute);margin-top:12px}
+.cmds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cmdrow{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.cmdrow .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;flex:none}
+.cmdrow code{font:500 14px ui-monospace,Menlo,monospace;color:var(--cobd);overflow-wrap:anywhere}
+.cmdrow span{font-size:14px;color:var(--mute);display:block}
+.cmdrow button{margin-left:auto;min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.trust{background:var(--sky)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.faq summary{cursor:pointer;font:600 17px Outfit,sans-serif;display:flex;gap:10px;align-items:center;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .i{color:var(--cob)}
+.faq details p{margin-top:10px;color:var(--mute);font-size:15px}
+.final{background:var(--cor);color:#fff}
+.tryline{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:14px 0 0;font-weight:600}
+.tryline a{color:inherit;text-underline-offset:3px}
+.tryline span{opacity:.6}
+.iso{background:#0d1433;color:#fff}
+.iso .sec-h p{color:#c9d0f5}
+.isogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.isoc{background:#ffffff12;border:1px solid #ffffff26;border-radius:18px;padding:18px;display:grid;gap:6px}
+.isoc b{font:800 20px Outfit,sans-serif;color:var(--sun)}
+.isoc span{color:#dfe3f5;font-size:15px}
+.isonote{color:#aab3dd;font-size:14px;margin-top:14px}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plan{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.plan.pro{border-color:var(--cob);box-shadow:0 14px 40px #2140ff26}
+.plan .pt{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.plan .pt b{font:800 28px Outfit,sans-serif}
+.plan .pp{font:700 15px Inter,sans-serif;color:var(--cobd);background:var(--sky);border-radius:99px;padding:4px 10px}
+.plan.pro .pp{background:var(--sun);color:#1b1500}
+.plan p{margin:0;color:var(--mute)}
+.plan ul{margin:0 0 6px;padding-left:20px;display:grid;gap:4px;flex:1}
+.plan .btn{align-self:flex-start;border:0;cursor:pointer;font-family:inherit}
+.b-ghost{background:var(--sky);color:var(--cobd)}
+.b-pro{background:var(--cob);color:#fff}
+.suplans{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.suplans button{border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;padding:8px 12px;cursor:pointer;display:grid;font:14px Inter,sans-serif}
+.suplans button b{font-size:15px}.suplans button small{color:var(--mute)}
+.suplans button[aria-pressed=true]{border-color:var(--cob);background:#f3f5ff}
+@media(max-width:980px){.isogrid,.plans{grid-template-columns:minmax(0,1fr)}}
+.final .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.final p{font-size:18px;margin-top:10px;color:#fff1f3}
+footer{background:#0b1030;color:#c7cdf0;padding:32px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0d1433;color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;z-index:50;display:none;max-width:calc(100% - 32px)}
+@media(max-width:980px){.hero,.report,.sec-h,.law-grid{grid-template-columns:minmax(0,1fr)}.steps,.feats,.duties{grid-template-columns:repeat(2,minmax(0,1fr))}.tgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.libbtn span{display:none}.libbtn{padding:0 12px;margin-left:auto}.where{margin-left:0!important}#whereName{display:none}.mapbar .wrap{flex-wrap:nowrap;gap:8px}.mapbar .wrap>.i{display:none}#detectMsg{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.mapbar button{padding:0 12px;font-size:14px;flex:none}.picks{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px}.picks button{flex:none}.links{display:none}.where{margin-left:auto}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.feats,.cmds,.faq,.oblist{grid-template-columns:minmax(0,1fr)}.stamp{width:62px;height:62px;font-size:13px}.st1{right:2px!important}.st2{left:2px!important}.row{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 2.6em;font-size:13px}.panel .row{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 2.8em}.rung{font-size:11px!important}}
+
+/* ---------- sign-up sheet ---------- */
+.sheet{position:fixed;inset:0;z-index:45;background:#0d143399;display:grid;place-items:center;padding:16px;overscroll-behavior:contain}
+.sheet[hidden]{display:none}
+.sbox{background:var(--card);color:var(--ink);border-radius:22px;width:min(620px,100%);max-height:calc(100vh - 32px);overflow-y:auto;box-shadow:0 30px 80px #0007;padding:clamp(20px,3.5vw,32px);position:relative}
+.sclose{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--sky);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.sdots{display:flex;gap:8px;margin:0 56px 14px 0}
+.sdots i{height:6px;flex:1;border-radius:3px;background:var(--line)}
+.sdots i.on{background:var(--cob)}
+.sbox h2{font-size:clamp(24px,3vw,30px);margin:4px 48px 8px 0}
+.sbox .sp{color:var(--mute);margin-bottom:16px}
+.plats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.plat .pi .pl{width:26px;height:26px}
+.plat{border:2px solid var(--line);border-radius:16px;padding:16px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px;font:15px/1.45 Inter,sans-serif}
+.plat b{font:700 18px Outfit,sans-serif;display:flex;align-items:center;gap:8px}
+.plat small{color:var(--mute)}
+.plat[aria-pressed=true]{border-color:var(--cob);box-shadow:0 0 0 2px var(--cob) inset}
+.plat .pi{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.perm{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:8px}
+.perm li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:center;background:var(--sky);border-radius:12px;padding:10px 12px;font-size:15px}
+.perm li span.ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--card);color:var(--cobd)}
+.perm li.no span.ic{color:var(--cor)}
+.perm li .i{width:20px;height:20px}
+.perm b{display:block}
+.perm small{color:var(--mute);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.chips button{min-height:40px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.chips button[aria-pressed=true]{background:var(--cob);border-color:var(--cob);color:#fff}
+.chips button b{font:800 11px Outfit,sans-serif;background:var(--sky);color:var(--cobd);border-radius:5px;padding:1px 5px}
+.chips button[aria-pressed=true] b{background:var(--sun);color:#1b1500}
+.sbox label.f{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.sbox input[type=email]{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font:16px Inter,sans-serif;background:var(--card);color:var(--ink);margin-bottom:14px}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin-bottom:6px}
+.agree input{width:20px;height:20px;margin-top:2px;accent-color:var(--cob)}
+.snav{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:18px;flex-wrap:wrap}
+.snav .btn{background:var(--cob);color:#fff}
+.snav .btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.snav .ghost{background:transparent;border:0;color:var(--mute);font:600 15px Inter,sans-serif;cursor:pointer;min-height:44px;padding:0 6px;display:inline-flex;align-items:center;gap:6px}
+.snote{font-size:13px;color:var(--mute);margin-top:12px}
+.snote a{color:var(--cobd)}
+.serr{color:var(--cor);font-size:14px;min-height:20px}
+@media(max-width:600px){.plats{grid-template-columns:1fr}}
+.seeall{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;background:var(--sky);color:var(--cobd);font-weight:600;text-decoration:none}.seeall:hover{text-decoration:underline}
+.wm{display:inline-flex;flex-direction:column;line-height:1}.wm em{font-style:normal;color:#ffc531}.wm small{font:600 11px Inter,sans-serif;letter-spacing:.02em;opacity:.85;margin-top:3px}@media(max-width:600px){.wm small{display:none}}
+
+.mark{width:40px;height:40px;flex:none;display:block;border-radius:10px;box-shadow:0 0 0 2px #ffffff33}
+.wm .wmt{font:800 29px/1 Outfit,sans-serif;letter-spacing:-.01em;display:inline-flex;align-items:center}
+.wm small b{font-weight:800}
+
+.gn{display:inline-block!important;gap:0!important;font-weight:800;color:#fff;background:#04261b;border-radius:.34em;padding:0 .28em;line-height:1.3;white-space:nowrap;letter-spacing:-.005em}
+svg.aig{display:inline-block;height:1.16em!important;width:1.16em!important;min-width:0!important;border:0!important;border-radius:0!important;cursor:inherit!important;vertical-align:-.24em;color:#3dffc0;margin:0 -.1em 0 .02em;overflow:visible}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gbx{position:relative;display:inline-block;padding:.06em .2em .12em;margin-right:.1em;line-height:1}.gbx::before{content:"";position:absolute;inset:0;border:.085em solid var(--gf,#3dffc0);border-radius:.32em;-webkit-mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);pointer-events:none}.gai{color:var(--gf,#3dffc0)}svg.gsp{position:absolute;right:-.28em;top:-.3em;width:.56em!important;height:.56em!important;min-width:0!important;border:0!important;border-radius:0!important;color:var(--gf,#3dffc0);overflow:visible}.gn .gbx{padding:0;margin:0}.gn .gbx::before,.gn svg.gsp{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h14M5 15h14M10 4L8 20M16 4l-2 16"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20a2 2 0 004 0"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/><path d="M7.5 15h9"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 013.5 6"/></symbol>
+<symbol id="i-stamp" viewBox="0 0 24 24"><path d="M9 3h6v6l2 4H7l2-4z"/><path d="M4 13h16v4H4zM6 21h12"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></symbol>
+<symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 7 5-3 5 3-1.5-7"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13v1M15 13v1M9 17h6"/><circle cx="12" cy="3.5" r="1"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></symbol>
+<symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12"/><path d="M4 6h.5M4 12h.5M4 18h.5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M7 11V6a1.5 1.5 0 013 0v4M10 10V4.5a1.5 1.5 0 013 0V10M13 10V5.5a1.5 1.5 0 013 0V11M16 9a1.5 1.5 0 013 0v4a8 8 0 01-8 8c-3 0-4.5-1.5-6-4l-2.5-4a1.5 1.5 0 012.5-1.6L7 13"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-3-7z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-money" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.5M18 14.5v.5"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="wm"><span class="wmt"><span class="gbx">g<span class="gai">ai</span>c<svg class="gsp" viewBox="-1.05 -1.05 2.1 2.1" aria-hidden="true" focusable="false"><path d="M0 -1C0.09 -0.36 0.36 -0.09 1 0C0.36 0.09 0.09 0.36 0 1C-0.09 0.36 -0.36 0.09 -1 0C-0.36 -0.09 -0.09 -0.36 0 -1Z" fill="currentColor"/></svg></span>.now</span><small>Get <b>AI</b> Compliant Now</small></span></a>
+    <div class="links"><a href="#rules">Local rules</a><a href="#how">How it works</a><a href="#iso">ISO 42001</a><a href="#pricing">Pricing</a><a href="prototype.html">Prototype</a></div>
+    <button type="button" class="libbtn" id="libOpen" aria-haspopup="dialog" aria-controls="library"><svg class="i"><use href="#i-scale"/></svg><span>Regulation library</span></button>
+    <a class="where" href="#world" id="where"><svg class="i"><use href="#i-pin"/></svg><b id="whereCode">GLOBAL</b><span id="whereName">Choose country</span></a>
+    <div class="su" id="su"><button type="button" class="subtn" id="suBtn" aria-expanded="false" aria-controls="suMenu">Sign up<svg class="i"><use href="#i-down"/></svg></button>
+      <div class="sumenu" id="suMenu"><small>Choose your chat app</small>
+        <a class="install" data-platform="slack" href="/slack/install"><!--@@LOGO:slackIcon@@-->Add to Slack</a>
+        <a class="install" data-platform="teams" href="/teams/install"><!--@@LOGO:teamsIcon@@-->Add to Microsoft Teams</a>
+        <a class="install" data-platform="gchat" href="/gchat/install"><!--@@LOGO:gchatIcon@@-->Add to Google Chat</a>
+      </div></div>
+  </div>
+</nav>
+
+<section class="mapband" id="world">
+  <div class="mapbar"><div class="wrap">
+    <svg class="i"><use href="#i-pin"/></svg><b id="barCode" class="barcode">GLOBAL</b><span id="detectMsg">Pick your country on the map.</span>
+    <button type="button" id="changeBtn" aria-expanded="true" aria-controls="mapPanel"><svg class="i"><use href="#i-map"/></svg><span id="changeTxt">Hide map</span></button>
+  </div></div>
+  <div class="mappanel" id="mapPanel"><div class="mapinner"><div class="wrap">
+    <div class="maphead">
+      <div><h2 style="font-size:clamp(26px,3vw,36px)">Where does your AI operate?</h2><p style="margin-top:8px">Click a highlighted country, or use the buttons below, to open its AI rules.</p></div>
+      <div class="legend"><span><i style="background:#8ea2ff"></i>Covered by gaic.now</span><span><i style="background:var(--cor)"></i>Selected</span><span><i style="background:#ffffff26"></i>Global frameworks apply</span></div>
+    </div>
+    <div class="mapbox" id="mapbox"><!--@@MAP@@--><div class="tip" id="tip"></div></div>
+    <div class="picks" id="picks" role="group" aria-label="Choose a country or region"></div>
+  </div></div></div>
+</section>
+
+<header class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <h1 id="h1">Your AI compliance hub, running inside your team chat</h1>
+      <p class="lead" id="lead">gaic.now maps every AI system you build or use to the AI laws that apply to it, and gives your compliance team a ready report whenever they ask.</p>
+      <div class="plstrip" aria-label="Works in Slack, Microsoft Teams and Google Workspace"><small>Works in</small><!--@@LOGO:slackWordmark@@--><span class="pt"><!--@@LOGO:teamsIcon@@-->Microsoft Teams</span><span class="gw"><!--@@LOGO:workspaceWordmark@@--></span></div>
+      <p class="tryline"><a href="prototype.html" id="tryProto">▶ Try the clickable prototype</a><span>·</span><a href="dataflows.html">See where your data goes</a></p>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="stage" aria-label="Example of the gaic.now compliance report inside a chat channel">
+      <a class="isob" href="#iso" aria-label="Meets ISO/IEC 42001 requirements, ready for certification"><span class="isom">ISO<br>42001</span><span><b>Meets ISO/IEC 42001 requirements</b><small>Ready for certification</small></span></a>
+      <div class="stamp" id="stampA" style="color:var(--sun);top:-16px;left:44%;--r:-12deg;--d:.2s"></div>
+      <div class="stamp st1" id="stampB" style="color:#7ff0c8;top:-6px;right:-12px;--r:10deg;--d:.4s"></div>
+      <div class="stamp st2" id="stampC" style="color:#ffb3c0;bottom:18px;left:-30px;--r:-8deg;--d:.6s"></div>
+      <div class="chat">
+        <div class="chat-top"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="ch"><svg class="i"><use href="#i-hash"/></svg>gaic-reports</span></div>
+        <div class="msg"><div class="av" style="background:var(--cor)">PS</div><div><b>Priya S.</b> <small>Head of Compliance · 09:02</small><p style="margin-top:4px;color:#6b7394;font-size:14px">pressed <span class="cmd">📊 Compliance report</span></p></div></div>
+        <div class="msg"><img class="av" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22gaic.now%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%232140ff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2224%22%20width%3D%2278%22%20height%3D%2280%22%20rx%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M30%2088L43%2042H53L66%2088H57L54.2%2078H41.8L39%2088ZM44%2070H52L48%2055Z%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2258%22%20width%3D%229.5%22%20height%3D%2230%22%20rx%3D%221.5%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%2276.75%22%20cy%3D%2247%22%20r%3D%225.8%22%20fill%3D%22%233dffc0%22%2F%3E%3Cpath%20d%3D%22M93%208C94.71%2020.16%2099.84%2025.29%20112%2027C99.84%2028.71%2094.71%2033.84%2093%2046C91.29%2033.84%2086.16%2028.71%2074%2027C86.16%2025.29%2091.29%2020.16%2093%208Z%22%20fill%3D%22%233dffc0%22%20stroke%3D%22%232140ff%22%20stroke-width%3D%227%22%20paint-order%3D%22stroke%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E" alt="" style="padding:0;object-fit:cover"><div style="flex:1">
+          <b>gaic.now</b> <small>app · 09:02</small>
+          <div class="rep">
+            <div class="rep-h"><div class="gauge" id="heroGauge" style="--p:72"><b>72%</b></div><div><b style="font:700 18px Outfit,sans-serif">Compliance level: needs attention</b><br><small id="heroSub">Sample organisation · 7 AI systems</small></div></div>
+            <div class="rows" id="heroRows"></div>
+            <div class="chips"><span class="chip"><svg class="i" style="color:var(--cor)"><use href="#i-alert"/></svg>3 high-risk systems</span><span class="chip"><svg class="i" style="color:var(--cob)"><use href="#i-doc"/></svg>Full report attached</span></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+
+
+
+<section class="band chats" id="chats">
+  <div class="wrap">
+    <div class="sec-h"><h2>Runs where your team already chats</h2><p>Pick the app your company uses. gaic.now looks and works the same in all three: cards with buttons, short forms, and alerts in your own governance channels or spaces.</p></div>
+    <div class="pgrid">
+      <div class="pcard"><div class="lg"><!--@@LOGO:slackWordmark@@--></div><h3>Slack</h3><p>Approve on Slack's own screen. Setup continues in a Slack message.</p><ul><li>3 governance channels created for you</li><li>Forms open as Slack pop-ups</li></ul><a class="btn install" data-platform="slack" href="/slack/install"><!--@@LOGO:slackIcon@@-->Add to Slack</a></div>
+      <div class="pcard"><div class="lg"><!--@@LOGO:teamsIcon@@--><b>Microsoft Teams</b></div><h3>Microsoft Teams</h3><p>Add the app to a team. Setup continues in a Teams chat.</p><ul><li>3 governance channels in your team</li><li>Forms fill in right inside the card</li></ul><a class="btn install" data-platform="teams" href="/teams/install"><!--@@LOGO:teamsIcon@@-->Add to Microsoft Teams</a></div>
+      <div class="pcard"><div class="lg"><!--@@LOGO:workspaceWordmark@@--></div><h3>Google Chat</h3><p>Install from the Google Workspace Marketplace. Setup continues in a Google Chat message.</p><ul><li>3 governance spaces created for you</li><li>Forms fill in right inside the card</li></ul><a class="btn install" data-platform="gchat" href="/gchat/install"><!--@@LOGO:gchatIcon@@-->Add to Google Chat</a></div>
+    </div>
+    <p class="pnote">Slack, Microsoft Teams, Google Workspace and Google Chat are trademarks of their owners. gaic.now is an independent app that works with them.</p>
+  </div>
+</section>
+
+<section class="band demo" id="how">
+  <div class="wrap">
+    <div class="sec-h"><h2>No new portal. gaic.now runs entirely in Slack, Microsoft Teams and Google Chat.</h2><p>Watch one AI system go from install to compliance report without anyone leaving chat or typing a single command. These are the real cards gaic.now posts, generated by the product for the country you picked.</p><p style="margin-top:12px"><a class="seeall" id="seeAll" href="cards.html">See every card for admins and users in your region <span aria-hidden="true">→</span></a></p></div>
+    <div class="np">
+      <span><svg class="i"><use href="#i-ban"/></svg>No extra portal or logins</span>
+      <span><svg class="i"><use href="#i-users"/></svg>Works where your teams already talk</span>
+      <span><svg class="i"><use href="#i-bolt"/></svg>Set up in about a minute</span>
+      <span><svg class="i"><use href="#i-hand"/></svg>Buttons and forms, nothing to learn</span>
+    </div>
+    <div class="dgrid">
+      <div class="dside">
+        <div class="ptog" role="group" aria-label="Choose the chat app">
+          <button type="button" id="pt-slack" data-p="slack" aria-pressed="true"><svg class="i"><use href="#i-hash"/></svg>Slack</button>
+          <button type="button" id="pt-teams" data-p="teams" aria-pressed="false"><svg class="i"><use href="#i-users"/></svg>Microsoft Teams</button>
+          <button type="button" id="pt-gchat" data-p="gchat" aria-pressed="false"><svg class="i"><use href="#i-send"/></svg>Google Chat</button>
+        </div>
+        <ol class="dsteps" id="dsteps"></ol>
+        <button type="button" class="dplay" id="dplay"><svg class="i"><use href="#i-pause"/></svg><span>Pause</span></button>
+      </div>
+      <div class="win" id="win" data-p="slack">
+        <div class="wtop"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="wname" id="wname">Northwind workspace</span></div>
+        <div class="wbody">
+          <div class="rail" aria-hidden="true"><span class="ri on"><svg class="i"><use href="#i-users"/></svg></span><span class="ri"><svg class="i"><use href="#i-bell"/></svg></span><span class="ri"><svg class="i"><use href="#i-cal"/></svg></span><span class="ri"><svg class="i"><use href="#i-doc"/></svg></span></div>
+          <aside class="side" id="side" aria-hidden="true"></aside>
+          <div class="pane">
+            <div class="phead"><b id="phead"># general</b><span class="tabs"><span class="on">Posts</span><span>Files</span></span></div>
+            <div class="feed" id="feed" aria-live="polite"></div>
+            <div class="composer"><span id="typing" class="ph">Message #general</span><span class="caret" id="caret"></span><span class="send"><svg class="i"><use href="#i-send"/></svg></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="vs">
+      <div><h3>Without gaic.now</h3><ul><li><svg class="i"><use href="#i-x"/></svg>Another governance portal, more logins and licences</li><li><svg class="i"><use href="#i-x"/></svg>Spreadsheets of AI systems that go stale</li><li><svg class="i"><use href="#i-x"/></svg>Chasing evidence and sign-offs by email</li><li><svg class="i"><use href="#i-x"/></svg>Reports assembled by hand before every audit</li></ul></div>
+      <div class="good"><h3>With gaic.now</h3><ul><li><svg class="i"><use href="#i-check"/></svg>One button to install in the workspace you already use</li><li><svg class="i"><use href="#i-check"/></svg>A short form per AI system, right in the channel</li><li><svg class="i"><use href="#i-check"/></svg>Evidence attached from a button and a link</li><li><svg class="i"><use href="#i-check"/></svg>A compliance report whenever anyone presses one button</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rules" id="rules">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="rulesH">AI rules that apply</h2><p id="rulesP">The laws gaic.now tracks here, with their status, regulator, deadlines and every obligation mapped to a control.</p></div>
+    <div id="laws"></div>
+    <div class="ksa" id="ksa">
+      <h3>AI Ethics Badges</h3>
+      <p style="color:var(--mute);font-size:15px;margin-top:4px">High-risk systems need at least Assured; limited-risk at least Confirmative.</p>
+      <div class="ladder" id="ladder"></div>
+      <h3 style="margin-top:22px">What organisations in the Kingdom will need to show</h3>
+      <div class="duties" id="duties"></div>
+    </div>
+    <h3 style="margin-top:26px">Also relevant if you operate across borders</h3>
+    <div class="also" id="also"></div>
+  </div>
+</section>
+
+
+
+<section class="band" id="features" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-h"><h2>Test once, comply in every jurisdiction</h2><p id="featP">Each law's obligations map onto one catalogue of controls, so a single bias audit or impact assessment counts everywhere it applies.</p></div>
+    <div class="feats" id="feats"></div>
+  </div>
+</section>
+
+
+
+<section class="band" id="report">
+  <div class="wrap">
+    <div class="sec-h"><h2>A compliance-level report, ready when anyone asks</h2><p>Press <b>Compliance report</b> on any gaic.now message and the answer appears in the channel as a summary card and a full report: score by regulation, by control domain, by AI system, and the next actions ranked by how many obligations they close.</p></div>
+    <div class="report">
+      <div class="panel">
+        <div class="big"><div class="gauge" style="--p:72"><b>72%</b></div><div><h3>Northwind Retail Group</h3><p style="color:var(--mute);font-size:15px">Needs attention. Up 9 points since last month.</p></div></div>
+        <div class="kpis">
+          <div class="kpi"><svg class="i" style="color:var(--cob)"><use href="#i-bot"/></svg><div><b>7</b><span>AI systems</span></div></div>
+          <div class="kpi"><svg class="i" style="color:var(--cor)"><use href="#i-alert"/></svg><div><b>3</b><span>high-risk</span></div></div>
+          <div class="kpi"><svg class="i" style="color:var(--mint)"><use href="#i-scale"/></svg><div><b>14</b><span>laws in scope</span></div></div>
+          <div class="kpi"><svg class="i" style="color:#f59f00"><use href="#i-clip"/></svg><div><b>23</b><span>open gaps</span></div></div>
+        </div>
+        <h3 style="margin-top:22px">By control domain</h3>
+        <div class="rows" id="domRows"></div>
+      </div>
+      <div class="panel">
+        <h3>By regulation</h3>
+        <div class="rows" id="regRows"></div>
+        <h3 style="margin-top:22px">Top next actions</h3>
+        <ul class="acts" id="acts"></ul>
+        <p class="sample">Sample organisation and figures, for illustration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="band iso" id="iso">
+  <div class="wrap">
+    <div class="sec-h"><h2>Comply with the law and get ISO/IEC 42001 certified with the same work</h2><p>Every obligation in every AI law gaic.now tracks is mapped to the ISO/IEC 42001 management-system clauses (4 to 10) and Annex A controls. The evidence you record for the law counts towards certification, and your Statement of Applicability is one button away.</p></div>
+    <div class="isogrid">
+      <div class="isoc"><b>Clauses 4 to 10</b><span>Context, leadership, planning, support, operation, performance evaluation and improvement, each with its own checklist.</span></div>
+      <div class="isoc"><b>Annex A, A.2 to A.10</b><span>Policies, internal organisation, resources, impact assessment, life cycle, data, information for interested parties, use and third parties.</span></div>
+      <div class="isoc"><b>Statement of Applicability</b><span>Generated from your evidence, with a readiness score by clause, ready for your certification body.</span></div>
+    </div>
+    <p class="isonote">Certification itself is granted by an accredited certification body. gaic.now gets you ready for the audit.</p>
+  </div>
+</section>
+
+<section class="band pricing" id="pricing">
+  <div class="wrap">
+    <div class="sec-h"><h2>Start free with your AI policy</h2><p>The free plan writes a complete AI governance policy for your sector and the regions you operate in, aligned to ISO/IEC 42001. Upgrade from any card in chat when you are ready to track compliance.</p></div>
+    <div class="plans">
+      <div class="plan">
+        <div class="pt"><b>Free</b><span class="pp">No card needed</span></div>
+        <p>A complete AI governance policy: roles, risk tiers, acceptable use, data protection, vendors and incidents, written for your regions and sector.</p>
+        <ul><li>Two short, prefilled forms in your chat app</li><li>Policy covering every region you pick</li><li>Each section mapped to ISO/IEC 42001</li><li>Regenerate it whenever the law changes</li></ul>
+        <button type="button" class="btn b-ghost getplan" data-plan="free">Get my free AI policy</button>
+      </div>
+      <div class="plan pro">
+        <div class="pt"><b>Pro</b><span class="pp">14-day free trial</span></div>
+        <p>Everything your compliance team needs, across every region.</p>
+        <ul><li>AI system register mapped to every applicable law</li><li>Evidence, reviews, reminders and the weekly digest</li><li>Compliance report by law, by region and by system</li><li>ISO/IEC 42001 readiness and Statement of Applicability</li><li>Multi-region: a lead, an alerts channel and a report per region</li><li>Roles for admins, compliance, AI owners and viewers</li></ul>
+        <button type="button" class="btn b-pro getplan" data-plan="pro">Start the Pro trial</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band trust">
+  <div class="wrap">
+    <div class="sec-h"><h2>Built for the people who sign off</h2><p>Compliance, risk, legal and audit get the controls they expect from a governance tool.</p></div>
+    <div class="tgrid" id="trust"></div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="sec-h"><h2>Questions</h2><p>Short answers to what compliance leads ask first.</p></div>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <div><h2 id="finalH">Open your AI compliance hub today</h2><p>Install takes about a minute. Your three governance channels are ready as soon as you approve.</p></div>
+    <div class="cta">
+      <a class="btn b-slack install" data-platform="slack" href="/slack/install"><!--@@LOGO:slackIcon@@-->Add to Slack</a>
+      <a class="btn b-teams install" data-platform="teams" href="/teams/install"><!--@@LOGO:teamsIcon@@-->Add to Microsoft Teams</a>
+      <a class="btn b-gchat install" data-platform="gchat" href="/gchat/install"><!--@@LOGO:gchatIcon@@-->Add to Google Chat</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top" style="color:#fff"><span class="wm"><span class="wmt"><span class="gbx">g<span class="gai">ai</span>c<svg class="gsp" viewBox="-1.05 -1.05 2.1 2.1" aria-hidden="true" focusable="false"><path d="M0 -1C0.09 -0.36 0.36 -0.09 1 0C0.36 0.09 0.09 0.36 0 1C-0.09 0.36 -0.36 0.09 -1 0C-0.36 -0.09 -0.09 -0.36 0 -1Z" fill="currentColor"/></svg></span>.now</span><small>Get <b>AI</b> Compliant Now</small></span></a>
+    <span>gaic.now maps public regulatory texts to controls to support your compliance work. It is not legal advice.</span>
+    <span id="reviewed"></span>
+  </div>
+</footer>
+<div class="libpanel" id="library" role="dialog" aria-modal="true" aria-labelledby="libH" hidden>
+  <div class="band"><div class="wrap">
+    <div class="libtop"><h2 id="libH">Regulation library</h2><button type="button" id="libClose" aria-label="Close the regulation library"><svg class="i"><use href="#i-x"/></svg>Close</button></div>
+    <p class="libp">Binding laws, drafts, proposals and voluntary frameworks across every region gaic.now covers. Select a card to open that country's page.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter by status"></div>
+    <div class="regs" id="regs"></div>
+  </div></div>
+</div>
+
+<div class="sheet" id="signup" role="dialog" aria-modal="true" aria-labelledby="suH" hidden>
+  <div class="sbox">
+    <button class="sclose" type="button" id="suClose" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="sdots" aria-hidden="true"><i></i><i></i><i></i></div>
+    <section data-step="1">
+      <h2 id="suH">Where does your team work?</h2>
+      <p class="sp">gaic.now lives inside the chat app you already use. Nobody needs a new login.</p>
+      <div class="plats">
+        <button type="button" class="plat" data-plat="slack" aria-pressed="false"><b><span class="pi" style="background:#fff;border:1px solid #dadce0"><!--@@LOGO:slackIcon@@--></span>Slack</b><small>You approve gaic.now on Slack's own screen. Setup continues in a Slack message.</small></button>
+        <button type="button" class="plat" data-plat="teams" aria-pressed="false"><b><span class="pi" style="background:#fff;border:1px solid #dadce0"><!--@@LOGO:teamsIcon@@--></span>Microsoft Teams</b><small>You add gaic.now to a team in Teams. Setup continues in a Teams chat.</small></button>
+        <button type="button" class="plat" data-plat="gchat" aria-pressed="false"><b><span class="pi" style="background:#fff;border:1px solid #dadce0"><!--@@LOGO:gchatIcon@@--></span>Google Chat</b><small>Your Google Workspace admin approves gaic.now once. Setup continues in a Google Chat message.</small></button>
+      </div>
+    </section>
+    <section data-step="2" hidden>
+      <h2>What gaic.now will be able to do</h2>
+      <p class="sp">In plain words, before <span data-suplat>Slack</span> asks you to approve.</p>
+      <ul class="perm">
+        <li><span class="ic"><svg class="i"><use href="#i-layers"/></svg></span><span><b>Create 3 <span data-suunit>channels</span></b><small data-sunames>gaic-governance, gaic-alerts and gaic-reports</small></span></li>
+        <li><span class="ic"><svg class="i"><use href="#i-send"/></svg></span><span><b>Post cards and reminders</b><small>In those <span data-suunit>channels</span> and in direct messages to people you invite</small></span></li>
+        <li><span class="ic"><svg class="i"><use href="#i-users"/></svg></span><span><b>See who is in your workspace</b><small>So you can pick your compliance team and AI system owners</small></span></li>
+        <li class="no"><span class="ic"><svg class="i"><use href="#i-ban"/></svg></span><span><b>Never reads your other messages</b><small>Only what is sent to gaic.now or pressed on its cards</small></span></li>
+      </ul>
+    </section>
+    <section data-step="3" hidden>
+      <h2>Where do you build, sell or use AI?</h2>
+      <p class="sp">gaic.now tracks the laws for every region you pick. You can change this later.</p>
+      <div class="chips" id="suRegions"></div>
+      <div class="f" id="suPlanL">Plan</div>
+      <div class="suplans" role="group" aria-labelledby="suPlanL"><button type="button" data-plan="free" aria-pressed="true"><b>Free</b><small>Your AI policy</small></button><button type="button" data-plan="pro" aria-pressed="false"><b>Pro trial</b><small>Everything, free for 14 days</small></button></div>
+      <label class="f" for="suEmail">Work email <span style="font-weight:400;color:var(--mute)">(optional, for your setup receipt)</span></label>
+      <input type="email" id="suEmail" autocomplete="email" placeholder="you@company.com">
+      <label class="agree"><input type="checkbox" id="suAgree"><span>I agree to the <a href="#" onclick="return false">terms</a> and <a href="#" onclick="return false">privacy notice</a>, and I understand gaic.now is not legal advice.</span></label>
+      <div class="serr" id="suErr" role="alert"></div>
+    </section>
+    <div class="snav">
+      <button type="button" class="ghost" id="suBack"><svg class="i"><use href="#i-x"/></svg>Cancel</button>
+      <button type="button" class="btn" id="suNext">Continue</button>
+    </div>
+    <p class="snote" id="suNote">Your organisation only lets admins add apps? <a href="welcome.html?state=pending&amp;platform=slack" id="suPending">Get a ready-made request for them</a>.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const DATA=/*@@DATA@@*/null;
+const R=DATA.regions,G=DATA.regs;
+const C={cob:'#2140ff',cor:'#ff4f6e',sun:'#f5b400',mint:'#12b886',ink:'#0d1433',vio:'#7048e8',sky:'#1c7ed6',org:'#fd7e14'};
+const $=(id)=>document.getElementById(id);
+const esc=(s)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ico=(n)=>`<svg class="i"><use href="#i-${n}"/></svg>`;
+const col=(s)=>s>=80?C.mint:s>=50?C.sun:C.cor;
+const today=new Date().toISOString().slice(0,10);
+const fmt=(d)=>d?new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'TBC';
+const ST={'in-force':['In force','check','#d3f9e8','#087f5b'],'phasing-in':['Phasing in','cal','#fff3bf','#8a6100'],draft:['Draft','doc','#ffe3e8','#c2183f'],proposed:['Proposed','plus','#e5dbff','#5f3dc4'],voluntary:['Voluntary','hand','#dbe4ff','#2140ff']};
+const RCOL={sa:C.mint,ae:C.ink,eu:C.cob,uk:C.ink,us:C.sky,ca:C.cor,br:C.mint,cn:C.cor,sg:C.cor,in:C.org,jp:C.cor,kr:C.cob,global:C.vio};
+const DOMICO={Governance:'users','Inventory & Risk':'search','Data & Privacy':'lock','Testing & Safety':'flask',Documentation:'doc',Transparency:'eye',Oversight:'hand',Operations:'bell',Regulatory:'stamp','Supply chain':'link'};
+const TCOL=[C.ink,C.cor,'#f59f00',C.mint,C.sky];
+const regionOfReg=(id)=>Object.keys(R).find(k=>k!=='global'&&R[k].regs.includes(id))||'global';
+const hashScore=(s)=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%997;return 52+h%41};
+const rows=(el,data)=>{$(el).innerHTML=data.map(([n,s])=>`<div class="row"><span>${esc(n)}</span><span class="bar"><i style="width:${s}%;background:${col(s)}"></i></span><em>${s}%</em></div>`).join('')};
+let ls=null;try{ls=window.localStorage}catch{}
+
+/* ---------- region detection ---------- */
+function detect(){
+  const h=location.hash.slice(1);
+  if(R[h])return[h,'link'];
+  const meta=document.querySelector('meta[name="gaic-country"]');
+  if(meta){const iso=meta.content.toUpperCase();const k=Object.keys(R).find(k=>R[k].iso2.includes(iso));if(k)return[k,'location']}
+  try{const s=ls&&ls.getItem('gaic-region');if(s&&R[s])return[s,'saved']}catch{}
+  const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+  const byTz=Object.keys(R).find(k=>R[k].tz.includes(tz));if(byTz)return[byTz,'timezone'];
+  for(const l of navigator.languages||[navigator.language||'']){if(/^en\b/i.test(l))continue;const cc=(l.split('-')[1]||'').toUpperCase();const k=Object.keys(R).find(k=>R[k].iso2.includes(cc));if(k)return[k,'language']}
+  return['global','none'];
+}
+let [cur,how]=detect();
+
+/* ---------- map ---------- */
+const map=$('map'),tip=$('tip'),box=$('mapbox');
+const els=[...map.querySelectorAll('[data-r]')];
+const mark=(cls,r)=>els.forEach(e=>e.classList.toggle(cls,e.dataset.r===r&&r!=='global'));
+map.addEventListener('mousemove',e=>{const t=e.target.closest('[data-r]');if(!t){tip.style.display='none';mark('hot','');return}
+  const r=t.dataset.r,name=t.querySelector('title')?.textContent||'';mark('hot',r);
+  tip.innerHTML=r==='global'?`<b>${esc(name)}</b><br>Global frameworks apply`:`<b>${esc(R[r].name)}</b><br>${R[r].regs.length} law${R[r].regs.length>1?'s':''} tracked · click to open`;
+  const b=box.getBoundingClientRect();let x=e.clientX-b.left+14,y=e.clientY-b.top+14;tip.style.display='block';
+  if(x+tip.offsetWidth>b.width)x=e.clientX-b.left-tip.offsetWidth-10;tip.style.left=x+'px';tip.style.top=y+'px'});
+map.addEventListener('mouseleave',()=>{tip.style.display='none';mark('hot','')});
+map.addEventListener('click',e=>{const t=e.target.closest('[data-r]');if(t)go(t.dataset.r,true)});
+$('picks').innerHTML=Object.entries(R).map(([k,r])=>`<button type="button" id="pick-${k}" data-r="${k}" aria-pressed="false"><b>${esc(r.code)}</b>${esc(r.name)}</button>`).join('');
+$('picks').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.r,true)});
+const band=$('world');
+function setMap(open){band.classList.toggle('collapsed',!open);$('changeBtn').setAttribute('aria-expanded',open);$('changeTxt').textContent=open?'Hide map':'Change region';}
+$('changeBtn').addEventListener('click',()=>{const open=band.classList.contains('collapsed');setMap(open);if(open)window.scrollTo({top:0,behavior:'smooth'})});
+$('where').addEventListener('click',e=>{e.preventDefault();setMap(true);window.scrollTo({top:0,behavior:'smooth'})});
+
+/* ---------- static shared sections ---------- */
+rows('domRows',[['Regulatory filings',41],['Testing and safety',55],['Transparency',68],['Oversight',76],['Data and privacy',83],['Governance',95]]);
+$('ladder').innerHTML=[['Aware',38,'#9aa5ce'],['Adoptive',52,C.sky],['Confirmative',66,C.mint],['Assured',82,C.cob],['Visionary',96,C.vio]].map(([n,h,c])=>`<div class="rung" style="height:${h}px;background:${c}">${ico('badge')}${n}</div>`).join('');
+$('duties').innerHTML=[['list','AI inventory and risk tiers',C.cob],['users','Governance and accountability',C.vio],['eye','Human oversight and AI assessors',C.sky],['flask','Safety report reviewed by SDAIA',C.cor],['stamp','Registration on the AI Governance Platform',C.org],['badge','Annual accredited audit',C.mint],['box','Regulatory sandbox certificate',C.sun],['lock','Data handled under the PDPL',C.ink]].map(([i,t,c])=>`<div class="duty"><span class="ic" style="background:${c}1f;color:${c}">${ico(i)}</span><b>${t}</b></div>`).join('');
+
+$('feats').innerHTML=[
+ ['search','Risk classification','Each system is tiered under every regime that reaches it: prohibited, high, limited or minimal.',C.cor],
+ ['globe','Multi-jurisdiction mapping','Tell gaic.now where a system is used; it finds the laws that apply, including extraterritorial ones.',C.cob],
+ ['layers','Unified controls',`${DATA.controls} controls across governance, data, testing, transparency, oversight and operations.`,C.vio],
+ ['ban','Prohibited-use screening','Flags social scoring, manipulation, face scraping and other banned practices early.',C.ink],
+ ['clip','Evidence tracking','Pick a control, choose its status and paste a link to the proof.',C.mint],
+ ['bell','Deadline alerts','Reminders 30, 7 and 1 day before milestones that affect your systems.',C.sun],
+ ['chart','Compliance report','Score by law, domain and system, as a chat card and a shareable report.',C.sky],
+ ['tag','Draft-aware','Draft and proposed laws are marked, with unknowns listed as open items.',C.org]
+].map(([i,t,d,c])=>`<div class="feat"><span class="ic" style="background:${c}1f;color:${c}">${ico(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('');
+$('trust').innerHTML=[
+ ['key','Role-based access','Viewer, contributor, compliance and admin roles. Reports can be opened by anyone you grant access.',C.cob],
+ ['list','Full audit trail','Every registration, evidence update and report is logged with who and when.',C.vio],
+ ['link','Expiring report links','Shared reports sit behind unguessable links that expire after 30 days.',C.cor],
+ ['lock','Your data stays yours','Stores AI system profiles and evidence links, not your models or training data.',C.mint],
+ ['globe','Library kept current','Each regime records its last review date; changes trigger an alert in gaic-alerts.',C.sun],
+ ['doc','Not legal advice','gaic.now organises the work and shows the gaps. Your counsel makes the calls.',C.ink]
+].map(([i,t,d,c])=>`<div class="feat"><span class="ic" style="background:${c}1f;color:${c}">${ico(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('');
+$('faqs').innerHTML=[
+ ['Why am I seeing this country?','gaic.now picks your country from your location, time zone or browser language. Use the map or the country button at the top to switch; your choice is remembered on this device.'],
+ ['We operate in several countries. Which page do we pick?','Any of them, and pick every country you operate in when you sign up. Each region can have its own compliance lead and alerts channel, gets its own report scored against its own laws, and the organisation report rolls them all up.'],
+ ['What does the free plan include?','A complete AI governance policy (13 sections plus a use-case register, approved-tools list and legal references), written for your regions and sector and mapped to ISO/IEC 42001. Registering AI systems, evidence, reviews, alerts, reports and ISO readiness are in Pro, which you can try free for 14 days from any card.'],
+ ['Can gaic.now get us ISO/IEC 42001 certified?','It gets you ready. Every legal obligation is mapped to the ISO/IEC 42001 clauses and Annex A controls, so the same evidence counts for both, and gaic.now produces your Statement of Applicability. An accredited certification body carries out the audit.'],
+ ['Do we need a separate web app?','No. After you sign in on this page, everything runs in Slack, Microsoft Teams or Google Chat through buttons and short forms. Nobody needs to learn commands or another tool.'],
+ ['How is the compliance level calculated?','Each applicable obligation is scored from the status of the controls it needs. Scores roll up per law, per system and for the organisation, weighted towards high-risk systems.'],
+ ['How do you treat draft laws?','They are included so you can prepare early, clearly marked as drafts, with unknowns such as dates and penalties listed as open items.'],
+ ['Who can see the report?','Anyone in the governance channels with viewer access or higher. Admins decide who has access.']
+].map(([q,a],n)=>`<details id="faq-${n}"><summary>${ico('plus')}${q}</summary><p>${a}</p></details>`).join('');
+$('reviewed').textContent='Library reviewed '+DATA.reviewed;
+
+/* library grid */
+let filter='all';
+const drawRegs=()=>{$('regs').innerHTML=Object.values(G).filter(g=>filter==='all'||g.status===filter).map(g=>{const k=regionOfReg(g.id),s=ST[g.status],nd=g.dates.filter(d=>d[0]).slice(-1)[0];return `<a class="reg" href="#${k}" id="lib-${g.id}"><div class="reg-top"><span class="code" style="background:${RCOL[k]}">${esc(R[k].code)}</span><div><div class="meta">${esc(k==='global'?'Global framework':R[k].name)}</div><span class="st" style="background:${s[2]};color:${s[3]}">${ico(s[1])}${s[0]}</span></div></div><h3>${esc(g.short)}</h3><div class="dt">${ico('cal')}${nd?esc(fmt(nd[0])+': '+nd[1]):'Dates to be confirmed'}</div></a>`}).join('')};
+const fl=$('filters');
+fl.innerHTML=[['all',`All ${DATA.laws}`,'globe'],...Object.entries(ST).map(([k,v])=>[k,v[0],v[1]])].map(([k,l,i])=>`<button type="button" id="f-${k}" data-f="${k}" aria-pressed="${k==='all'}">${ico(i)}${l}</button>`).join('');
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawRegs()});
+drawRegs();
+const lib=$('library');let libFrom=null;
+const openLib=()=>{libFrom=document.activeElement;lib.hidden=false;document.body.style.overflow='hidden';$('libClose').focus()};
+const closeLib=()=>{lib.hidden=true;document.body.style.overflow='';libFrom&&libFrom.focus&&libFrom.focus()};
+$('libOpen').addEventListener('click',openLib);
+$('libClose').addEventListener('click',closeLib);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lib.hidden)closeLib()});
+$('regs').addEventListener('click',e=>{const a=e.target.closest('a.reg');if(!a)return;e.preventDefault();closeLib();go(a.getAttribute('href').slice(1),true)});
+
+/* ---------- per-region render ---------- */
+function lawCard(g,open){
+  const s=ST[g.status];
+  const dates=g.dates.map(([d,l])=>`<li class="${!d||d>=today?'future':''}"><time>${esc(fmt(d))}</time><span>${esc(l)}</span></li>`).join('');
+  const obs=g.obligations.map(([ref,t,dom])=>`<div class="ob" style="color:var(--ink)"><span style="color:var(--cobd)">${ico(DOMICO[dom]||'check')}</span><div><code>${esc(ref)}</code>${esc(t)}</div></div>`).join('');
+  return `<article class="law" id="law-${g.id}">
+   <div class="law-top"><span class="code" style="background:${RCOL[regionOfReg(g.id)]}">${esc(R[regionOfReg(g.id)].code)}</span><div style="flex:1"><h3>${esc(g.short)}</h3><p class="sub">${esc(g.name)}</p></div><span class="st" style="background:${s[2]};color:${s[3]}">${ico(s[1])}${s[0]}</span></div>
+   <div class="law-grid"><div><p>${esc(g.summary)}</p>
+     ${g.tiers.length?`<div class="tiers">${g.tiers.map((t,i)=>`<span class="tchip" style="background:${TCOL[i%TCOL.length]}">${esc(t)}</span>`).join('')}</div>`:''}
+     <div class="facts"><div class="fact">${ico('bank')}<div><b>Regulator</b>${esc(g.regulator)}</div></div><div class="fact">${ico('money')}<div><b>Penalties</b>${esc(g.penalties)}</div></div></div></div>
+     <div><h3 style="font-size:16px;margin-bottom:6px">Key dates</h3><ul class="tl">${dates}</ul>${g.datesNote?`<small style="color:var(--mute);display:block;margin-top:8px;font-size:13px">${esc(g.datesNote)}</small>`:''}</div></div>
+   <details class="obs"${open?' open':''}><summary>${ico('clip')}${g.obligations.length} obligations gaic.now tracks</summary><div class="oblist">${obs}</div></details>
+   ${g.open.length?`<p class="open">${ico('alert')}<span>Open items: ${esc(g.open.join(' · '))}</span></p>`:''}
+  </article>`;
+}
+function go(k,user){
+  if(!R[k])k='global';
+  cur=k;
+  if(user){how='chosen';try{ls&&ls.setItem('gaic-region',k)}catch{}
+    if(location.hash.slice(1)!==k)history.replaceState(null,'','#'+k);
+    setMap(false);window.scrollTo({top:0,behavior:'smooth'})}
+  render();
+}
+function render(){
+  const r=R[cur],regs=r.regs.map(id=>G[id]).filter(Boolean);
+  document.title=cur==='global'?'gaic.now · Get AI Compliant Now':'gaic.now · '+r.name;
+  $('h1').textContent=r.headline;$('lead').textContent=r.lead;
+  $('whereCode').textContent=r.code;$('barCode').textContent=r.code;$('whereName').textContent=cur==='global'?'Choose country':r.name;
+  const obligations=regs.reduce((a,g)=>a+g.obligations.length,0);
+  const next=regs.flatMap(g=>g.dates.filter(d=>d[0]&&d[0]>=today)).sort((a,b)=>a[0].localeCompare(b[0]))[0];
+  $('stats').innerHTML=[['scale',regs.length,cur==='global'?'core frameworks':(regs.length===1?'law tracked here':'laws tracked here')],['clip',obligations,'obligations mapped'],['cal',next?fmt(next[0]).replace(/ \d{4}$/,''):(regs.some(g=>g.dates.some(d=>!d[0]))?'TBC':'Live'),'next milestone'],['globe',DATA.jurisdictions,'jurisdictions covered']].map(([i,b,s])=>`<div class="stat">${ico(i)}<div><b>${esc(b)}</b><span>${esc(s)}</span></div></div>`).join('');
+  const heroRegs=[...regs,...r.related.flatMap(k=>R[k].regs.map(id=>G[id]))].filter(Boolean).slice(0,4);
+  const fill=['eu-ai-act','kr-ai-basic-act','cn-genai-measures','us-co-ai-act'].map(id=>G[id]).filter(g=>!heroRegs.includes(g));
+  const hr=[...heroRegs,...fill].slice(0,4);
+  rows('heroRows',hr.map(g=>[g.short,hashScore(g.id+cur)]));
+  const score=Math.round(hr.reduce((a,g)=>a+hashScore(g.id+cur),0)/hr.length);
+  $('heroGauge').style.setProperty('--p',score);$('heroGauge').querySelector('b').textContent=score+'%';
+  $('heroSub').textContent=(cur==='global'?'Sample organisation':'Sample organisation in '+r.name)+' · 7 AI systems';
+  const stamps=[r.code,...r.related.map(k=>R[k].code),'EU','KR','CN','US'].filter((v,i,a)=>a.indexOf(v)===i);
+  const lab={KSA:'SDAIA',EU:'AI ACT',KR:'AI BASIC',CN:'CAC',US:'STATES',UK:'DUAA',UAE:'DIFC',CAN:'LAW 25',BR:'PL 2338',SG:'AI VERIFY',IN:'DPDP',JP:'AI ACT',GLOBAL:'ISO 42001'};
+  ['stampA','stampB','stampC'].forEach((id,i)=>{$(id).innerHTML=`${esc(stamps[i])}<small>${esc(lab[stamps[i]]||'')}</small>`});
+  $('detectMsg').textContent=cur==='global'?'Showing the global view. Pick your country for local AI rules.':({location:'Showing '+r.name+', based on your location.',timezone:'Showing '+r.name+', based on your time zone.',language:'Showing '+r.name+', based on your browser language.',saved:'Showing '+r.name+', your last choice.',link:'Showing '+r.name+'.',chosen:'Showing '+r.name+'.'})[how]||'Showing '+r.name+'.';
+  $('rulesH').textContent=cur==='global'?'Frameworks that work everywhere':'AI rules in '+r.name;
+  $('rulesP').textContent=cur==='global'?'Wherever you are, these give your AI governance a recognised backbone, and the EU AI Act reaches anyone serving EU users.':'Every law gaic.now tracks for '+r.name+', with its status, regulator, deadlines and each obligation mapped to a control.';
+  $('laws').innerHTML=regs.map(g=>lawCard(g,regs.length===1)).join('');
+  $('ksa').classList.toggle('on',cur==='sa');
+  const also=[...r.related,...(cur==='eu'?[]:['eu']),...(cur==='global'?['sa','us','cn']:['global'])].filter((v,i,a)=>v!==cur&&a.indexOf(v)===i);
+  $('also').innerHTML=also.map(k=>`<a href="#${k}" id="also-${k}">${ico(k==='global'?'globe':'map')}${esc(k==='eu'&&cur!=='global'?'EU AI Act if you serve EU users':R[k].name)}</a>`).join('');
+  rows('regRows',[...regs.map(g=>[g.short,hashScore(g.id+'r')]),...['eu-ai-act','kr-ai-basic-act','cn-genai-measures','uk-ai-framework'].filter(id=>!r.regs.includes(id)).map(id=>[G[id].short,hashScore(id+'r')])].slice(0,7));
+  const lead=regs[0]||G['eu-ai-act'];
+  $('acts').innerHTML=[
+   ['flask','Complete the safety and testing report for the CV screening assistant',`Closes obligations across ${lead.short} and 2 other laws`,C.cor],
+   ['stamp','Register the credit model with the regulator',`Needed under ${lead.short} where high-risk systems must be filed`,C.org],
+   ['scale','Finish the impact assessment for credit decisioning','Counts towards every law that asks for one',C.cob]
+  ].map(([i,t,d,c])=>`<li><span class="ic" style="background:${c}1f;color:${c}">${ico(i)}</span><div><b>${esc(t)}</b><small>${esc(d)}</small></div></li>`).join('');
+  $('finalH').textContent=cur==='global'?'Open your AI compliance hub today':'Open your AI compliance hub for '+r.name;
+  document.querySelectorAll('a.install').forEach(a=>{a.href='/'+(a.dataset.platform||'slack')+'/install?region='+cur});
+  $('seeAll').href='cards.html#'+cur;
+  mark('sel',cur);
+  if(typeof DM!=='undefined')DM.setRegion(cur);
+  $('picks').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===cur));
+}
+/* ---------- animated Slack / Teams demo ---------- */
+const DM=(()=>{
+  const win=$('win'),feed=$('feed'),side=$('side'),typing=$('typing'),caret=$('caret');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const GCI='<!--@@LOGO:gchatIcon@@-->';
+  let plat='slack',region=cur,token=0,paused=false,step=0,started=false,visible=false;
+  const STEPS=[
+    ['key','Install','One click from this page. Channels appear.',C.cob],
+    ['plus','Register','A short form for each AI system.',C.vio],
+    ['search','Assess','Every applicable law and risk tier.',C.cor],
+    ['clip','Evidence','Attach proof from a button.',C.mint],
+    ['bell','Alerts','Deadlines arrive in gaic-alerts.',C.sun],
+    ['chart','Report','Compliance level for anyone, on demand.',C.sky]];
+  $('dsteps').innerHTML=STEPS.map(([i,t,d,c],n)=>`<li><button type="button" id="ds-${n}" data-s="${n}"><span class="ic" style="background:${c}1f;color:${c}">${ico(i)}</span><span><b>${n+1}. ${t}</b><small>${d}</small></span><span class="prog"></span></button></li>`).join('');
+  const CHN={gchat:{general:'Northwind Retail',gov:'gaic governance',alerts:'gaic alerts',reports:'gaic reports'},slack:{general:'general',gov:'gaic-governance',alerts:'gaic-alerts',reports:'gaic-reports'},teams:{general:'General',gov:'GAIC Governance',alerts:'GAIC Alerts',reports:'GAIC Reports'}};
+  const PEOPLE={U1:['Priya S.','Head of Compliance','#e8590c','PS'],U2:['Omar K.','HR Systems Lead','#0ca678','OK']};
+  let S;
+  const reset=()=>{S={chans:['general'],cur:'general',unread:{},msgs:{general:[{k:'sys',t:'Priya S. joined #general.'}]},clock:9*60+1,newCh:null};typing.textContent='';draw()};
+  const time=()=>{S.clock+=1;const h=Math.floor(S.clock/60),m=String(S.clock%60).padStart(2,'0');return `${h}:${m}`};
+  const md=(t)=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>').replace(/(^|\s)_([^_]+)_(?=\s|$)/g,'$1<i>$2</i>').replace(/\n/g,'<br>');
+  const blocks=(res,press)=>{const b=res.blocks.map(x=>{switch(x.type){
+    case'header':return `<div class="h">${md(x.text)}</div>`;
+    case'section':return `<div class="sec">${md(x.text)}</div>${x.fields?`<div class="flds">${x.fields.map(f=>`<div>${md(f)}</div>`).join('')}</div>`:''}`;
+    case'facts':return `<div class="flds">${x.items.map(([k,v])=>`<div><b>${esc(k)}</b><br>${md(v)}</div>`).join('')}</div>`;
+    case'divider':return plat==='slack'?'<hr>':'';
+    case'context':return `<div class="ctx">${md(x.text)}</div>`;
+    case'actions':return `<div class="acts">${x.buttons.map(bt=>`<span class="bt${bt.style==='primary'?' pri':''}${press&&bt.label===press?' press':''}">${esc(bt.label)}</span>`).join('')}</div>`;
+    default:return''}}).join('');
+    return plat==='slack'?`<div class="blk">${b}</div>`:plat==='gchat'?`<div class="blk gc">${b}</div>`:`<div class="blk ac">${b}</div>`};
+  const form=(f)=>{const a=(f.active);const box=(id,label,content)=>`<div><label>${label}</label><div class="inp${a===id?' active':''}">${content||'&nbsp;'}</div></div>`;
+    return `<div class="form"><div class="fh"><span>${plat==='slack'?'gaic.now · New AI system':'🤖 Register an AI system'}</span><span style="opacity:.5">${plat==='slack'?'✕':''}</span></div><div class="fb">
+    ${box('name','🤖 System name',esc(f.name))}
+    ${box('role','🏗️ Your role for this system',f.role?esc(f.role):'')}
+    ${box('regions','🌍 Where is it used?',f.regions.map(r=>`<span class="tg">${esc(r)}</span>`).join(''))}
+    ${box('dec','⚖️ Does it make or influence decisions about…',f.dec.map(r=>`<span class="tg">${esc(r)}</span>`).join(''))}
+    ${box('flags','🔎 Characteristics',f.flags.map(r=>`<span class="tg">${esc(r)}</span>`).join(''))}
+    </div><div class="ff"><span class="bt">Cancel</span><span class="bt go${f.press?' press':''}">Assess 🚀</span></div></div>`};
+  const evform=(f)=>{const box=(id,label,content)=>`<div><label>${label}</label><div class="inp${f.active===id?' active':''}">${content||'&nbsp;'}</div></div>`;
+    return `<div class="form"><div class="fh"><span>${plat==='slack'?'gaic.now · Evidence':'🧾 Record evidence'}</span><span style="opacity:.5">${plat==='slack'?'✕':''}</span></div><div class="fb">
+    ${box('control','🧩 Which control?',f.control?esc(f.control):'')}
+    ${box('status','📍 Status',f.status?esc(f.status):'')}
+    ${box('link','🔗 Link to the proof',esc(f.link))}
+    </div><div class="ff"><span class="bt">Cancel</span><span class="bt go${f.press?' press':''}">Save ✅</span></div></div>`};
+  const msgHtml=(m)=>{
+    const an=m._seen?'':' anim';m._seen=true;
+    if(m.k==='sys')return `<div class="sys${an}">${md(m.t)}</div>`;
+    const bot=m.k==='bot';const p=PEOPLE[m.u]||PEOPLE.U1;
+    const av=bot?`<span class="av" style="background:#2140ff">${ico('shield')}</span>`:`<span class="av" style="background:${p[2]}">${p[3]}</span>`;
+    const who=bot?`gaic.now<span class="app">${plat==='teams'?'Bot':'APP'}</span><small>${m.at}</small>`:`${esc(p[0])}<small>${m.at}</small>`;
+    let body='';
+    if(m.t)body+=`<div>${md(m.t)}</div>`;
+    if(m.res)body+=blocks(m.res,m.press);
+    if(m.form)body+=form(m.form);
+    if(m.ev)body+=evform(m.ev);
+    return `<div class="m${an}">${av}<div class="body"><div class="who">${who}</div>${body}</div></div>`};
+  const name=(c)=>CHN[plat][c]||c;
+  const draw=()=>{
+    win.dataset.p=plat;
+    $('wname').textContent=plat==='slack'?'Northwind workspace':plat==='gchat'?'Northwind · Google Chat':'Northwind · Microsoft Teams';
+    side.innerHTML=`<div class="ws">${plat==='slack'?'Northwind':plat==='gchat'?GCI+'Chat':'Teams'}</div><div class="lbl">${plat==='slack'?'Channels':plat==='gchat'?'Spaces':'Northwind Retail · channels'}</div>`+S.chans.map(c=>`<div class="ch${c===S.cur?' on':''}${c===S.newCh?' new':''}">${plat==='slack'?'#':ico('hash').replace('class="i"','class="i" style="width:15px;height:15px"')} ${esc(name(c))}${S.unread[c]?`<span class="bdg">${S.unread[c]}</span>`:''}</div>`).join('');
+    $('phead').textContent=(plat==='slack'?'# ':'')+name(S.cur);
+    feed.innerHTML=(S.msgs[S.cur]||[]).map(msgHtml).join('');
+    feed.scrollTop=feed.scrollHeight;
+    if(!typing.textContent||typing.classList.contains('ph-only')){typing.className='ph ph-only';typing.textContent=plat==='slack'?`Message #${name(S.cur)}`:plat==='gchat'?`Message ${name(S.cur)}`:'Type a message'}
+  };
+  const alive=(t)=>t===token;
+  const sleep=async(ms,t,fast)=>{if(fast)return;let left=ms;while(left>0){if(!alive(t))throw 0;await new Promise(r=>setTimeout(r,50));if(!paused)left-=50}if(!alive(t))throw 0};
+  const post=(c,m)=>{m.at=time();(S.msgs[c]||(S.msgs[c]=[])).push(m);if(c!==S.cur)S.unread[c]=(S.unread[c]||0)+1;draw()};
+  const go2=(c)=>{S.cur=c;S.unread[c]=0;draw()};
+  const type=async(txt,t,fast)=>{
+    if(fast)return;typing.className='ph t';caret.classList.add('on');typing.textContent='';
+    for(const ch of txt){typing.textContent+=ch;await sleep(reduce?0:34,t)}
+    await sleep(350,t);caret.classList.remove('on');typing.textContent='';typing.className='ph ph-only';draw()};
+  const D=()=>DATA.demos[region]||DATA.demos.global;
+  const WELCOME={text:'',blocks:[{type:'section',text:'👋 **Welcome to your AI compliance hub!**\n1️⃣ Press **➕ Register AI system** and answer a few questions\n2️⃣ gaic.now maps it to every applicable AI law and risk tier\n3️⃣ Press **🧾 Record evidence** to attach proof\n4️⃣ Anyone with access presses **📊 Compliance report** for the latest picture'},{type:'actions',buttons:[{label:'➕ Register AI system',style:'primary'},{label:'📊 Compliance report'},{label:'📚 Regulation library'}]}]};
+  const REPWEL={text:'',blocks:[{type:'section',text:'📊 Compliance reports land here. Press **📊 Compliance report** on any gaic.now message for an up-to-date one.'},{type:'actions',buttons:[{label:'📊 Compliance report',style:'primary'}]}]};
+  const press=async(m,label,t,f)=>{if(f)return;m.press=label;draw();await sleep(650,t);m.press=null;draw()};
+  const fill=async(obj,key,val,t,f,ms=40)=>{if(f||reduce){obj[key]=val;return}obj[key]='';for(const ch of val){obj[key]+=ch;draw();await sleep(ms,t)}};
+  let wel,rep,assess;
+  const RUN=[
+    async(t,f)=>{ // install
+      post('general',{k:'sys',t:plat==='slack'?'Priya S. added the **gaic.now** app to this workspace.':plat==='gchat'?'Priya S. added **gaic.now** to this space.':'Priya S. added **gaic.now** to the team.'});await sleep(900,t,f);
+      for(const c of ['gov','alerts','reports']){S.chans.push(c);S.newCh=c;draw();await sleep(450,t,f)}S.newCh=null;
+      post('general',{k:'bot',t:`✅ Your AI compliance hub is ready. I created **${name('gov')}**, **${name('alerts')}** and **${name('reports')}** and invited you.`});
+      rep={k:'bot',res:REPWEL};post('reports',rep);S.unread.reports=0;await sleep(1300,t,f);
+      go2('gov');wel={k:'bot',res:WELCOME};post('gov',wel);await sleep(1800,t,f)},
+    async(t,f)=>{ // register: press a button, fill a form
+      if(S.cur!=='gov')go2('gov');
+      await press(wel,'➕ Register AI system',t,f);
+      const d=D().answers,fm={name:'',role:'',regions:[],dec:[],flags:[],active:'name',press:false};
+      post('gov',{k:'bot',form:fm});
+      if(f){Object.assign(fm,{name:d.name,role:'We use / deploy it',regions:d.regions,dec:[d.decision],flags:d.flags,active:null});draw();return}
+      await fill(fm,'name',d.name,t,f);
+      fm.active='role';draw();await sleep(500,t);fm.role='We use / deploy it';draw();await sleep(500,t);
+      fm.active='regions';for(const r of d.regions){fm.regions.push(r);draw();await sleep(450,t)}
+      fm.active='dec';fm.dec.push(d.decision);draw();await sleep(600,t);
+      fm.active='flags';for(const x of d.flags){fm.flags.push(x);draw();await sleep(450,t)}
+      fm.active=null;draw();await sleep(500,t);fm.press=true;draw();await sleep(450,t);fm.press=false;draw();await sleep(300,t)},
+    async(t,f)=>{ // assess
+      if(S.cur!=='gov')go2('gov');
+      assess={k:'bot',res:D().register};post('gov',assess);await sleep(3600,t,f)},
+    async(t,f)=>{ // evidence: press Record evidence, pick from lists, paste a link
+      if(S.cur!=='gov')go2('gov');
+      await press(assess,'🧾 Record evidence',t,f);
+      const ev={control:'',status:'',link:'',active:'control',press:false};post('gov',{k:'bot',ev});
+      if(!f){await sleep(500,t);ev.control='🎯 Bias & fairness testing';draw();await sleep(600,t);ev.active='status';draw();await sleep(300,t);ev.status='✅ Implemented';draw();await sleep(500,t);ev.active='link';draw();await fill(ev,'link','https://wiki.example.com/bias-audit-2026',t,f,22);ev.active=null;draw();await sleep(400,t);ev.press=true;draw();await sleep(450,t);ev.press=false;draw()}
+      else Object.assign(ev,{control:'🎯 Bias & fairness testing',status:'✅ Implemented',link:'https://wiki.example.com/bias-audit-2026',active:null});
+      post('gov',{k:'bot',res:D().evidence});await sleep(2200,t,f)},
+    async(t,f)=>{ // alert
+      post('alerts',{k:'bot',t:D().alert});await sleep(1200,t,f);go2('alerts');await sleep(2600,t,f)},
+    async(t,f)=>{ // report: one button press
+      go2('reports');await sleep(700,t,f);
+      await press(rep,'📊 Compliance report',t,f);
+      post('reports',{k:'sys',t:'Priya S. asked for a compliance report.'});await sleep(800,t,f);
+      post('reports',{k:'bot',res:D().report});await sleep(1000,t,f);
+      post('reports',{k:'sys',t:plat!=='teams'?'📎 gaic.now uploaded **gaic.now-compliance-report.html**':'📎 Full report link posted for the compliance team'});await sleep(4200,t,f)}];
+  const mark=(n,state)=>{STEPS.forEach((_,i)=>{const b=$('ds-'+i);b.toggleAttribute('aria-current',i===n);if(i===n)b.setAttribute('aria-current','step');b.classList.toggle('done',i<n);b.querySelector('.prog').style.width=i<n?'100%':'0'})};
+  async function play(from){
+    const t=++token;reset();step=from;
+    try{
+      for(let i=0;i<from;i++)await RUN[i](t,true);
+      draw();
+      for(let i=from;i<RUN.length;i++){step=i;mark(i);await RUN[i](t,false);}
+      mark(RUN.length);await sleep(1500,t);if(alive(t))play(0);
+    }catch(e){if(e)console.error(e)}
+  }
+  const setPaused=(p)=>{paused=p;$('dplay').innerHTML=p?`${ico('play')}<span>Play</span>`:`${ico('pause')}<span>Pause</span>`};
+  $('dsteps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setPaused(false);started=true;play(+b.dataset.s)});
+  $('dplay').addEventListener('click',()=>{if(!started){started=true;setPaused(false);play(0);return}setPaused(!paused)});
+  document.querySelectorAll('.ptog button').forEach(b=>b.addEventListener('click',()=>{plat=b.dataset.p;document.querySelectorAll('.ptog button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(started)play(step);else draw()}));
+  reset();
+  if(reduce){(async()=>{const t=++token;try{for(let i=0;i<RUN.length;i++)await RUN[i](t,true)}catch{};mark(5)})();setPaused(true);started=true}
+  else{const io=new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible&&!started){started=true;play(0)}else if(started&&!manual)setPaused(!visible)},{threshold:.35});io.observe(win)}
+  let manual=false;$('dplay').addEventListener('click',()=>{manual=true});
+  return{setRegion(k){if(k===region)return;region=k;if(started&&!reduce)play(step);else if(reduce){const t=++token;reset();(async()=>{try{for(let i=0;i<RUN.length;i++)await RUN[i](t,true)}catch{}})()}}};
+})();
+
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(R[h]&&h!==cur){how='link';try{ls&&ls.setItem('gaic-region',h)}catch{};go(h,false);setMap(false);window.scrollTo({top:0,behavior:'smooth'})}});
+render();
+setMap(cur==='global');
+
+/* ---------- misc ---------- */
+const toast=$('toast');
+const say=(t)=>{toast.textContent=t;toast.style.display='block';clearTimeout(say.t);say.t=setTimeout(()=>toast.style.display='none',3200)};
+const live=!!document.querySelector('meta[name="gaic-live"]');
+/* ---------- sign-up sheet: platform, permissions, regions + terms, then the platform's own approval ---------- */
+const SU=(()=>{
+  const sheet=$('signup'),secs=[...sheet.querySelectorAll('section[data-step]')],dots=[...sheet.querySelectorAll('.sdots i')];
+  const next=$('suNext'),back=$('suBack'),err=$('suErr');
+  let step=1,plat=null,picked=new Set(),opener=null,plan='free';
+  sheet.querySelectorAll('.suplans button').forEach(b=>b.addEventListener('click',()=>{plan=b.dataset.plan;paint()}));
+  const name=(p)=>p==='teams'?'Microsoft Teams':p==='gchat'?'Google Chat':'Slack';
+  const chips=$('suRegions');
+  chips.innerHTML=Object.keys(R).map(k=>`<button type="button" data-k="${k}" aria-pressed="false"><b>${esc(R[k].code)}</b>${esc(R[k].name)}</button>`).join('');
+  chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);paint()});
+  sheet.querySelectorAll('.plat').forEach(b=>b.addEventListener('click',()=>{plat=b.dataset.plat;paint();setTimeout(()=>go(2),180)}));
+  function paint(){
+    secs.forEach(s=>s.hidden=+s.dataset.step!==step);
+    dots.forEach((d,i)=>d.classList.toggle('on',i<step));
+    sheet.querySelectorAll('.plat').forEach(b=>b.setAttribute('aria-pressed',b.dataset.plat===plat));
+    chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',picked.has(b.dataset.k)));
+    sheet.querySelectorAll('[data-suplat]').forEach(e=>e.textContent=name(plat));
+    sheet.querySelectorAll('[data-suunit]').forEach(e=>e.textContent=plat==='gchat'?'spaces':'channels');
+    sheet.querySelectorAll('[data-sunames]').forEach(e=>e.textContent=plat==='gchat'?'gaic governance, gaic alerts and gaic reports':plat==='teams'?'GAIC Governance, GAIC Alerts and GAIC Reports':'gaic-governance, gaic-alerts and gaic-reports');
+    sheet.querySelectorAll('.suplans button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.plan===plan));
+    back.innerHTML=step===1?ico('x')+'Cancel':'← Back';
+    next.textContent=step===3?`Continue to ${name(plat)}`:step===2?'Looks good':'Continue';
+    next.disabled=step===1&&!plat;
+    $('suPending').href=`welcome.html?state=pending&platform=${plat||'slack'}`;
+    err.textContent='';
+  }
+  function go(n){step=n;paint();(sheet.querySelector(`section[data-step="${n}"] h2`)||next).focus?.()}
+  function open(p,pl){
+    opener=document.activeElement;plat=p||null;step=p?2:1;if(pl)plan=pl;
+    picked=new Set(cur==='global'?[]:[cur,...(R[cur].related||[])]);
+    sheet.hidden=false;document.body.style.overflow='hidden';paint();
+    sheet.querySelector(`section[data-step="${step}"] h2`).setAttribute('tabindex','-1');
+    sheet.querySelector(`section[data-step="${step}"] h2`).focus();
+  }
+  function close(){sheet.hidden=true;document.body.style.overflow='';opener&&opener.focus&&opener.focus()}
+  next.addEventListener('click',()=>{
+    if(step<3)return go(step+1);
+    if(!picked.size){err.textContent='Pick at least one region (or Global).';return}
+    if(!$('suAgree').checked){err.textContent='Please accept the terms to continue.';return}
+    const regions=[...picked],region=regions.includes(cur)?cur:regions[0];
+    const email=$('suEmail').value.trim();
+    try{ls&&ls.setItem('gaic-signup',JSON.stringify({platform:plat,plan,region,regionNames:regions.map(k=>R[k].name)}))}catch{}
+    const qs=new URLSearchParams({region,regions:regions.join(','),plan});if(email)qs.set('email',email);
+    if(live){location.href='/'+plat+'/install?'+qs;return}
+    // Preview: continue in the clickable prototype, with the same choices
+    location.href=`prototype.html?platform=${plat}&plan=${plan}&regions=${regions.filter(k=>k!=='global').join(',')||'eu'}`;
+  });
+  back.addEventListener('click',()=>step===1?close():go(step===2&&plat?1:step-1));
+  $('suClose').addEventListener('click',close);
+  sheet.addEventListener('click',e=>{if(e.target===sheet)close()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!sheet.hidden)close()});
+  document.querySelectorAll('a.install').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.platform)}));
+  // Sign up menu (top right): click/tap toggles, hover opens on desktop, Escape or outside click closes
+  const su=$('su'),suBtn=$('suBtn');
+  const suSet=(o)=>{o?su.setAttribute('data-open',''):su.removeAttribute('data-open');suBtn.setAttribute('aria-expanded',o)};
+  suBtn.addEventListener('click',e=>{e.stopPropagation();suSet(!su.hasAttribute('data-open'))});
+  document.addEventListener('click',e=>{if(!su.contains(e.target))suSet(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')suSet(false)});
+  su.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>suSet(false)));
+  const want=new URLSearchParams(location.search).get('signup');
+  if(['slack','teams','gchat'].includes(want))setTimeout(()=>open(want),300);
+  document.querySelectorAll('.getplan').forEach(b=>b.addEventListener('click',()=>open(null,b.dataset.plan)));
+  return{open};
+})();
+}
+</script>
+<script>
+/* gaic.now brand highlight: wraps every "gaic.now" in visible text, including text added later */
+(()=>{const RX=/gaic\.now(?![\w\/-])/gi;
+const walk=(root)=>{if(!root||!root.ownerDocument&&root!==document)return;const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:(n)=>{if(!/gaic\.now/i.test(n.data))return 2;const p=n.parentElement;return !p||p.closest('.gn,script,style,textarea,option,select,svg,title,code')?2:1}});const list=[];while(tw.nextNode())list.push(tw.currentNode);
+for(const n of list){const f=document.createDocumentFragment();let last=0;n.data.replace(RX,(m,i)=>{f.append(n.data.slice(last,i));const s=document.createElement('span');s.className='gn';s.innerHTML='<span class="gbx">g<span class="gai">ai</span>c<svg class="gsp" viewBox="-1.05 -1.05 2.1 2.1" aria-hidden="true" focusable="false"><path d="M0 -1C0.09 -0.36 0.36 -0.09 1 0C0.36 0.09 0.09 0.36 0 1C-0.09 0.36 -0.36 0.09 -1 0C-0.36 -0.09 -0.09 -0.36 0 -1Z" fill="currentColor"/></svg></span>.now';f.append(s);last=i+m.length;return m});f.append(n.data.slice(last));n.replaceWith(f)}};
+walk(document.body);new MutationObserver((ms)=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)walk(n);else if(n.nodeType===3&&n.parentElement)walk(n.parentElement)}}).observe(document.body,{childList:true,subtree:true});})();
+</script>
+</body>
+</html>

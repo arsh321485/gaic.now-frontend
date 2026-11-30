@@ -1,0 +1,145 @@
+{
+  "id": "policy-details",
+  "title": "Your AI policy details",
+  "submit": "Create my policy 📜",
+  "intro": "📜 A few details for your AI governance policy. Everything is pre-filled; change what is different for you.",
+  "questions": [
+    {
+      "id": "owner",
+      "type": "text",
+      "label": "👤 Policy owner (role or name and role)",
+      "required": true,
+      "default": "Head of Legal & Compliance"
+    },
+    {
+      "id": "governingBody",
+      "type": "select",
+      "label": "🏛️ Who approves the policy and owns AI risk?",
+      "required": true,
+      "options": [
+        {
+          "value": "Board of Directors",
+          "label": "Board of Directors"
+        },
+        {
+          "value": "Senior leadership team",
+          "label": "Senior leadership team"
+        },
+        {
+          "value": "Owners / partners",
+          "label": "Owners or partners"
+        }
+      ],
+      "default": "Board of Directors"
+    },
+    {
+      "id": "riskCommittee",
+      "type": "text",
+      "label": "📊 Where the AI risk report goes twice a year",
+      "required": true,
+      "default": "Audit & Risk Committee"
+    },
+    {
+      "id": "chair",
+      "type": "text",
+      "label": "🪑 Chair of the AI Governance Committee",
+      "required": true,
+      "default": "Chief Executive Officer"
+    },
+    {
+      "id": "effective",
+      "type": "text",
+      "label": "📅 Effective date",
+      "required": true,
+      "default": "On approval",
+      "placeholder": "On approval, or a date"
+    },
+    {
+      "id": "isoMonths",
+      "type": "select",
+      "label": "🏅 Align with ISO/IEC 42001 within",
+      "required": true,
+      "options": [
+        {
+          "value": "12",
+          "label": "12 months"
+        },
+        {
+          "value": "18",
+          "label": "18 months"
+        },
+        {
+          "value": "24",
+          "label": "24 months"
+        },
+        {
+          "value": "36",
+          "label": "36 months"
+        }
+      ],
+      "default": "24"
+    },
+    {
+      "id": "business_uk",
+      "type": "text",
+      "label": "🌍 What you do in United Kingdom",
+      "required": true,
+      "default": "Sales, delivery and customer support"
+    },
+    {
+      "id": "business_us",
+      "type": "text",
+      "label": "🌍 What you do in United States",
+      "required": true,
+      "default": "Sales, delivery and customer support"
+    },
+    {
+      "id": "business_sa",
+      "type": "text",
+      "label": "🌍 What you do in Saudi Arabia",
+      "required": true,
+      "default": "Sales, delivery and customer support"
+    },
+    {
+      "id": "entities",
+      "type": "textarea",
+      "label": "🏢 Subsidiaries or legal entities (one per line: name, country, what it does)",
+      "default": "",
+      "placeholder": "Acme Arabia, Saudi Arabia, manufacturing of switchgear"
+    },
+    {
+      "id": "tools",
+      "type": "multiselect",
+      "label": "🧰 AI tools you have approved (they go in the Approved AI Tools List)",
+      "options": [
+        {
+          "value": "m365-copilot",
+          "label": "Microsoft 365 Copilot"
+        },
+        {
+          "value": "chatgpt-enterprise",
+          "label": "ChatGPT Enterprise / Team"
+        },
+        {
+          "value": "claude-work",
+          "label": "Claude for Work (Team / Enterprise)"
+        },
+        {
+          "value": "gemini-workspace",
+          "label": "Gemini for Google Workspace"
+        },
+        {
+          "value": "github-copilot",
+          "label": "GitHub Copilot Business / Enterprise"
+        }
+      ],
+      "default": []
+    },
+    {
+      "id": "otherTools",
+      "type": "text",
+      "label": "➕ Other approved AI tools (comma separated)",
+      "default": ""
+    }
+  ]
+}

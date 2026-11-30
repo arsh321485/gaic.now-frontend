@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22gaic.now%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%232140ff%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2224%22%20width%3D%2278%22%20height%3D%2280%22%20rx%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M30%2088L43%2042H53L66%2088H57L54.2%2078H41.8L39%2088ZM44%2070H52L48%2055Z%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2258%22%20width%3D%229.5%22%20height%3D%2230%22%20rx%3D%221.5%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%2276.75%22%20cy%3D%2247%22%20r%3D%225.8%22%20fill%3D%22%233dffc0%22%2F%3E%3Cpath%20d%3D%22M93%208C94.71%2020.16%2099.84%2025.29%20112%2027C99.84%2028.71%2094.71%2033.84%2093%2046C91.29%2033.84%2086.16%2028.71%2074%2027C86.16%2025.29%2091.29%2020.16%2093%208Z%22%20fill%3D%22%233dffc0%22%20stroke%3D%22%232140ff%22%20stroke-width%3D%227%22%20paint-order%3D%22stroke%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gaic.now · Data flows</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cob:#2140ff;--sun:#ffc531;--cor:#ff4f6e;--mint:#12b886;--ink:#0d1433;--mute:#4b557a;--line:#dfe3f5;--sky:#eef1ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{background:var(--cob);color:#fff;padding:0 max(5vw,16px) 26px}
+.top{display:flex;align-items:center;gap:12px;padding:14px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px Outfit,sans-serif;text-decoration:none;color:#fff}
+.seal{width:36px;height:36px;border-radius:50%;background:var(--sun);color:var(--cob);display:grid;place-items:center}
+.wm{display:inline-flex;flex-direction:column;line-height:1}.wm em{font-style:normal;color:var(--sun)}.wm small{font:600 11px Inter,sans-serif;opacity:.85;margin-top:3px}
+.links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid #ffffff55;color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.links a.sun{background:var(--sun);color:#1b1500;border-color:var(--sun)}
+h1{font:800 clamp(30px,4.6vw,46px)/1.06 Outfit,sans-serif;letter-spacing:-.02em;margin:12px 0 10px;max-width:22em}
+header p{color:#dfe5ff;max-width:46em;margin:0 0 16px;font-size:17px}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{min-height:38px;display:inline-flex;align-items:center;padding:0 12px;border-radius:99px;border:1px solid #ffffff55;color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+nav a:hover{background:#ffffff1f}
+main{padding:24px max(5vw,16px) 50px;display:grid;gap:22px;max-width:1100px;margin:0 auto}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--mute);background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.legend>span{display:inline-flex;gap:6px;align-items:center}.legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.df{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 6px 20px #0d14330f;scroll-margin-top:12px}
+.df:target{outline:3px solid var(--sun)}
+.dh{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.dh .n{font:800 13px Outfit,sans-serif;background:var(--cob);color:#fff;border-radius:7px;padding:4px 8px;margin-top:4px}
+.dh h2{font:800 24px/1.15 Outfit,sans-serif;margin:0}
+.dh p{margin:2px 0 0;color:var(--mute)}
+.df svg{width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.scroll{overflow-x:auto}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+.cols h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin:0 0 4px}
+.cols ul{margin:0;padding-left:20px}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:0 16px 40px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}.df svg{min-width:640px}.df{overflow-x:auto}.wm small{display:none}}
+
+.mark{width:40px;height:40px;flex:none;display:block;border-radius:10px;box-shadow:0 0 0 2px #ffffff33}
+.wm .wmt{font:800 29px/1 Outfit,sans-serif;letter-spacing:-.01em;display:inline-flex;align-items:center}
+.wm small b{font-weight:800}
+
+.gn{display:inline-block!important;gap:0!important;font-weight:800;color:#fff;background:#04261b;border-radius:.34em;padding:0 .28em;line-height:1.3;white-space:nowrap;letter-spacing:-.005em}
+svg.aig{display:inline-block;height:1.16em!important;width:1.16em!important;min-width:0!important;border:0!important;border-radius:0!important;cursor:inherit!important;vertical-align:-.24em;color:#3dffc0;margin:0 -.1em 0 .02em;overflow:visible}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gbx{position:relative;display:inline-block;padding:.06em .2em .12em;margin-right:.1em;line-height:1}.gbx::before{content:"";position:absolute;inset:0;border:.085em solid var(--gf,#3dffc0);border-radius:.32em;-webkit-mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);pointer-events:none}.gai{color:var(--gf,#3dffc0)}svg.gsp{position:absolute;right:-.28em;top:-.3em;width:.56em!important;height:.56em!important;min-width:0!important;border:0!important;border-radius:0!important;color:var(--gf,#3dffc0);overflow:visible}.gn .gbx{padding:0;margin:0}.gn .gbx::before,.gn svg.gsp{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol></svg>
+<header>
+  <div class="top"><a class="logo" href="index.html"><span class="wm"><span class="wmt"><span class="gbx">g<span class="gai">ai</span>c<svg class="gsp" viewBox="-1.05 -1.05 2.1 2.1" aria-hidden="true" focusable="false"><path d="M0 -1C0.09 -0.36 0.36 -0.09 1 0C0.36 0.09 0.09 0.36 0 1C-0.09 0.36 -0.36 0.09 -1 0C-0.36 -0.09 -0.09 -0.36 0 -1Z" fill="currentColor"/></svg></span>.now</span><small>Get <b>AI</b> Compliant Now</small></span></a>
+  <div class="links"><a href="cards.html">Every card</a><a class="sun" href="prototype.html">▶ Prototype</a><a href="index.html">Website</a></div></div>
+  <h1>Where your data goes, flow by flow</h1>
+  <p>Each diagram shows the people, systems and stores involved, and what data moves at each numbered step. gaic.now keeps ids, settings and the answers you give it. It never reads your channels or messages.</p>
+  <nav aria-label="Flows"><!--@@NAV@@--></nav>
+</header>
+<main>
+  <div class="legend"><!--@@LEGEND@@--></div>
+  <!--@@FLOWS@@-->
+</main>
+<footer>gaic.now is not legal advice. Hosting region and sub-processors are confirmed in the data processing agreement.</footer>
+<script>
+/* gaic.now brand highlight: wraps every "gaic.now" in visible text, including text added later */
+(()=>{const RX=/gaic\.now(?![\w\/-])/gi;
+const walk=(root)=>{if(!root||!root.ownerDocument&&root!==document)return;const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:(n)=>{if(!/gaic\.now/i.test(n.data))return 2;const p=n.parentElement;return !p||p.closest('.gn,script,style,textarea,option,select,svg,title,code')?2:1}});const list=[];while(tw.nextNode())list.push(tw.currentNode);
+for(const n of list){const f=document.createDocumentFragment();let last=0;n.data.replace(RX,(m,i)=>{f.append(n.data.slice(last,i));const s=document.createElement('span');s.className='gn';s.innerHTML='<span class="gbx">g<span class="gai">ai</span>c<svg class="gsp" viewBox="-1.05 -1.05 2.1 2.1" aria-hidden="true" focusable="false"><path d="M0 -1C0.09 -0.36 0.36 -0.09 1 0C0.36 0.09 0.09 0.36 0 1C-0.09 0.36 -0.36 0.09 -1 0C-0.36 -0.09 -0.09 -0.36 0 -1Z" fill="currentColor"/></svg></span>.now';f.append(s);last=i+m.length;return m});f.append(n.data.slice(last));n.replaceWith(f)}};
+walk(document.body);new MutationObserver((ms)=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)walk(n);else if(n.nodeType===3&&n.parentElement)walk(n.parentElement)}}).observe(document.body,{childList:true,subtree:true});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+{
+  "text": "Compliance level 44% (At risk)",
+  "cardsV2": [
+    {
+      "cardId": "gaic",
+      "card": {
+        "sections": [
+          {
+            "widgets": [
+              {
+                "textParagraph": {
+                  "text": "<b>Acme Global Bank</b> · At risk"
+                }
+              },
+              {
+                "columns": {
+                  "columnItems": [
+                    {
+                      "widgets": [
+                        {
+                          "textParagraph": {
+                            "text": "🤖 <b>Systems</b><br>4"
+                          }
+                        },
+                        {
+                          "textParagraph": {
+                            "text": "🔴 <b>High-risk</b><br>2"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "widgets": [
+                        {
+                          "textParagraph": {
+                            "text": "📚 <b>Regulations</b><br>17"
+                          }
+                        },
+                        {
+                          "textParagraph": {
+                            "text": "🧩 <b>Open gaps</b><br>73"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "widgets": [
+              {
+                "textParagraph": {
+                  "text": "<b>By regulation</b><br>🔴 California AI laws – 0%<br>🔴 China AI rules – 13%<br>🔴 Korea AI Basic Act – 17%<br>🔴 NYC LL 144 – 33%<br>🔴 SDAIA RAI Policy – 39%<br>🔴 Colorado AI Act – 40%<br>🔴 ISO/IEC 42001 – 40%<br>🔴 EU AI Act – 46%<br>🔴 UK AI framework – 47%<br>🟠 Japan AI Act – 50%"
+                }
+              },
+              {
+                "textParagraph": {
+                  "text": "<b>Weakest domains</b><br>🔴 Regulatory – 0%<br>🔴 Management system – 0%<br>🔴 Supply chain – 15%<br>🔴 Data &amp; Privacy – 17%"
+                }
+              },
+              {
+                "textParagraph": {
+                  "text": "<b>Top actions</b><br>1. 📢 Transparency notice to users (Credit Decisioning Model)<br>2. ⚖️ Algorithmic / fundamental-rights impact assessment (Credit Decisioning Model)<br>3. 🙋 Contest, appeal &amp; opt-out rights (CV Screening Assistant)"
+                }
+              },
+              {
+                "textParagraph": {
+                  "text": "🏅 <b>ISO/IEC 42001 readiness</b> 35% · Getting started"
+                }
+              },
+              {
+                "textParagraph": {
+                  "text": "🌍 <b>By region</b><br>🔴 🇪🇺 European Union – 44%<br>🔴 🇬🇧 United Kingdom – 47%<br>🔴 🇺🇸 United States – 39%<br>🔴 🇸🇦 Saudi Arabia – 40%"
+                }
+              },
+              {
+                "buttonList": {
+                  "buttons": [
+                    {
+                      "text": "🏅 ISO 42001",
+                      "onClick": {
+                        "action": {
+                          "function": "gaic_cmd",
+                          "parameters": [
+                            {
+                              "key": "cmd",
+                              "value": "iso"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "text": "🌍 Region reports",
+                      "onClick": {
+                        "action": {
+                          "function": "gaic_cmd",
+                          "parameters": [
+                            {
+                              "key": "cmd",
+                              "value": "regions"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "textParagraph": {
+                  "text": "<font color=\"#5f6368\">Not legal advice. Draft/proposed regimes are flagged in the full report.</font>"
+                }
+              }
+            ]
+          }
+        ],
+        "header": {
+          "title": "📊 Compliance level: 🔴 44%",
+          "subtitle": "gaic.now",
+          "imageType": "SQUARE"
+        }
+      }
+    }
+  ]
+}
