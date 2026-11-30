@@ -162,8 +162,6 @@ onBeforeUnmount(() => {
             <span class="gw"><span v-html="workspaceWordmark"></span></span>
           </div>
           <p class="tryline">
-            <router-link to="/prototype">▶ Try the clickable prototype</router-link>
-            <span>·</span>
             <router-link to="/dataflows">See where your data goes</router-link>
           </p>
           <div class="stats">
