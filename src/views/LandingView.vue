@@ -133,7 +133,6 @@ onBeforeUnmount(() => {
           <a href="#how">How it works</a>
           <a href="#iso">ISO 42001</a>
           <a href="#pricing">Pricing</a>
-          <router-link to="/prototype">Prototype</router-link>
         </div>
         <button type="button" class="libbtn" aria-haspopup="dialog" @click="libraryOpen = true"><Icon name="scale" /><span>Regulation library</span></button>
         <a class="where" href="#world" @click.prevent="setMap(true)"><Icon name="pin" /><b>{{ view.region.code }}</b><span>{{ view.key === 'global' ? 'Choose country' : view.region.name }}</span></a>
@@ -336,10 +335,10 @@ onBeforeUnmount(() => {
             <button type="button" class="btn b-ghost" @click="signup?.open(null, 'free')">Get my free AI policy</button>
           </div>
           <div class="plan pro">
-            <div class="pt"><b>Pro</b><span class="pp">14-day free trial</span></div>
+            <div class="pt"><b>Pro</b></div>
             <p>Everything your compliance team needs, across every region.</p>
             <ul><li>AI system register mapped to every applicable law</li><li>Evidence, reviews, reminders and the weekly digest</li><li>Compliance report by law, by region and by system</li><li>ISO/IEC 42001 readiness and Statement of Applicability</li><li>Multi-region: a lead, an alerts channel and a report per region</li><li>Roles for admins, compliance, AI owners and viewers</li></ul>
-            <button type="button" class="btn b-pro" @click="signup?.open(null, 'pro')">Start the Pro trial</button>
+            <button type="button" class="btn b-pro" @click="signup?.open(null, 'pro')">Start the Pro</button>
           </div>
         </div>
       </div>
