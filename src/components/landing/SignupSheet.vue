@@ -2,6 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import Icon from '../Icon.vue'
+import MicrosoftLoginButton from '../auth/MicrosoftLoginButton.vue'
 import { slackIcon, teamsIcon, gchatIcon } from '../../brand/logos'
 import { regions } from '../../landing/model'
 import { regionState } from '../../landing/region'
@@ -56,21 +57,12 @@ function choosePlatform(key) {
   setTimeout(() => { step.value = 2 }, 180)
 }
 
-function next() {
-  error.value = ''
-  if (step.value < 3) {
-    step.value += 1
-    return
-  }
-  if (!picked.value.length) {
-    error.value = 'Pick at least one region (or Global).'
-    return
-  }
-  if (!agreed.value) {
-    error.value = 'Please accept the terms to continue.'
-    return
-  }
-  const chosen = [...picked.value]
+function chosenRegions() {
+  return [...picked.value]
+}
+
+function saveChoices() {
+  const chosen = chosenRegions()
   const region = chosen.includes(regionState.key) ? regionState.key : chosen[0]
   try {
     localStorage.setItem('gaic-signup', JSON.stringify({
@@ -80,6 +72,37 @@ function next() {
       regionNames: chosen.map((key) => regions[key].name),
     }))
   } catch { /* private mode */ }
+  return { chosen, region }
+}
+
+function readyToFinish() {
+  error.value = ''
+  if (!picked.value.length) {
+    error.value = 'Pick at least one region (or Global).'
+    return false
+  }
+  if (!agreed.value) {
+    error.value = 'Please accept the terms to continue.'
+    return false
+  }
+  return true
+}
+
+function prepareTeams() {
+  if (!readyToFinish()) return false
+  saveChoices()
+  return true
+}
+
+function next() {
+  error.value = ''
+  if (step.value < 3) {
+    step.value += 1
+    return
+  }
+  if (!readyToFinish()) return
+  if (platform.value === 'teams') return
+  const { chosen, region } = saveChoices()
   const regionsQuery = chosen.filter((key) => key !== 'global').join(',') || 'eu'
   close()
   router.push({ path: '/prototype', query: { platform: platform.value, plan: plan.value, regions: regionsQuery, region } })
@@ -110,7 +133,7 @@ defineExpose({ open: show })
           <button v-for="(label, key) in names" :key="key" type="button" class="plat" :aria-pressed="platform === key" @click="choosePlatform(key)">
             <b><span class="pi" style="background:#fff;border:1px solid #dadce0" v-html="logos[key]"></span>{{ label }}</b>
             <small v-if="key === 'slack'">You approve gaic.now on Slack's own screen. Setup continues in a Slack message.</small>
-            <small v-else-if="key === 'teams'">You add gaic.now to a team in Teams. Setup continues in a Teams chat.</small>
+            <small v-else-if="key === 'teams'">Sign in with your work or school Microsoft account. Teams opens next, and setup continues in a Teams chat.</small>
             <small v-else>Your Google Workspace admin approves gaic.now once. Setup continues in a Google Chat message.</small>
           </button>
         </div>
@@ -148,7 +171,12 @@ defineExpose({ open: show })
 
       <div class="snav">
         <button type="button" class="ghost" @click="back"><Icon v-if="step === 1" name="x" />{{ step === 1 ? 'Cancel' : '← Back' }}</button>
-        <button type="button" class="btn" :disabled="step === 1 && !platform" @click="next">{{ step === 3 ? `Continue to ${platformName}` : step === 2 ? 'Looks good' : 'Continue' }}</button>
+        <MicrosoftLoginButton
+          v-show="step === 3 && platform === 'teams'"
+          intent="signup"
+          :prepare="prepareTeams"
+        />
+        <button v-show="!(step === 3 && platform === 'teams')" type="button" class="btn" :disabled="step === 1 && !platform" @click="next">{{ step === 3 ? `Continue to ${platformName}` : step === 2 ? 'Looks good' : 'Continue' }}</button>
       </div>
       <p class="snote">Your organisation only lets admins add apps? <router-link :to="{ path: '/welcome', query: { state: 'pending', platform: platform || 'slack' } }">Get a ready-made request for them</router-link>.</p>
     </div>

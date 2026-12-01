@@ -1,5 +1,6 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useRouter } from 'vue-router'
 import '../styles/landing.css'
 import mapSvg from '../data/world-map.svg?raw'
 import Wordmark from '../components/Wordmark.vue'
@@ -12,9 +13,15 @@ import { gchatIcon, slackIcon, slackWordmark, teamsIcon, workspaceWordmark } fro
 import { DUTIES, FAQS, FEATURES, LADDER, TRUST, regions, siteData } from '../landing/model'
 import { goRegion, initRegion, onRegionHash, regionState } from '../landing/region'
 import { useLandingPage } from '../landing/page'
+import { applyMicrosoftLogin, authState, logout, microsoftDestination } from '../auth'
+import { useMicrosoftLogin } from '../composables/useMicrosoftLogin'
 
 initRegion()
+const router = useRouter()
 const { view } = useLandingPage()
+const { signIn, loading: teamsLoading, error: teamsError } = useMicrosoftLogin()
+const hasApiSession = computed(() => Boolean(authState.value?.refresh))
+const teamsNotice = computed(() => teamsError.value || (teamsLoading.value ? 'Waiting for Microsoft…' : ''))
 const signup = ref(null)
 const libraryOpen = ref(false)
 const menuOpen = ref(false)
@@ -69,7 +76,22 @@ function openInstall(event) {
   if (!link) return
   event.preventDefault()
   menuOpen.value = false
+  if (link.dataset.platform === 'teams') {
+    beginTeamsLogin()
+    return
+  }
   signup.value?.open(link.dataset.platform)
+}
+
+async function beginTeamsLogin() {
+  const data = await signIn()
+  if (!data || !applyMicrosoftLogin(data)) return
+  await router.push(microsoftDestination(data, { intent: 'signup' }))
+}
+
+function signOut() {
+  logout()
+  router.push({ name: 'login' })
 }
 
 function onDocClick(event) {
@@ -115,6 +137,7 @@ onBeforeUnmount(() => {
         </div>
         <button type="button" class="libbtn" aria-haspopup="dialog" @click="libraryOpen = true"><Icon name="scale" /><span>Regulation library</span></button>
         <a class="where" href="#world" @click.prevent="setMap(true)"><Icon name="pin" /><b>{{ view.region.code }}</b><span>{{ view.key === 'global' ? 'Choose country' : view.region.name }}</span></a>
+        <button v-if="hasApiSession" type="button" class="signout" @click="signOut">Sign out</button>
         <div class="su" :data-open="menuOpen ? '' : null">
           <button type="button" class="subtn" :aria-expanded="menuOpen" @click.stop="menuOpen = !menuOpen">Sign up<Icon name="down" /></button>
           <div class="sumenu">
@@ -361,5 +384,6 @@ onBeforeUnmount(() => {
 
     <LibraryDialog v-model="libraryOpen" />
     <SignupSheet ref="signup" />
+    <p v-if="teamsNotice" class="toast on" role="alert">{{ teamsNotice }}</p>
   </div>
 </template>

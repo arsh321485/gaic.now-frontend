@@ -61,7 +61,7 @@
 }
 .page-login input:focus { outline: 3px solid #ffc531; outline-offset: 1px; }
 .page-login .err { min-height: 22px; margin: 8px 0 0; color: #ff4f6e; font-size: 14px; font-weight: 600; }
-.page-login button {
+.page-login button[type="submit"] {
   margin-top: 6px;
   min-height: 48px;
   border: 0;
@@ -71,6 +71,19 @@
   font: 700 16px Outfit, sans-serif;
   cursor: pointer;
 }
-.page-login button:hover { background: #1a33cc; }
-.page-login button:disabled { opacity: .6; cursor: wait; }
-.page-login button:focus-visible { outline: 3px solid #ffc531; outline-offset: 2px; }
+.page-login button[type="submit"]:hover { background: #1a33cc; }
+.page-login button[type="submit"]:disabled { opacity: .6; cursor: wait; }
+.page-login button[type="submit"]:focus-visible { outline: 3px solid #ffc531; outline-offset: 2px; }
+.page-login .or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0 4px;
+  color: #8b93b0;
+  font: 600 12px Inter, sans-serif;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.page-login .or::before,
+.page-login .or::after { content: ""; flex: 1; height: 1px; background: #dfe3f5; }
+.page-login .hint { margin: 4px 0 0; color: #6b7394; font-size: 13px; }

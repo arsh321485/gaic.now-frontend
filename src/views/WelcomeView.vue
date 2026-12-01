@@ -1,11 +1,13 @@
 <script setup>
 import { computed, ref } from 'vue'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import '../styles/welcome.css'
 import Wordmark from '../components/Wordmark.vue'
 import Icon from '../components/Icon.vue'
+import { authState, logout } from '../auth'
 
 const route = useRoute()
+const router = useRouter()
 const platform = computed(() => (['teams', 'gchat'].includes(route.query.platform) ? route.query.platform : 'slack'))
 const names = { teams: 'Microsoft Teams', gchat: 'Google Chat', slack: 'Slack' }
 const platformName = computed(() => names[platform.value])
@@ -27,14 +29,26 @@ const state = computed(() => {
 const home = { teams: 'https://teams.microsoft.com/', gchat: 'https://chat.google.com/', slack: 'https://slack.com/' }
 const openUrl = computed(() => {
   const open = route.query.open
-  return typeof open === 'string' && /^https:\/\/(slack\.com|app\.slack\.com|teams\.microsoft\.com|workspace\.google\.com|chat\.google\.com)\//.test(open)
-    ? open
+  const stored = platform.value === 'teams' ? authState.value?.teamsUrl : ''
+  const candidate = typeof open === 'string' && open ? open : stored
+  return typeof candidate === 'string' && /^https:\/\/(slack\.com|app\.slack\.com|teams\.microsoft\.com|workspace\.google\.com|chat\.google\.com)\//.test(candidate)
+    ? candidate
     : home[platform.value]
 })
+const accountLabel = computed(() => {
+  const user = authState.value?.user
+  if (!user) return ''
+  const name = [user.first_name, user.last_name].filter(Boolean).join(' ').trim()
+  return name || user.email || user.username || ''
+})
+const hasApiSession = computed(() => Boolean(authState.value?.refresh))
 const saved = computed(() => {
   try { return JSON.parse(localStorage.getItem('gaic-signup') || '{}') } catch { return {} }
 })
-const regionText = computed(() => saved.value.regionNames?.length ? saved.value.regionNames.join(', ') : 'picked on the website')
+const regionText = computed(() => {
+  if (saved.value.regionNames?.length) return saved.value.regionNames.join(', ')
+  return platform.value === 'teams' ? 'set during Teams setup' : 'picked on the website'
+})
 const retry = computed(() => ({ path: '/', query: { signup: platform.value }, hash: saved.value.region ? `#${saved.value.region}` : '' }))
 const steps = computed(() => ({
   teams: ['Open the Teams admin center, then Teams apps, then Manage apps', 'Find gaic.now and set it to Allowed', 'Optional: grant permissions so gaic.now can create its three channels'],
@@ -54,6 +68,11 @@ document.title = `gaic.now · ${titles[state.value]}`
 async function copy() {
   try { await navigator.clipboard.writeText(message.value) } catch { /* clipboard blocked */ }
   copied.value = true
+}
+
+function signOut() {
+  logout()
+  router.push({ name: 'login' })
 }
 </script>
 
@@ -146,6 +165,8 @@ async function copy() {
             <router-link class="btn alt" :to="{ path: '/welcome', query: { state: 'pending', platform } }">Ask my admin</router-link>
           </div>
         </section>
+        <p v-if="accountLabel" class="note"><Icon name="info" /><span>Signed in as {{ accountLabel }}{{ authState.user?.login_provider === 'microsoft' ? ' · Microsoft' : '' }}</span></p>
+        <div v-if="hasApiSession" class="btns"><button class="btn alt" type="button" @click="signOut">Sign out</button></div>
       </div>
     </main>
   </div>
