@@ -7,7 +7,8 @@ const PASS_HASH = '9e93ab12fa43c6a54eca14ea48ef87d392f9e23166ae8e2989520026e6701
 const TEAMS_OPEN = /^https:\/\/(slack\.com|app\.slack\.com|teams\.microsoft\.com|workspace\.google\.com|chat\.google\.com)\//
 
 export function apiBase() {
-  const raw = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+  const raw = import.meta.env.VITE_API_URL
+  if (!raw) throw new Error('VITE_API_URL is not set')
   return String(raw).replace(/\/$/, '')
 }
 
