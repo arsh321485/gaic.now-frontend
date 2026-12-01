@@ -79,46 +79,16 @@ export function logout() {
   try { sessionStorage.removeItem(SESSION_KEY) } catch { /* private mode */ }
 }
 
-function readTokens(body) {
-  if (!body || typeof body !== 'object') return null
-  const access = body.access || body.tokens?.access
-  const refresh = body.refresh || body.tokens?.refresh
-  if (typeof access !== 'string' || typeof refresh !== 'string') return null
-  const user = body.user && typeof body.user === 'object' ? body.user : null
-  return { access, refresh, user }
-}
-
 export async function login(email, password) {
   const [emailHash, passHash] = await Promise.all([
     sha256(email.trim().toLowerCase()),
     sha256(password),
   ])
-  if (sameHash(emailHash, EMAIL_HASH) && sameHash(passHash, PASS_HASH)) {
+  const ok = sameHash(emailHash, EMAIL_HASH) && sameHash(passHash, PASS_HASH)
+  if (ok) {
     try { sessionStorage.setItem(SESSION_KEY, '1') } catch { /* private mode */ }
-    return { ok: true }
   }
-  return loginWithApi(email, password)
-}
-
-async function loginWithApi(email, password) {
-  const trimmed = email.trim()
-  try {
-    const res = await fetch(`${apiBase()}/api/v1/auth/login/`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: trimmed, username: trimmed, password }),
-    })
-    if (!res.ok) {
-      if (res.status >= 500) return { ok: false, error: 'Sign-in failed. Please try again.' }
-      return { ok: false }
-    }
-    const tokens = readTokens(await res.json().catch(() => null))
-    if (!tokens) return { ok: false, error: 'Sign-in failed. Please try again.' }
-    setSession({ access: tokens.access, refresh: tokens.refresh, user: tokens.user })
-    return { ok: true }
-  } catch {
-    return { ok: false }
-  }
+  return ok
 }
 
 export function applyMicrosoftLogin(data) {
