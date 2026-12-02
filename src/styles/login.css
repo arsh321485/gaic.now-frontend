@@ -1,10 +1,14 @@
 .page-login {
+  color-scheme: light;
   min-height: 100vh;
   display: grid;
   place-items: center;
   padding: 24px 16px;
-  background: #2140ff;
-  color: #0d1433;
+  background:
+    radial-gradient(900px 420px at 8% -10%, #dbe4ff, transparent 60%),
+    radial-gradient(700px 380px at 100% 0%, #e7f8f1, transparent 55%),
+    #f4f6fb;
+  color: #101828;
   font: 16px/1.55 Inter, system-ui, sans-serif;
 }
 .page-login * { box-sizing: border-box; }
@@ -13,7 +17,8 @@
   background: #fff;
   border-radius: 22px;
   padding: 32px 28px 28px;
-  box-shadow: 0 24px 60px #0d143340;
+  border: 1px solid #e4e7ec;
+  box-shadow: 0 24px 60px #1018281a;
   display: flex;
   flex-direction: column;
   gap: 8px;

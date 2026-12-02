@@ -151,7 +151,7 @@ onBeforeUnmount(() => {
 
     <section class="mapband" id="world" :class="{ collapsed: !regionState.mapOpen }">
       <div class="mapbar"><div class="wrap">
-        <Icon name="pin" /><b class="barcode">{{ view.region.code }}</b><span>{{ view.detectMsg }}</span>
+        <Icon name="pin" /><b class="barcode">{{ view.region.code }}</b><span id="detectMsg">{{ view.detectMsg }}</span>
         <button type="button" :aria-expanded="regionState.mapOpen" @click="setMap(!regionState.mapOpen)"><Icon name="map" /><span>{{ regionState.mapOpen ? 'Hide map' : 'Change region' }}</span></button>
       </div></div>
       <div class="mappanel"><div class="mapinner"><div class="wrap">
