@@ -135,7 +135,7 @@ onBeforeUnmount(() => {
           <a href="#pricing">Pricing</a>
         </div>
         <button type="button" class="libbtn" aria-haspopup="dialog" @click="libraryOpen = true"><Icon name="scale" /><span>Regulation library</span></button>
-        <a class="where" href="#world" @click.prevent="setMap(true)"><Icon name="pin" /><b>{{ view.region.code }}</b><span>{{ view.key === 'global' ? 'Choose country' : view.region.name }}</span></a>
+        <a class="where" href="#world" @click.prevent="setMap(true)"><Icon name="pin" /><b>{{ view.region.code }}</b><span id="whereName">{{ view.key === 'global' ? 'Choose country' : view.region.name }}</span></a>
         <button v-if="hasApiSession" type="button" class="signout" @click="signOut">Sign out</button>
         <div class="su" :data-open="menuOpen ? '' : null">
           <button type="button" class="subtn" :aria-expanded="menuOpen" @click.stop="menuOpen = !menuOpen">Sign up<Icon name="down" /></button>
