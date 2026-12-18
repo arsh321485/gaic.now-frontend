@@ -5,8 +5,8 @@ export const regions = site.regions
 export const regs = site.regs
 
 export const C = {
-  cob: '#2140ff', cor: '#ff4f6e', sun: '#f5b400', mint: '#12b886',
-  ink: '#0d1433', vio: '#7048e8', sky: '#1c7ed6', org: '#fd7e14',
+  cob: '#0a7d5b', cor: '#ff4f6e', sun: '#f5b400', mint: '#12b886',
+  ink: '#10211b', vio: '#7048e8', sky: '#0c8599', org: '#fd7e14',
 }
 
 export const ST = {
@@ -14,7 +14,7 @@ export const ST = {
   'phasing-in': ['Phasing in', 'cal', '#fff3bf', '#8a6100'],
   draft: ['Draft', 'doc', '#ffe3e8', '#c2183f'],
   proposed: ['Proposed', 'plus', '#e5dbff', '#5f3dc4'],
-  voluntary: ['Voluntary', 'hand', '#dbe4ff', '#2140ff'],
+  voluntary: ['Voluntary', 'hand', '#d2f7e8', '#0a7d5b'],
 }
 
 export const RCOL = {
@@ -102,7 +102,7 @@ export const DOMAIN_ROWS = [
 ].map(([name, score]) => ({ name, score, color: scoreColor(score) }))
 
 export const LADDER = [
-  ['Aware', 38, '#9aa5ce'],
+  ['Aware', 38, '#93ada1'],
   ['Adoptive', 52, C.sky],
   ['Confirmative', 66, C.mint],
   ['Assured', 82, C.cob],

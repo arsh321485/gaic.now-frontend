@@ -116,7 +116,7 @@ export function startChatDemo(root, { region, demos, gchatIcon }) {
     const bot = message.k === 'bot'
     const person = PEOPLE[message.u] || PEOPLE.U1
     const avatar = bot
-      ? `<span class="av" style="background:#2140ff">${ico('shield')}</span>`
+      ? `<span class="av" style="background:#0a7d5b">${ico('shield')}</span>`
       : `<span class="av" style="background:${person[2]}">${person[3]}</span>`
     const who = bot
       ? `gaic.now<span class="app">${plat === 'teams' ? 'Bot' : 'APP'}</span><small>${message.at}</small>`

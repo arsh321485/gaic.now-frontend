@@ -1,5 +1,5 @@
 
-.page-flows{color-scheme:light;--cob:#2d5be0;--cobd:#2348b8;--sun:#9ebaff;--cor:#c2414b;--mint:#2d5be0;--ink:#1c1915;--mute:#5e584e;--line:#e4d8c6;--sky:#efe6d6}
+.page-flows{color-scheme:light;--cob:#0a7d5b;--cobd:#06573f;--sun:#3dffc0;--cor:#c2414b;--mint:#0a7d5b;--ink:#1c1915;--mute:#5e584e;--line:#e4d8c6;--sky:#efe6d6}
 .page-flows *{box-sizing:border-box;min-width:0}
 .page-flows{margin:0;background:#f6f3ec;color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
 .page-flows .i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -15,11 +15,11 @@
 .page-flows header p{color:var(--mute);max-width:46em;margin:0 0 16px;font-size:17px}
 .page-flows nav{display:flex;flex-wrap:wrap;gap:6px}
 .page-flows nav a{min-height:38px;display:inline-flex;align-items:center;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:#fffdf8;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
-.page-flows nav a:hover{background:#e7efff;color:var(--cobd)}
+.page-flows nav a:hover{background:#e0f7ee;color:var(--cobd)}
 .page-flows main{padding:24px max(5vw,16px) 50px;display:grid;gap:22px;max-width:1100px;margin:0 auto}
 .page-flows .legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--mute);background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .page-flows .legend>span{display:inline-flex;gap:6px;align-items:center}.page-flows .legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
-.page-flows .df{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 6px 20px #0d14330f;scroll-margin-top:12px}
+.page-flows .df{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 6px 20px #10211b0f;scroll-margin-top:12px}
 .page-flows .df:target{outline:3px solid var(--sun)}
 .page-flows .dh{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
 .page-flows .dh .n{font:800 13px Outfit,sans-serif;background:var(--cob);color:#fff;border-radius:7px;padding:4px 8px;margin-top:4px}

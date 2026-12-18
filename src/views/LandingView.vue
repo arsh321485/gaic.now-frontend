@@ -160,7 +160,7 @@ onBeforeUnmount(() => {
             <h2 style="font-size:clamp(26px,3vw,36px)">Where does your AI operate?</h2>
             <p style="margin-top:8px">Click a highlighted country, or use the buttons below, to open its AI rules.</p>
           </div>
-          <div class="legend"><span><i style="background:#b9cff8"></i>Covered by gaic.now</span><span><i style="background:var(--cor)"></i>Selected</span><span><i style="background:#ffffff26"></i>Global frameworks apply</span></div>
+          <div class="legend"><span><i style="background:#8ef0cc"></i>Covered by gaic.now</span><span><i style="background:var(--cor)"></i>Selected</span><span><i style="background:#ffffff26"></i>Global frameworks apply</span></div>
         </div>
         <div ref="mapbox" class="mapbox" @mousemove="onMapMove" @mouseleave="onMapLeave" @click="onMapClick">
           <div v-html="mapSvg"></div>
@@ -197,9 +197,9 @@ onBeforeUnmount(() => {
           <div class="stamp st2" style="bottom:18px;left:-30px;--r:-8deg;--d:.6s">{{ view.stamps[2]?.code }}<small>{{ view.stamps[2]?.lab }}</small></div>
           <div class="chat">
             <div class="chat-top"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="ch"><Icon name="hash" />gaic-reports</span></div>
-            <div class="msg"><div class="av" style="background:var(--cor)">PS</div><div><b>Priya S.</b> <small>Head of Compliance · 09:02</small><p style="margin-top:4px;color:#6b7394;font-size:14px">pressed <span class="cmd">📊 Compliance report</span></p></div></div>
+            <div class="msg"><div class="av" style="background:var(--cor)">PS</div><div><b>Priya S.</b> <small>Head of Compliance · 09:02</small><p style="margin-top:4px;color:#5b6f67;font-size:14px">pressed <span class="cmd">📊 Compliance report</span></p></div></div>
             <div class="msg">
-              <img class="av" src="/favicon.svg?v=blue" alt="" style="padding:0;object-fit:cover">
+              <img class="av" src="/favicon.svg?v=green" alt="" style="padding:0;object-fit:cover">
               <div style="flex:1">
                 <b>gaic.now</b> <small>app · 09:02</small>
                 <div class="rep">

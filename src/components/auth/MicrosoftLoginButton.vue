@@ -47,7 +47,7 @@ async function onClick() {
   gap: 10px;
   min-height: 48px;
   padding: 0 16px;
-  border: 1px solid #dfe3f5;
+  border: 1px solid #d8e8e0;
   border-radius: 12px;
   background: #fff;
   color: #1f1f1f;
@@ -55,7 +55,7 @@ async function onClick() {
   cursor: pointer;
 }
 .ms-login.block .ms-btn { width: 100%; }
-.ms-btn:hover { background: #f6f7fb; }
+.ms-btn:hover { background: #f4f8f6; }
 .ms-btn:disabled { opacity: .65; cursor: wait; }
 .ms-btn:focus-visible { outline: 3px solid #ffc531; outline-offset: 2px; }
 .ms-error { margin: 0; color: #ff4f6e; font: 600 14px/1.4 Inter, sans-serif; }

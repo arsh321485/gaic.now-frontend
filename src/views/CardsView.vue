@@ -69,7 +69,7 @@ function formHtml(form) {
 
 function chrome(inner) {
   const app = plat.value === 'slack' ? '<span class="app">APP</span>' : plat.value === 'gchat' ? '<span class="app">App</span>' : ''
-  return `<div class="m"><img class="av avm" src="/favicon.svg?v=blue" alt=""><div class="body"><div class="who">gaic.now${app}<small>9:41</small></div><div class="cardwrap">${inner}</div></div></div>`
+  return `<div class="m"><img class="av avm" src="/favicon.svg?v=green" alt=""><div class="body"><div class="who">gaic.now${app}<small>9:41</small></div><div class="cardwrap">${inner}</div></div></div>`
 }
 
 function cardHtml(card) {
