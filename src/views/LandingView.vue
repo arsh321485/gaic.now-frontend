@@ -160,7 +160,7 @@ onBeforeUnmount(() => {
             <h2 style="font-size:clamp(26px,3vw,36px)">Where does your AI operate?</h2>
             <p style="margin-top:8px">Click a highlighted country, or use the buttons below, to open its AI rules.</p>
           </div>
-          <div class="legend"><span><i style="background:#8ef0cc"></i>Covered by gaic.now</span><span><i style="background:var(--cor)"></i>Selected</span><span><i style="background:#ffffff26"></i>Global frameworks apply</span></div>
+          <div class="legend"><span><i style="background:#8ef0cc"></i>Covered by iso42001ready.com</span><span><i style="background:var(--cor)"></i>Selected</span><span><i style="background:#ffffff26"></i>Global frameworks apply</span></div>
         </div>
         <div ref="mapbox" class="mapbox" @mousemove="onMapMove" @mouseleave="onMapLeave" @click="onMapClick">
           <div v-html="mapSvg"></div>
@@ -190,7 +190,7 @@ onBeforeUnmount(() => {
             <div v-for="item in view.stats" :key="item[2]" class="stat"><Icon :name="item[0]" /><div><b>{{ item[1] }}</b><span>{{ item[2] }}</span></div></div>
           </div>
         </div>
-        <div class="stage" aria-label="Example of the gaic.now compliance report inside a chat channel">
+        <div class="stage" aria-label="Example of the iso42001ready.com compliance report inside a chat channel">
           <a class="isob" href="#iso" aria-label="Meets ISO/IEC 42001 requirements, ready for certification"><span class="isom">ISO<br>42001</span><span><b>Meets ISO/IEC 42001 requirements</b><small>Ready for certification</small></span></a>
           <div class="stamp" style="top:-16px;left:44%;--r:-12deg;--d:.2s">{{ view.stamps[0]?.code }}<small>{{ view.stamps[0]?.lab }}</small></div>
           <div class="stamp st1" style="top:-6px;right:-12px;--r:10deg;--d:.4s">{{ view.stamps[1]?.code }}<small>{{ view.stamps[1]?.lab }}</small></div>
@@ -201,7 +201,7 @@ onBeforeUnmount(() => {
             <div class="msg">
               <img class="av" src="/favicon.svg?v=green" alt="" style="padding:0;object-fit:cover">
               <div style="flex:1">
-                <b>gaic.now</b> <small>app · 09:02</small>
+                <b>iso42001ready.com</b> <small>app · 09:02</small>
                 <div class="rep">
                   <div class="rep-h"><div class="gauge" :style="{ '--p': view.score }"><b>{{ view.score }}%</b></div><div><b style="font:700 18px Outfit,sans-serif">Compliance level: needs attention</b><br><small>{{ view.heroSub }}</small></div></div>
                   <div class="rows">
@@ -218,21 +218,21 @@ onBeforeUnmount(() => {
 
     <section class="band chats" id="chats">
       <div class="wrap">
-        <div class="sec-h"><h2>Runs where your team already chats</h2><p>Pick the app your company uses. gaic.now looks and works the same in all three: cards with buttons, short forms, and alerts in your own governance channels or spaces.</p></div>
+        <div class="sec-h"><h2>Runs where your team already chats</h2><p>Pick the app your company uses. iso42001ready.com looks and works the same in all three: cards with buttons, short forms, and alerts in your own governance channels or spaces.</p></div>
         <div class="pgrid">
           <div class="pcard"><div class="lg" v-html="slackWordmark"></div><h3>Slack</h3><p>Approve on Slack's own screen. Setup continues in a Slack message.</p><ul><li>3 governance channels created for you</li><li>Forms open as Slack pop-ups</li></ul><a class="btn install" data-platform="slack" href="#"><span v-html="slackIcon"></span>Add to Slack</a></div>
           <div class="pcard"><div class="lg"><span v-html="teamsIcon"></span><b>Microsoft Teams</b></div><h3>Microsoft Teams</h3><p>Add the app to a team. Setup continues in a Teams chat.</p><ul><li>3 governance channels in your team</li><li>Forms fill in right inside the card</li></ul><a class="btn install" data-platform="teams" href="#"><span v-html="teamsIcon"></span>Add to Microsoft Teams</a></div>
           <div class="pcard"><div class="lg" v-html="workspaceWordmark"></div><h3>Google Chat</h3><p>Install from the Google Workspace Marketplace. Setup continues in a Google Chat message.</p><ul><li>3 governance spaces created for you</li><li>Forms fill in right inside the card</li></ul><a class="btn install" data-platform="gchat" href="#"><span v-html="gchatIcon"></span>Add to Google Chat</a></div>
         </div>
-        <p class="pnote">Slack, Microsoft Teams, Google Workspace and Google Chat are trademarks of their owners. gaic.now is an independent app that works with them.</p>
+        <p class="pnote">Slack, Microsoft Teams, Google Workspace and Google Chat are trademarks of their owners. iso42001ready.com is an independent app that works with them.</p>
       </div>
     </section>
 
     <section class="band demo" id="how">
       <div class="wrap">
         <div class="sec-h">
-          <h2>No new portal. gaic.now runs entirely in Slack, Microsoft Teams and Google Chat.</h2>
-          <p>Watch one AI system go from install to compliance report without anyone leaving chat or typing a single command. These are the real cards gaic.now posts, generated by the product for the country you picked.</p>
+          <h2>No new portal. iso42001ready.com runs entirely in Slack, Microsoft Teams and Google Chat.</h2>
+          <p>Watch one AI system go from install to compliance report without anyone leaving chat or typing a single command. These are the real cards iso42001ready.com posts, generated by the product for the country you picked.</p>
           <p style="margin-top:12px"><router-link class="seeall" :to="{ path: '/cards', hash: `#${view.key}` }">See every card for admins and users in your region <span aria-hidden="true">→</span></router-link></p>
         </div>
         <div class="np">
@@ -243,8 +243,8 @@ onBeforeUnmount(() => {
         </div>
         <ChatDemo :region="regionState.key" />
         <div class="vs">
-          <div><h3>Without gaic.now</h3><ul><li><Icon name="x" />Another governance portal, more logins and licences</li><li><Icon name="x" />Spreadsheets of AI systems that go stale</li><li><Icon name="x" />Chasing evidence and sign-offs by email</li><li><Icon name="x" />Reports assembled by hand before every audit</li></ul></div>
-          <div class="good"><h3>With gaic.now</h3><ul><li><Icon name="check" />One button to install in the workspace you already use</li><li><Icon name="check" />A short form per AI system, right in the channel</li><li><Icon name="check" />Evidence attached from a button and a link</li><li><Icon name="check" />A compliance report whenever anyone presses one button</li></ul></div>
+          <div><h3>Without iso42001ready.com</h3><ul><li><Icon name="x" />Another governance portal, more logins and licences</li><li><Icon name="x" />Spreadsheets of AI systems that go stale</li><li><Icon name="x" />Chasing evidence and sign-offs by email</li><li><Icon name="x" />Reports assembled by hand before every audit</li></ul></div>
+          <div class="good"><h3>With iso42001ready.com</h3><ul><li><Icon name="check" />One button to install in the workspace you already use</li><li><Icon name="check" />A short form per AI system, right in the channel</li><li><Icon name="check" />Evidence attached from a button and a link</li><li><Icon name="check" />A compliance report whenever anyone presses one button</li></ul></div>
         </div>
       </div>
     </section>
@@ -282,7 +282,7 @@ onBeforeUnmount(() => {
 
     <section class="band" id="report">
       <div class="wrap">
-        <div class="sec-h"><h2>A compliance-level report, ready when anyone asks</h2><p>Press <b>Compliance report</b> on any gaic.now message and the answer appears in the channel as a summary card and a full report: score by regulation, by control domain, by AI system, and the next actions ranked by how many obligations they close.</p></div>
+        <div class="sec-h"><h2>A compliance-level report, ready when anyone asks</h2><p>Press <b>Compliance report</b> on any iso42001ready.com message and the answer appears in the channel as a summary card and a full report: score by regulation, by control domain, by AI system, and the next actions ranked by how many obligations they close.</p></div>
         <div class="report">
           <div class="panel">
             <div class="big"><div class="gauge" style="--p:72"><b>72%</b></div><div><h3>Northwind Retail Group</h3><p style="color:var(--mute);font-size:15px">Needs attention. Up 9 points since last month.</p></div></div>
@@ -314,13 +314,13 @@ onBeforeUnmount(() => {
 
     <section class="band iso" id="iso">
       <div class="wrap">
-        <div class="sec-h"><h2>Comply with the law and get ISO/IEC 42001 certified with the same work</h2><p>Every obligation in every AI law gaic.now tracks is mapped to the ISO/IEC 42001 management-system clauses (4 to 10) and Annex A controls. The evidence you record for the law counts towards certification, and your Statement of Applicability is one button away.</p></div>
+        <div class="sec-h"><h2>Comply with the law and get ISO/IEC 42001 certified with the same work</h2><p>Every obligation in every AI law iso42001ready.com tracks is mapped to the ISO/IEC 42001 management-system clauses (4 to 10) and Annex A controls. The evidence you record for the law counts towards certification, and your Statement of Applicability is one button away.</p></div>
         <div class="isogrid">
           <div class="isoc"><b>Clauses 4 to 10</b><span>Context, leadership, planning, support, operation, performance evaluation and improvement, each with its own checklist.</span></div>
           <div class="isoc"><b>Annex A, A.2 to A.10</b><span>Policies, internal organisation, resources, impact assessment, life cycle, data, information for interested parties, use and third parties.</span></div>
           <div class="isoc"><b>Statement of Applicability</b><span>Generated from your evidence, with a readiness score by clause, ready for your certification body.</span></div>
         </div>
-        <p class="isonote">Certification itself is granted by an accredited certification body. gaic.now gets you ready for the audit.</p>
+        <p class="isonote">Certification itself is granted by an accredited certification body. iso42001ready.com gets you ready for the audit.</p>
       </div>
     </section>
 
@@ -376,7 +376,7 @@ onBeforeUnmount(() => {
     <footer>
       <div class="wrap">
         <a class="logo" href="#top" style="color:#fff"><Wordmark /></a>
-        <span>gaic.now maps public regulatory texts to controls to support your compliance work. It is not legal advice.</span>
+        <span>iso42001ready.com maps public regulatory texts to controls to support your compliance work. It is not legal advice.</span>
         <span>Library reviewed {{ siteData.reviewed }}</span>
       </div>
     </footer>

@@ -42,7 +42,7 @@ defineProps({
       </div>
     </div>
     <details class="obs" :open="open">
-      <summary><Icon name="clip" />{{ law.obligations.length }} obligations gaic.now tracks</summary>
+      <summary><Icon name="clip" />{{ law.obligations.length }} obligations iso42001ready.com tracks</summary>
       <div class="oblist">
         <div v-for="item in law.obligations" :key="item[0]" class="ob" style="color:var(--ink)">
           <span style="color:var(--cobd)"><Icon :name="DOMICO[item[2]] || 'check'" /></span>

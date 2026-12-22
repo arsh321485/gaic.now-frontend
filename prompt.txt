@@ -1,1 +1,1 @@
-mene image dali hai footer ka jo icon ka color hai same vahi Use kro sbhi jagah header me bhi and all and uske according hi tetialry color use kro instead of blue 
+src me images folder me jo iso ka logo dala hai gaic.now ko us iso vale logo se replace krdo and but jo gaic.now ka color hai vo coloe lena hai jo mene abhi green logo images folder me dala vo lena hai and vo jhi lo=go ab accrsoo rkhna hai and jha bhi gaic.now hai vha ab iso42001 ready krna hai 

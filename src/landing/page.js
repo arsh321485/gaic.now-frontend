@@ -66,7 +66,7 @@ export function useLandingPage() {
       rulesH: key === 'global' ? 'Frameworks that work everywhere' : `AI rules in ${region.name}`,
       rulesP: key === 'global'
         ? 'Wherever you are, these give your AI governance a recognised backbone, and the EU AI Act reaches anyone serving EU users.'
-        : `Every law gaic.now tracks for ${region.name}, with its status, regulator, deadlines and each obligation mapped to a control.`,
+        : `Every law iso42001ready.com tracks for ${region.name}, with its status, regulator, deadlines and each obligation mapped to a control.`,
       also,
       regRows: rows([
         ...list.map((item) => [item.short, hashScore(`${item.id}r`)]),
@@ -86,7 +86,7 @@ export function useLandingPage() {
 
   watch(() => regionState.key, (key) => {
     const region = regions[key]
-    document.title = key === 'global' ? 'gaic.now · Get AI Compliant Now' : `gaic.now · ${region.name}`
+    document.title = key === 'global' ? 'iso42001ready.com · AI compliance, certification-ready' : `iso42001ready.com · ${region.name}`
   }, { immediate: true })
 
   return { view }

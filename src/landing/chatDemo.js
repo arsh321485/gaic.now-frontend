@@ -91,7 +91,7 @@ export function startChatDemo(root, { region, demos, gchatIcon }) {
 
   const form = (spec) => {
     const box = (id, label, content) => `<div><label>${label}</label><div class="inp${spec.active === id ? ' active' : ''}">${content || '&nbsp;'}</div></div>`
-    return `<div class="form"><div class="fh"><span>${plat === 'slack' ? 'gaic.now · New AI system' : '🤖 Register an AI system'}</span><span style="opacity:.5">${plat === 'slack' ? '✕' : ''}</span></div><div class="fb">
+    return `<div class="form"><div class="fh"><span>${plat === 'slack' ? 'iso42001ready.com · New AI system' : '🤖 Register an AI system'}</span><span style="opacity:.5">${plat === 'slack' ? '✕' : ''}</span></div><div class="fb">
       ${box('name', '🤖 System name', esc(spec.name))}
       ${box('role', '🏗️ Your role for this system', spec.role ? esc(spec.role) : '')}
       ${box('regions', '🌍 Where is it used?', spec.regions.map((item) => `<span class="tg">${esc(item)}</span>`).join(''))}
@@ -102,7 +102,7 @@ export function startChatDemo(root, { region, demos, gchatIcon }) {
 
   const evidenceForm = (spec) => {
     const box = (id, label, content) => `<div><label>${label}</label><div class="inp${spec.active === id ? ' active' : ''}">${content || '&nbsp;'}</div></div>`
-    return `<div class="form"><div class="fh"><span>${plat === 'slack' ? 'gaic.now · Evidence' : '🧾 Record evidence'}</span><span style="opacity:.5">${plat === 'slack' ? '✕' : ''}</span></div><div class="fb">
+    return `<div class="form"><div class="fh"><span>${plat === 'slack' ? 'iso42001ready.com · Evidence' : '🧾 Record evidence'}</span><span style="opacity:.5">${plat === 'slack' ? '✕' : ''}</span></div><div class="fb">
       ${box('control', '🧩 Which control?', spec.control ? esc(spec.control) : '')}
       ${box('status', '📍 Status', spec.status ? esc(spec.status) : '')}
       ${box('link', '🔗 Link to the proof', esc(spec.link))}
@@ -119,7 +119,7 @@ export function startChatDemo(root, { region, demos, gchatIcon }) {
       ? `<span class="av" style="background:#0a7d5b">${ico('shield')}</span>`
       : `<span class="av" style="background:${person[2]}">${person[3]}</span>`
     const who = bot
-      ? `gaic.now<span class="app">${plat === 'teams' ? 'Bot' : 'APP'}</span><small>${message.at}</small>`
+      ? `iso42001ready.com<span class="app">${plat === 'teams' ? 'Bot' : 'APP'}</span><small>${message.at}</small>`
       : `${esc(person[0])}<small>${message.at}</small>`
     let body = ''
     if (message.t) body += `<div>${md(message.t)}</div>`
@@ -186,11 +186,11 @@ export function startChatDemo(root, { region, demos, gchatIcon }) {
   }
   const sample = () => demos[currentRegion] || demos.global
   const welcome = { text: '', blocks: [
-    { type: 'section', text: '👋 **Welcome to your AI compliance hub!**\n1️⃣ Press **➕ Register AI system** and answer a few questions\n2️⃣ gaic.now maps it to every applicable AI law and risk tier\n3️⃣ Press **🧾 Record evidence** to attach proof\n4️⃣ Anyone with access presses **📊 Compliance report** for the latest picture' },
+    { type: 'section', text: '👋 **Welcome to your AI compliance hub!**\n1️⃣ Press **➕ Register AI system** and answer a few questions\n2️⃣ iso42001ready.com maps it to every applicable AI law and risk tier\n3️⃣ Press **🧾 Record evidence** to attach proof\n4️⃣ Anyone with access presses **📊 Compliance report** for the latest picture' },
     { type: 'actions', buttons: [{ label: '➕ Register AI system', style: 'primary' }, { label: '📊 Compliance report' }, { label: '📚 Regulation library' }] },
   ] }
   const reportWelcome = { text: '', blocks: [
-    { type: 'section', text: '📊 Compliance reports land here. Press **📊 Compliance report** on any gaic.now message for an up-to-date one.' },
+    { type: 'section', text: '📊 Compliance reports land here. Press **📊 Compliance report** on any iso42001ready.com message for an up-to-date one.' },
     { type: 'actions', buttons: [{ label: '📊 Compliance report', style: 'primary' }] },
   ] }
   const press = async (message, label, id, fast) => {
@@ -216,7 +216,7 @@ export function startChatDemo(root, { region, demos, gchatIcon }) {
   let assess
   const runs = [
     async (id, fast) => {
-      post('general', { k: 'sys', t: plat === 'slack' ? 'Priya S. added the **gaic.now** app to this workspace.' : plat === 'gchat' ? 'Priya S. added **gaic.now** to this space.' : 'Priya S. added **gaic.now** to the team.' })
+      post('general', { k: 'sys', t: plat === 'slack' ? 'Priya S. added the **iso42001ready.com** app to this workspace.' : plat === 'gchat' ? 'Priya S. added **iso42001ready.com** to this space.' : 'Priya S. added **iso42001ready.com** to the team.' })
       await sleep(900, id, fast)
       for (const channel of ['gov', 'alerts', 'reports']) {
         state.chans.push(channel)
@@ -324,7 +324,7 @@ export function startChatDemo(root, { region, demos, gchatIcon }) {
       await sleep(800, id, fast)
       post('reports', { k: 'bot', res: sample().report })
       await sleep(1000, id, fast)
-      post('reports', { k: 'sys', t: plat !== 'teams' ? '📎 gaic.now uploaded **gaic.now-compliance-report.html**' : '📎 Full report link posted for the compliance team' })
+      post('reports', { k: 'sys', t: plat !== 'teams' ? '📎 iso42001ready.com uploaded **iso42001ready.com-compliance-report.html**' : '📎 Full report link posted for the compliance team' })
       await sleep(4200, id, fast)
     },
   ]

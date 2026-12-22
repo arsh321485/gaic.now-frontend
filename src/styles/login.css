@@ -24,7 +24,7 @@
   gap: 8px;
 }
 .page-login .wm { display: inline-flex; flex-direction: column; line-height: 1; color: #1c1915; margin-bottom: 18px; }
-.page-login .wm .wmt { font: 800 32px/1 Outfit, sans-serif; letter-spacing: -.01em; display: inline-flex; align-items: center; }
+.page-login .wm .wmt { font: 800 26px/1 Outfit, sans-serif; letter-spacing: -.01em; display: inline-flex; align-items: center; }
 .page-login .wm small { font: 600 12px Inter, sans-serif; letter-spacing: .02em; opacity: .7; margin-top: 6px; }
 .page-login .wm small b { font-weight: 800; }
 .page-login .gbx { position: relative; display: inline-block; padding: .06em .2em .12em; margin-right: .1em; line-height: 1; }

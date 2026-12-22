@@ -7,7 +7,7 @@ export function mountPrototype(root, search = '') {
     cleanups.push(() => target.removeEventListener(type, fn, opt))
   }
 
-const MARK='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22gaic.now%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%232d5be0%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2224%22%20width%3D%2278%22%20height%3D%2280%22%20rx%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23f6f3ec%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M30%2088L43%2042H53L66%2088H57L54.2%2078H41.8L39%2088ZM44%2070H52L48%2055Z%22%20fill%3D%22%23f6f3ec%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2258%22%20width%3D%229.5%22%20height%3D%2230%22%20rx%3D%221.5%22%20fill%3D%22%23f6f3ec%22%2F%3E%3Ccircle%20cx%3D%2276.75%22%20cy%3D%2247%22%20r%3D%225.8%22%20fill%3D%22%239ebaff%22%2F%3E%3Cpath%20d%3D%22M93%208C94.71%2020.16%2099.84%2025.29%20112%2027C99.84%2028.71%2094.71%2033.84%2093%2046C91.29%2033.84%2086.16%2028.71%2074%2027C86.16%2025.29%2091.29%2020.16%2093%208Z%22%20fill%3D%22%239ebaff%22%20stroke%3D%22%232d5be0%22%20stroke-width%3D%227%22%20paint-order%3D%22stroke%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E';
+const MARK='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22iso42001ready.com%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%232d5be0%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2224%22%20width%3D%2278%22%20height%3D%2280%22%20rx%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23f6f3ec%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M30%2088L43%2042H53L66%2088H57L54.2%2078H41.8L39%2088ZM44%2070H52L48%2055Z%22%20fill%3D%22%23f6f3ec%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2258%22%20width%3D%229.5%22%20height%3D%2230%22%20rx%3D%221.5%22%20fill%3D%22%23f6f3ec%22%2F%3E%3Ccircle%20cx%3D%2276.75%22%20cy%3D%2247%22%20r%3D%225.8%22%20fill%3D%22%239ebaff%22%2F%3E%3Cpath%20d%3D%22M93%208C94.71%2020.16%2099.84%2025.29%20112%2027C99.84%2028.71%2094.71%2033.84%2093%2046C91.29%2033.84%2086.16%2028.71%2074%2027C86.16%2025.29%2091.29%2020.16%2093%208Z%22%20fill%3D%22%239ebaff%22%20stroke%3D%22%232d5be0%22%20stroke-width%3D%227%22%20paint-order%3D%22stroke%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E';
 const G = window.GAICSIM;
 const $ = (id) => root.querySelector("#" + id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -33,7 +33,7 @@ function signup() {
   root.className = 'page-prototype';
   const regionChips = Object.entries(G.REGIONS).filter(([k]) => k !== 'global').map(([k, r]) => `<button type="button" data-r="${k}" aria-pressed="${S.regions.includes(k)}">${G.REGION_FLAG[k]} ${esc(r.name)}</button>`).join('');
   $('stage').innerHTML = `<div class="center"><div class="sheet">
-    <header><h1>Try gaic.now as your team would</h1><p>This prototype runs the real gaic.now engine in your browser. Sign up, then press buttons in a simulated ${PN[S.platform]} workspace. Nothing is sent anywhere.</p></header>
+    <header><h1>Try iso42001ready.com as your team would</h1><p>This prototype runs the real iso42001ready.com engine in your browser. Sign up, then press buttons in a simulated ${PN[S.platform]} workspace. Nothing is sent anywhere.</p></header>
     <div class="body">
       <div class="q"><h2><b>1</b>Where does your team chat?</h2><div class="opts">
         <button type="button" class="opt" data-plat="slack" aria-pressed="${S.platform === 'slack'}"><b># Slack</b><small>Channels, a direct message and pop-up forms</small></button>
@@ -44,7 +44,7 @@ function signup() {
         <button type="button" class="opt" data-plan="pro" aria-pressed="${S.plan === 'pro'}"><span class="price">Pro · 14-day trial</span><b>Everything</b><small>AI system register, every law in every region, evidence, reviews, alerts, reports and ISO 42001 readiness.</small></button></div></div>
       <div class="q"><h2><b>3</b>Where do you build, sell or use AI?</h2><div class="chips" id="rchips">${regionChips}</div><p class="hint" style="margin:8px 0 0">Pick more than one to see multi-region operation: a lead per region, a report per region and an alerts channel per region.</p></div>
       <div class="q"><h2><b>4</b>Organisation name</h2><input class="inp" id="orgName" value="${esc(S.orgName)}" maxlength="60" aria-label="Organisation name"></div>
-      <label class="check"><input type="checkbox" id="terms" ${S.terms ? 'checked' : ''}><span>I agree to the terms and privacy notice. gaic.now stores only your choices, user ids and the answers you give it. It never reads your messages.</span></label>
+      <label class="check"><input type="checkbox" id="terms" ${S.terms ? 'checked' : ''}><span>I agree to the terms and privacy notice. iso42001ready.com stores only your choices, user ids and the answers you give it. It never reads your messages.</span></label>
       <div><button type="button" class="go" id="go"></button></div>
     </div></div></div>`;
   const sync = () => {
@@ -73,10 +73,10 @@ function consent() {
     ? ['Send you messages and cards in Google Chat', 'Create spaces and add the people you pick (your Workspace admin approves this once)', 'See the names of people you pick in forms', 'See your organisation\'s basic profile']
     : teams
     ? ['Send you messages and notifications as a bot', 'Create channels in the team you add it to', 'Read the names of people you pick in forms', 'Read the basic profile of the team']
-    : ['Send messages as gaic.now and open forms', 'Create and manage channels it makes', 'Invite the people you pick to those channels', 'Read the names of people in your workspace', 'Receive messages you send to gaic.now directly'];
+    : ['Send messages as iso42001ready.com and open forms', 'Create and manage channels it makes', 'Invite the people you pick to those channels', 'Read the names of people in your workspace', 'Receive messages you send to iso42001ready.com directly'];
   $('stage').innerHTML = `<div class="center"><div class="consent">
     <span class="sim">Simulated ${gchat ? 'Google Workspace Marketplace' : PN[S.platform]} permission screen</span>
-    <h1>gaic.now is asking to join ${esc(S.orgName)}</h1>
+    <h1>iso42001ready.com is asking to join ${esc(S.orgName)}</h1>
     <div>It will be able to:</div><ul>${perms.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
     <div class="hint">It will not be able to read your ${gchat ? 'spaces' : 'channels'} or messages.</div>
     <div class="row"><button type="button" class="btn2" id="cancel">Cancel</button><button type="button" class="btn2 pri" id="allow">${teams ? 'Accept' : gchat ? 'Continue' : 'Allow'}</button></div>
@@ -128,14 +128,14 @@ function drawSide() {
   const item = (c) => {
     const n = c.unread[me] || 0;
     const icon = c.kind === 'dm' ? `<img class="ava avm" src="${MARK}" alt="">` : gchat ? `<span class="spc">${esc((c.name || '?').replace(/^gaic(\.now)?[\s-]*/i, '')[0].toUpperCase())}</span>` : teams ? '<span style="width:20px;text-align:center">💬</span>' : `<span style="width:20px;text-align:center">${c.private ? '🔒' : '#'}</span>`;
-    return `<button type="button" data-c="${esc(c.id)}" aria-current="${c.id === cur}" class="${n && c.id !== cur ? 'unread' : ''}">${icon}<span>${esc(c.kind === 'dm' ? 'gaic.now' : c.name)}</span>${n && c.id !== cur ? `<span class="n">${n}</span>` : ''}</button>`;
+    return `<button type="button" data-c="${esc(c.id)}" aria-current="${c.id === cur}" class="${n && c.id !== cur ? 'unread' : ''}">${icon}<span>${esc(c.kind === 'dm' ? 'iso42001ready.com' : c.name)}</span>${n && c.id !== cur ? `<span class="n">${n}</span>` : ''}</button>`;
   };
   const ch = convs.filter((c) => c.kind === 'channel');
   const dm = convs.filter((c) => c.kind === 'dm');
   const role = sim.snapshot().role(me);
   $('side').innerHTML = `<div class="wsname"><span>${esc(sim.org.name)}</span></div>
     ${gchat ? `<h3>Direct messages</h3>${dm.map(item).join('')}<h3>Spaces</h3>${ch.map(item).join('')}` : teams ? `<h3>Chat</h3>${dm.map(item).join('')}<h3>Teams · ${esc(sim.org.name)}</h3>${ch.map(item).join('')}` : `<h3>Channels</h3>${ch.map(item).join('')}<h3>Apps</h3>${dm.map(item).join('')}`}
-    <div class="roleinfo"><b>${esc(P[me].name)}</b><br>${esc(P[me].title)}<br>${role ? ROLE_LABEL[role] : 'No gaic.now role yet'}${ch.length <= 1 && sim.org.channels.governance ? '<br><small>Not in the governance channels.</small>' : ''}</div>`;
+    <div class="roleinfo"><b>${esc(P[me].name)}</b><br>${esc(P[me].title)}<br>${role ? ROLE_LABEL[role] : 'No iso42001ready.com role yet'}${ch.length <= 1 && sim.org.channels.governance ? '<br><small>Not in the governance channels.</small>' : ''}</div>`;
   $('side').onclick = (e) => { const b = e.target.closest('button[data-c]'); if (!b) return; go(b.dataset.c); };
 }
 
@@ -250,7 +250,7 @@ function drawConv() {
   const c = sim.conv(cur);
   const teams = sim.platform === 'teams', gchat = sim.platform === 'gchat';
   $('chead').innerHTML = c.kind === 'dm'
-    ? `<img class="av avm" style="width:28px;height:28px" src="${MARK}" alt=""><b>gaic.now</b><small>${teams ? 'Personal chat' : gchat ? 'App · Direct message' : 'App'} · ${esc(P[me].short)}'s direct messages</small>`
+    ? `<img class="av avm" style="width:28px;height:28px" src="${MARK}" alt=""><b>iso42001ready.com</b><small>${teams ? 'Personal chat' : gchat ? 'App · Direct message' : 'App'} · ${esc(P[me].short)}'s direct messages</small>`
     : `<b>${teams || gchat ? '' : c.private ? '🔒 ' : '# '}${esc(c.name)}</b><small>${esc(c.purpose || '')}${c.members ? ` · ${c.members.size} member${c.members.size === 1 ? '' : 's'}` : ''}</small>`;
   const msgs = c.messages.filter((m) => !m.formFor || m.formFor === me);
   const html = msgs.map((m) => {
@@ -261,13 +261,13 @@ function drawConv() {
       return `<div class="m"><span class="av u" style="background:${p.color}">${esc(p.short[0])}</span><div class="mb"><div class="mh">${esc(p.name)}<small>${esc(m.ts)}</small></div><div>${esc(m.text)}</div></div></div>`;
     }
     const inner = m.form ? (m.done ? `<div class="done">✅ ${esc(m.done)}</div>` : formHtml(m.form, { inline: true, errors: m.errors, mid: m.id })) : blocks(view(m), m.id);
-    return `<div class="m"><img class="av avm" src="${MARK}" alt=""><div class="mb"><div class="mh">gaic.now${teams ? '' : `<span class="app">${gchat ? 'App' : 'APP'}</span>`}<small>${esc(m.ts)}</small></div><div class="cw${isNew ? ' new' : ''}">${inner}</div></div></div>`;
+    return `<div class="m"><img class="av avm" src="${MARK}" alt=""><div class="mb"><div class="mh">iso42001ready.com${teams ? '' : `<span class="app">${gchat ? 'App' : 'APP'}</span>`}<small>${esc(m.ts)}</small></div><div class="cw${isNew ? ' new' : ''}">${inner}</div></div></div>`;
   }).join('');
   $('feed').innerHTML = html || '<div class="sysmsg">Nothing here yet.</div>';
   lastSeen = sim.seq;
   $('feed').querySelectorAll('.form[data-fm]').forEach(wireForm);
   $('feed').scrollTop = $('feed').scrollHeight;
-  $('compose').innerHTML = `${tip() || '<span class="hint">No commands to type. Everything is a button or a short form.</span>'}<button type="button" class="bt pri" id="homeBtn"><svg class="i" style="width:15px;height:15px;vertical-align:-2px"><use href="#i-home"/></svg> gaic.now Home</button>`;
+  $('compose').innerHTML = `${tip() || '<span class="hint">No commands to type. Everything is a button or a short form.</span>'}<button type="button" class="bt pri" id="homeBtn"><svg class="i" style="width:15px;height:15px;vertical-align:-2px"><use href="#i-home"/></svg> iso42001ready.com Home</button>`;
   $('homeBtn').onclick = () => act('home', 'Home', sim.dmId(me));
 }
 
@@ -278,7 +278,7 @@ function tip() {
   else if (o.setup?.status !== 'done') t = `<b>${esc(P[me].short)} has nothing yet.</b> Switch to Dana (top bar) to finish setup.`;
   else if (snap.plan === 'free' && !o.policy) t = `<b>Next:</b> press <b>📜 Get my AI policy</b>. That is everything the free plan includes.`;
   else if (snap.plan === 'free') t = `<b>Free plan:</b> any other button shows what Pro adds. Press <b>⭐ Start Pro trial</b> to unlock everything, or <b>Load a sample team</b> above.`;
-  else if (!role) t = `<b>${esc(P[me].short)} has no role yet.</b> Press a button: gaic.now offers <b>Request access</b>, which asks the admins.`;
+  else if (!role) t = `<b>${esc(P[me].short)} has no role yet.</b> Press a button: iso42001ready.com offers <b>Request access</b>, which asks the admins.`;
   else if (!snap.systems && role !== 'viewer') t = `<b>Next:</b> press <b>➕ Register AI system</b>, or switch to Lee (AI owner). High-risk systems go to Sam for review.`;
   else if (snap.regions.length > 1 && cur === sim.dmId(me)) t = `<b>Multi-region:</b> press <b>🌍 Region reports</b> on Home, or switch people to see what each role gets.`;
   return t ? `<div class="tip">💡<span>${t}</span></div>` : '';

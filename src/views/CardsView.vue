@@ -69,7 +69,7 @@ function formHtml(form) {
 
 function chrome(inner) {
   const app = plat.value === 'slack' ? '<span class="app">APP</span>' : plat.value === 'gchat' ? '<span class="app">App</span>' : ''
-  return `<div class="m"><img class="av avm" src="/favicon.svg?v=green" alt=""><div class="body"><div class="who">gaic.now${app}<small>9:41</small></div><div class="cardwrap">${inner}</div></div></div>`
+  return `<div class="m"><img class="av avm" src="/favicon.svg?v=green" alt=""><div class="body"><div class="who">iso42001ready.com${app}<small>9:41</small></div><div class="cardwrap">${inner}</div></div></div>`
 }
 
 function cardHtml(card) {
@@ -87,7 +87,7 @@ function fitImages() {
 function chooseRegion(key) {
   region.value = key
   history.replaceState(null, '', `#${key}`)
-  document.title = `gaic.now cards · ${cards.meta[key].name}`
+  document.title = `iso42001ready.com cards · ${cards.meta[key].name}`
 }
 
 watch([plat, aud, region, list], async () => {
@@ -101,7 +101,7 @@ function onHash() {
 }
 
 onMounted(() => {
-  document.title = `gaic.now cards · ${cards.meta[region.value].name}`
+  document.title = `iso42001ready.com cards · ${cards.meta[region.value].name}`
   window.addEventListener('resize', fitImages)
   window.addEventListener('hashchange', onHash)
   fitImages()
@@ -119,7 +119,7 @@ onBeforeUnmount(() => {
         <router-link class="logo" to="/"><Wordmark /></router-link>
         <router-link class="back" to="/"><Icon name="back" /><span>Back to the website</span></router-link>
       </div>
-      <h1>Every card gaic.now sends, on the free plan, for admins and for everyone else</h1>
+      <h1>Every card iso42001ready.com sends, on the free plan, for admins and for everyone else</h1>
       <p>These are the real cards, produced by the product for a sample organisation in each region. People press buttons and fill short forms. Nobody types a command or opens another portal.</p>
       <p class="principle"><b>Information arrives as an image.</b> Anything that needs no input (scores, reports, briefings, alerts, digests) is sent as a designed image, so it is not limited by what Slack, Teams or Google Chat cards can show. Buttons and forms stay as native cards underneath.</p>
       <div class="ctl">
@@ -152,6 +152,6 @@ onBeforeUnmount(() => {
         </article>
       </div>
     </main>
-    <footer>Sample data. gaic.now is not legal advice.</footer>
+    <footer>Sample data. iso42001ready.com is not legal advice.</footer>
   </div>
 </template>

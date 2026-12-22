@@ -128,31 +128,31 @@ defineExpose({ open: show })
 
       <section v-show="step === 1">
         <h2 id="suH">Where does your team work?</h2>
-        <p class="sp">gaic.now lives inside the chat app you already use. Nobody needs a new login.</p>
+        <p class="sp">iso42001ready.com lives inside the chat app you already use. Nobody needs a new login.</p>
         <div class="plats">
           <button v-for="(label, key) in names" :key="key" type="button" class="plat" :aria-pressed="platform === key" @click="choosePlatform(key)">
             <b><span class="pi" style="background:#fff;border:1px solid #dadce0" v-html="logos[key]"></span>{{ label }}</b>
-            <small v-if="key === 'slack'">You approve gaic.now on Slack's own screen. Setup continues in a Slack message.</small>
+            <small v-if="key === 'slack'">You approve iso42001ready.com on Slack's own screen. Setup continues in a Slack message.</small>
             <small v-else-if="key === 'teams'">Sign in with your work or school Microsoft account. Teams opens next, and setup continues in a Teams chat.</small>
-            <small v-else>Your Google Workspace admin approves gaic.now once. Setup continues in a Google Chat message.</small>
+            <small v-else>Your Google Workspace admin approves iso42001ready.com once. Setup continues in a Google Chat message.</small>
           </button>
         </div>
       </section>
 
       <section v-show="step === 2">
-        <h2>What gaic.now will be able to do</h2>
+        <h2>What iso42001ready.com will be able to do</h2>
         <p class="sp">In plain words, before {{ platformName }} asks you to approve.</p>
         <ul class="perm">
           <li><span class="ic"><Icon name="layers" /></span><span><b>Create 3 {{ unit }}</b><small>{{ channelNames }}</small></span></li>
           <li><span class="ic"><Icon name="send" /></span><span><b>Post cards and reminders</b><small>In those {{ unit }} and in direct messages to people you invite</small></span></li>
           <li><span class="ic"><Icon name="users" /></span><span><b>See who is in your workspace</b><small>So you can pick your compliance team and AI system owners</small></span></li>
-          <li class="no"><span class="ic"><Icon name="ban" /></span><span><b>Never reads your other messages</b><small>Only what is sent to gaic.now or pressed on its cards</small></span></li>
+          <li class="no"><span class="ic"><Icon name="ban" /></span><span><b>Never reads your other messages</b><small>Only what is sent to iso42001ready.com or pressed on its cards</small></span></li>
         </ul>
       </section>
 
       <section v-show="step === 3">
         <h2>Where do you build, sell or use AI?</h2>
-        <p class="sp">gaic.now tracks the laws for every region you pick. You can change this later.</p>
+        <p class="sp">iso42001ready.com tracks the laws for every region you pick. You can change this later.</p>
         <div class="chips">
           <button v-for="[key, region] in regionList" :key="key" type="button" :aria-pressed="picked.includes(key)" @click="toggleRegion(key)">
             <b>{{ region.code }}</b>{{ region.name }}
@@ -165,7 +165,7 @@ defineExpose({ open: show })
         </div>
         <label class="f" for="suEmail">Work email <span style="font-weight:400;color:var(--mute)">(optional, for your setup receipt)</span></label>
         <input id="suEmail" v-model="email" type="email" autocomplete="email" placeholder="you@company.com">
-        <label class="agree"><input v-model="agreed" type="checkbox"><span>I agree to the terms and privacy notice, and I understand gaic.now is not legal advice.</span></label>
+        <label class="agree"><input v-model="agreed" type="checkbox"><span>I agree to the terms and privacy notice, and I understand iso42001ready.com is not legal advice.</span></label>
         <div class="serr" role="alert">{{ error }}</div>
       </section>
 

@@ -33,7 +33,7 @@
 .page-welcome .wm{display:inline-flex;flex-direction:column;line-height:1}.page-welcome .wm em{font-style:normal;color:var(--sun)}.page-welcome .wm small{font:600 11px Inter,sans-serif;letter-spacing:.02em;opacity:.85;margin-top:3px}@media(max-width:600px){.page-welcome .wm small{display:none}}
 
 .page-welcome .mark{width:40px;height:40px;flex:none;display:block;border-radius:10px;box-shadow:0 0 0 2px #ffffff33}
-.page-welcome .wm .wmt{font:800 29px/1 Outfit,sans-serif;letter-spacing:-.01em;display:inline-flex;align-items:center}
+.page-welcome .wm .wmt{font:800 22px/1 Outfit,sans-serif;letter-spacing:-.01em;display:inline-flex;align-items:center}
 .page-welcome .wm small b{font-weight:800}
 
 .page-welcome .gn{display:inline-block!important;gap:0!important;font-weight:800;color:#fff;background:#04261b;border-radius:.34em;padding:0 .28em;line-height:1.3;white-space:nowrap;letter-spacing:-.005em}
@@ -41,5 +41,5 @@
 .page-welcome .gbx{position:relative;display:inline-block;padding:.06em .2em .12em;margin-right:.1em;line-height:1}.page-welcome .gbx::before{content:"";position:absolute;inset:0;border:.085em solid var(--gf,#3dffc0);border-radius:.32em;-webkit-mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);mask:radial-gradient(circle at 100% 0,transparent .4em,#000 .41em);pointer-events:none}.page-welcome .gai{color:var(--gf,#3dffc0)}.page-welcome svg.gsp{position:absolute;right:-.28em;top:-.3em;width:.56em!important;height:.56em!important;min-width:0!important;border:0!important;border-radius:0!important;color:var(--gf,#3dffc0);overflow:visible}.page-welcome .gn .gbx{padding:0;margin:0}.page-welcome .gn .gbx::before,.page-welcome .gn svg.gsp{display:none!important}
 .page-welcome .top .wm{color:#f6f3ec}
 .page-welcome .top .wm small{color:#d9d0c1;opacity:1}
-.page-welcome .top .gai,.page-welcome .top svg.gsp{color:var(--cob)}
-.page-welcome .top .gbx::before{border-color:var(--cob)}
+.page-welcome .top .gai,.page-welcome .top svg.gsp{color:#3dffc0}
+.page-welcome .top .gbx::before{border-color:#3dffc0}

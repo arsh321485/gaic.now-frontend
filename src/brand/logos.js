@@ -1,5 +1,5 @@
 /**
- * Platform logos for the website, gallery and prototype, used to show where gaic.now runs.
+ * Platform logos for the website, gallery and prototype, used to show where iso42001ready.com runs.
  * Slack, Microsoft Teams and Google Workspace marks: gilbarbara/logos (CC0) via @iconify-json/logos.
  * Google Chat mark: Simple Icons (CC0), in Google Chat green. Trademarks belong to their owners;
  * check each vendor's brand guidelines (and get Marketplace/App Directory approval) before launch.

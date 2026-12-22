@@ -63,7 +63,7 @@ export function regionOfReg(id) {
 
 export const FEATURES = [
   ['search', 'Risk classification', 'Each system is tiered under every regime that reaches it: prohibited, high, limited or minimal.', C.cor],
-  ['globe', 'Multi-jurisdiction mapping', 'Tell gaic.now where a system is used; it finds the laws that apply, including extraterritorial ones.', C.cob],
+  ['globe', 'Multi-jurisdiction mapping', 'Tell iso42001ready.com where a system is used; it finds the laws that apply, including extraterritorial ones.', C.cob],
   ['layers', 'Unified controls', `${site.controls} controls across governance, data, testing, transparency, oversight and operations.`, C.vio],
   ['ban', 'Prohibited-use screening', 'Flags social scoring, manipulation, face scraping and other banned practices early.', C.ink],
   ['clip', 'Evidence tracking', 'Pick a control, choose its status and paste a link to the proof.', C.mint],
@@ -78,14 +78,14 @@ export const TRUST = [
   ['link', 'Expiring report links', 'Shared reports sit behind unguessable links that expire after 30 days.', C.cor],
   ['lock', 'Your data stays yours', 'Stores AI system profiles and evidence links, not your models or training data.', C.mint],
   ['globe', 'Library kept current', 'Each regime records its last review date; changes trigger an alert in gaic-alerts.', C.sun],
-  ['doc', 'Not legal advice', 'gaic.now organises the work and shows the gaps. Your counsel makes the calls.', C.ink],
+  ['doc', 'Not legal advice', 'iso42001ready.com organises the work and shows the gaps. Your counsel makes the calls.', C.ink],
 ]
 
 export const FAQS = [
-  ['Why am I seeing this country?', 'gaic.now picks your country from your location, time zone or browser language. Use the map or the country button at the top to switch; your choice is remembered on this device.'],
+  ['Why am I seeing this country?', 'iso42001ready.com picks your country from your location, time zone or browser language. Use the map or the country button at the top to switch; your choice is remembered on this device.'],
   ['We operate in several countries. Which page do we pick?', 'Any of them, and pick every country you operate in when you sign up. Each region can have its own compliance lead and alerts channel, gets its own report scored against its own laws, and the organisation report rolls them all up.'],
   ['What does the free plan include?', 'A complete AI governance policy (13 sections plus a use-case register, approved-tools list and legal references), written for your regions and sector and mapped to ISO/IEC 42001. Registering AI systems, evidence, reviews, alerts, reports and ISO readiness are in Pro, which you can try free for 14 days from any card.'],
-  ['Can gaic.now get us ISO/IEC 42001 certified?', 'It gets you ready. Every legal obligation is mapped to the ISO/IEC 42001 clauses and Annex A controls, so the same evidence counts for both, and gaic.now produces your Statement of Applicability. An accredited certification body carries out the audit.'],
+  ['Can iso42001ready.com get us ISO/IEC 42001 certified?', 'It gets you ready. Every legal obligation is mapped to the ISO/IEC 42001 clauses and Annex A controls, so the same evidence counts for both, and iso42001ready.com produces your Statement of Applicability. An accredited certification body carries out the audit.'],
   ['Do we need a separate web app?', 'No. After you sign in on this page, everything runs in Slack, Microsoft Teams or Google Chat through buttons and short forms. Nobody needs to learn commands or another tool.'],
   ['How is the compliance level calculated?', 'Each applicable obligation is scored from the status of the controls it needs. Scores roll up per law, per system and for the organisation, weighted towards high-risk systems.'],
   ['How do you treat draft laws?', 'They are included so you can prepare early, clearly marked as drafts, with unknowns such as dates and penalties listed as open items.'],

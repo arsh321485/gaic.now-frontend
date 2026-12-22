@@ -16,7 +16,7 @@ const links = [
   ['#people', 'People, roles and access'],
 ]
 
-document.title = 'gaic.now · Data flows'
+document.title = 'iso42001ready.com · Data flows'
 </script>
 
 <template>
@@ -31,12 +31,12 @@ document.title = 'gaic.now · Data flows'
         </div>
       </div>
       <h1>Where your data goes, flow by flow</h1>
-      <p>Each diagram shows the people, systems and stores involved, and what data moves at each numbered step. gaic.now keeps ids, settings and the answers you give it. It never reads your channels or messages.</p>
+      <p>Each diagram shows the people, systems and stores involved, and what data moves at each numbered step. iso42001ready.com keeps ids, settings and the answers you give it. It never reads your channels or messages.</p>
       <nav aria-label="Flows">
         <a v-for="[href, label] in links" :key="href" :href="href">{{ label }}</a>
       </nav>
     </header>
     <main v-html="flows"></main>
-    <footer>gaic.now is not legal advice. Hosting region and sub-processors are confirmed in the data processing agreement.</footer>
+    <footer>iso42001ready.com is not legal advice. Hosting region and sub-processors are confirmed in the data processing agreement.</footer>
   </div>
 </template>

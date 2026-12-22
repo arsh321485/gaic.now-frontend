@@ -11,7 +11,7 @@ const root = ref(null)
 let stop
 
 onMounted(() => {
-  document.title = 'gaic.now · Clickable prototype'
+  document.title = 'iso42001ready.com · Clickable prototype'
   const params = new URLSearchParams()
   for (const [key, value] of Object.entries(route.query)) {
     if (typeof value === 'string') params.set(key, value)

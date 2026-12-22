@@ -35,7 +35,7 @@ function onKey(event) {
           <h2 id="libH">Regulation library</h2>
           <button type="button" aria-label="Close the regulation library" @click="close"><Icon name="x" />Close</button>
         </div>
-        <p class="libp">Binding laws, drafts, proposals and voluntary frameworks across every region gaic.now covers. Select a card to open that country's page.</p>
+        <p class="libp">Binding laws, drafts, proposals and voluntary frameworks across every region iso42001ready.com covers. Select a card to open that country's page.</p>
         <div class="filters" role="group" aria-label="Filter by status">
           <button v-for="item in FILTERS" :key="item[0]" type="button" :aria-pressed="filter === item[0]" @click="filter = item[0]">
             <Icon :name="item[2]" />{{ item[1] }}
